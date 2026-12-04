@@ -87,7 +87,7 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <div class="f"><select id="tp" aria-label="場所"></select><input type="date" id="td" aria-label="日付"><input type="time" id="tt" value="17:00" aria-label="時刻"></div>
 <details class="ifs"><summary>もしもの地球</summary>
 <p>地球の条件を変えて、日の出と日の入りを計算します。SFや架空の土地の場面で、時刻を決めるのに使えます。地軸の傾きは上の地図にも反映されます。</p>
-<div class="ifg"><label>地軸の傾き<input type="range" id="i1" min="0" max="90" step="0.1" value="23.4"><output></output></label><label>1日の長さ<input type="range" id="i2" min="6" max="72" step="1" value="24"><output></output></label><label>緯度<input type="range" id="i3" min="-90" max="90" step="1" value="43"><output></output></label><label>時計のずれ<input type="range" id="i4" min="-6" max="6" step="0.5" value="0"><output></output></label></div>
+<div class="ifg"><label>地軸の傾き<input type="range" id="i1" min="0" max="90" step="0.1" value="23.4"><output></output></label><label>1日の長さ<input type="range" id="i2" min="6" max="72" step="1" value="24"><output></output></label><label>緯度<input type="range" id="i3" min="-90" max="90" step="1" value="36"><output></output></label><label>時計のずれ<input type="range" id="i4" min="-6" max="6" step="0.5" value="0"><output></output></label></div>
 <button type="button" id="i0">いまの地球に戻す</button></details>
 <div id="tool"></div>
 <h2 id="read">場面を読む</h2>
@@ -230,7 +230,7 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  $('#alt').innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`;const a=$('#alt');a.onpointermove=e=>{const x=by[e.target.dataset?.i];x?tip(e,`${E(x.author)}『${E(x.title)}』<br>${E(x.quote.slice(0,60))}<br>${x.sun_altitude}度`):$('#tip').style.display='none'};a.onpointerleave=()=>$('#tip').style.display='none';const pick=e=>{const x=by[e.target.dataset?.i];if(x)$('#picked').innerHTML=card(x)};a.onclick=pick;a.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(e)}}}
  function tip(e,h){const t=$('#tip');t.innerHTML=h;t.style.display='block';t.style.left=Math.min(innerWidth-t.offsetWidth-8,e.clientX+14)+'px';t.style.top=Math.min(innerHeight-t.offsetHeight-8,e.clientY+14)+'px'}
  // 調べる道具
- {const P=Y.places,tp=$('#tp'),td=$('#td'),tt=$('#tt');P.forEach((p,i)=>tp.add(new Option(p[0],i)));tp.value=Math.max(0,P.findIndex(p=>p[0]=='札幌'));const now=new Date();td.value=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+ {const P=Y.places,tp=$('#tp'),td=$('#td'),tt=$('#tt');P.forEach((p,i)=>tp.add(new Option(p[0],i)));tp.value=Math.max(0,P.findIndex(p=>p[0]=='東京'));const now=new Date();td.value=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
  const run=()=>{const p=P[tp.value],m=/^(\d+)-(\d\d)-(\d\d)$/.exec(td.value),t0=mn(tt.value);if(!p||!m||t0==null){$('#tool').innerHTML='';return}
   const y=+m[1],mo=+m[2],d=+m[3],off=tzoff(p[3],y,mo,d,p[2]),act=IFS.tilt!=null||IFS.T!=24||IFS.lat!=null||IFS.shift!=0,DM=Math.round(IFS.T*60),la=IFS.lat??p[1],t=Math.min(t0,DM-1),A=Array.from({length:DM+1},(_,i)=>act?altIF(y,mo,d,i,la,p[2],off):alt(y,mo,d,i,p[1],p[2],off)),cr=(h,up)=>{for(let i=1;i<DM;i++)if((A[i]>h)!=(A[i-1]>h)&&(A[i]>h)==up)return i;return null},dy=[cr(-6,true),cr(-.833,true),cr(-.833,false),cr(-6,false)],a=A[t],up=A[Math.min(DM,t+1)]>A[t];
   const fit=k=>{const z=Y.alt[k];return (i)=>A[i]>=z[0]&&A[i]<=z[1]&&!(AM.includes(k)&&A[Math.min(DM,i+1)]<=A[i])&&!(PM.includes(k)&&A[Math.min(DM,i+1)]>A[i])};
