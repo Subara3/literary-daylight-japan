@@ -20,7 +20,7 @@ s:L02411 a sora:Scene ;
   sora:timeWord "ちょうど" ;
   sora:placeText "パンポル（ブルターニュ）の海辺" ;
   sora:placeBasis "前後の文" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:seasonWord "春" ;
   sora:note "翻訳。氷島への出漁の日" ;
   geo:lat "48.78"^^xsd:decimal ;

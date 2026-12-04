@@ -22,7 +22,7 @@ s:A01805 a sora:Scene ;
   sora:date "--05"^^xsd:gMonth ;
   sora:placeText "マリエ（サモア）" ;
   sora:placeBasis "前後の文" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:note "日記体の小説" ;
   geo:lat "-13.85"^^xsd:decimal ;
   geo:long "-171.75"^^xsd:decimal ;

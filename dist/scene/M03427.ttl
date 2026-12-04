@@ -21,6 +21,8 @@ s:M03427 a sora:Scene ;
   sora:yearBasis "本文" ;
   sora:placeText "セヴァストポリ" ;
   sora:placeBasis "明記" ;
+  sora:sunrise "05:31:00"^^xsd:time ;
+  sora:sunset "20:14:00"^^xsd:time ;
   sora:note "同じ日に「八時三十分セバストーポリ発」とある。夕日の時刻は書かれていない" ;
   geo:lat "44.6"^^xsd:decimal ;
   geo:long "33.53"^^xsd:decimal ;

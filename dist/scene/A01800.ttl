@@ -23,7 +23,7 @@ s:A01800 a sora:Scene ;
   sora:yearBasis "本文" ;
   sora:placeText "サモア（ウポル島）" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:note "日記体の小説。六時少し前に朝食" ;
   geo:lat "-13.85"^^xsd:decimal ;
   geo:long "-171.75"^^xsd:decimal ;

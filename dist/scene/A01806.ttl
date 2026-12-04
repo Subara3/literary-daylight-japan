@@ -22,7 +22,7 @@ s:A01806 a sora:Scene ;
   sora:date "--06"^^xsd:gMonth ;
   sora:placeText "サモア（ウポル島）" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:note "続く文に「丘は、はや日没の影を漂わせているのに、巨大な雲の頂上は、白日の如き光に映え」。細い上弦の月と明るい星も見える" ;
   geo:lat "-13.85"^^xsd:decimal ;
   geo:long "-171.75"^^xsd:decimal ;

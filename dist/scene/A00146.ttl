@@ -22,7 +22,7 @@ s:A00146 a sora:Scene ;
   sora:date "--05"^^xsd:gMonth ;
   sora:placeText "サンクトペテルブルク" ;
   sora:placeBasis "前後の文" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:seasonWord "五月中旬" ;
   sora:note "滞在は十日から十二日。続く漢詩の「十時日没二時昇」（A00149）は詩の誇張" ;
   geo:lat "59.94"^^xsd:decimal ;

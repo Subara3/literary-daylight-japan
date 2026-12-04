@@ -21,6 +21,8 @@ s:L01314 a sora:Scene ;
   sora:yearBasis "推定" ;
   sora:placeText "ゲリジム山（ナブルス）" ;
   sora:placeBasis "明記" ;
+  sora:sunrise "04:54:00"^^xsd:time ;
+  sora:sunset "19:03:00"^^xsd:time ;
   sora:seasonWord "パレスタイン六月の日" ;
   sora:note "年は蘆花の明治39年の巡礼旅行による" ;
   geo:lat "32.2"^^xsd:decimal ;

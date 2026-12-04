@@ -20,7 +20,7 @@ s:L01094 a sora:Scene ;
   sora:timeWord "ちょうど" ;
   sora:placeText "ウォールデン湖（マサチューセッツ州）" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:seasonWord "夏" ;
   sora:note "翻訳。このあと、ヨタカは日没から計った時刻に五分とずれず歌い始めるとある" ;
   geo:lat "42.44"^^xsd:decimal ;

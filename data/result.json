@@ -699,11 +699,15 @@
    "key": "サンクトペテルブルク",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "month_fit": [
+   23,
+   31
+  ],
+  "verdict": "月のみ・合う日がある"
  },
  {
   "id": "A00148",
@@ -736,11 +740,13 @@
    "key": "サンクトペテルブルク",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 0,
+  "fit": [],
+  "verdict": "日付なし・該当なし"
  },
  {
   "id": "A00156",
@@ -3164,11 +3170,22 @@
    "key": "芙江",
    "lat": 36.53,
    "lon": 127.37,
-   "zone": null,
+   "zone": "Asia/Seoul",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 85,
+  "fit": [
+   [
+    "01-01",
+    "01-23"
+   ],
+   [
+    "10-31",
+    "12-31"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "A00741",
@@ -3657,7 +3674,7 @@
    "key": "平壌",
    "lat": 39.03,
    "lon": 125.75,
-   "zone": null,
+   "zone": "Asia/Pyongyang",
    "radius": 10
   },
   "height": 0
@@ -8337,11 +8354,15 @@
    "key": "サモア",
    "lat": -13.85,
    "lon": -171.75,
-   "zone": null,
+   "zone": "LMT",
    "radius": 30
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "month_fit": [
+   31,
+   31
+  ],
+  "verdict": "月のみ・合う日がある"
  },
  {
   "id": "A01805",
@@ -8374,11 +8395,15 @@
    "key": "サモア",
    "lat": -13.85,
    "lon": -171.75,
-   "zone": null,
+   "zone": "LMT",
    "radius": 30
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "month_fit": [
+   31,
+   31
+  ],
+  "verdict": "月のみ・合う日がある"
  },
  {
   "id": "A01806",
@@ -8411,11 +8436,15 @@
    "key": "サモア",
    "lat": -13.85,
    "lon": -171.75,
-   "zone": null,
+   "zone": "LMT",
    "radius": 30
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "month_fit": [
+   30,
+   30
+  ],
+  "verdict": "月のみ・合う日がある"
  },
  {
   "id": "A01820",
@@ -13411,11 +13440,22 @@
    "key": "プチ・ワスム",
    "lat": 50.4,
    "lon": 3.85,
-   "zone": null,
+   "zone": "Europe/Brussels",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 219,
+  "fit": [
+   [
+    "02-14",
+    "06-16"
+   ],
+   [
+    "07-10",
+    "10-13"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "A02961",
@@ -13707,11 +13747,18 @@
    "key": "エルサレム",
    "lat": 31.78,
    "lon": 35.22,
-   "zone": null,
+   "zone": "LMT",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 365,
+  "fit": [
+   [
+    "01-01",
+    "12-31"
+   ]
+  ],
+  "verdict": "日付なし・絞れない"
  },
  {
   "id": "A03002",
@@ -22505,10 +22552,18 @@
    "key": "北京",
    "lat": 39.9,
    "lon": 116.4,
-   "zone": null,
+   "zone": "Asia/Shanghai",
    "radius": 15
   },
-  "height": 0
+  "height": 0,
+  "month_rise": [
+   "06:09",
+   "06:41"
+  ],
+  "month_set": [
+   "17:16",
+   "17:59"
+  ]
  },
  {
   "id": "L00025",
@@ -27315,7 +27370,7 @@
    "key": "済南",
    "lat": 36.65,
    "lon": 117.0,
-   "zone": null,
+   "zone": "Asia/Shanghai",
    "radius": 10
   },
   "height": 0,
@@ -27352,7 +27407,7 @@
    "key": "済南",
    "lat": 36.65,
    "lon": 117.0,
-   "zone": null,
+   "zone": "Asia/Shanghai",
    "radius": 10
   },
   "height": 0
@@ -29962,11 +30017,18 @@
    "key": "ウォールデン湖",
    "lat": 42.44,
    "lon": -71.34,
-   "zone": null,
+   "zone": "LMT",
    "radius": 5
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 177,
+  "fit": [
+   [
+    "03-22",
+    "09-14"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "L01101",
@@ -31943,10 +32005,13 @@
    "key": "ナブルス",
    "lat": 32.2,
    "lon": 35.27,
-   "zone": null,
+   "zone": "LMT",
    "radius": 5
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "04:54",
+  "calc_set": "19:03",
+  "calc_year_given": true
  },
  {
   "id": "L01317",
@@ -31979,10 +32044,13 @@
    "key": "ジェニーン",
    "lat": 32.46,
    "lon": 35.3,
-   "zone": null,
+   "zone": "LMT",
    "radius": 5
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "04:53",
+  "calc_set": "19:04",
+  "calc_year_given": true
  },
  {
   "id": "L01319",
@@ -32051,11 +32119,18 @@
    "key": "ペテルブルグ",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 169,
+  "fit": [
+   [
+    "04-01",
+    "09-16"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "L01326",
@@ -32150,11 +32225,15 @@
    "key": "ペテルブルグ",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "month_fit": [
+   31,
+   31
+  ],
+  "verdict": "月のみ・合う日がある"
  },
  {
   "id": "L01329",
@@ -32187,11 +32266,22 @@
    "key": "ペテルブルグ",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 61,
+  "fit": [
+   [
+    "04-19",
+    "05-20"
+   ],
+   [
+    "07-29",
+    "08-26"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "L01332",
@@ -34665,11 +34755,22 @@
    "key": "ペテルブルグ",
    "lat": 59.94,
    "lon": 30.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 142,
+  "fit": [
+   [
+    "01-01",
+    "03-08"
+   ],
+   [
+    "10-18",
+    "12-31"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "L01771",
@@ -34744,12 +34845,16 @@
    "key": "ゲイツヘッド",
    "lat": 54.95,
    "lon": -1.6,
-   "zone": null,
+   "zone": "Europe/London",
    "radius": 10
   },
   "height": 0,
+  "calc_rise": "08:19",
+  "calc_set": "16:16",
+  "calc_year_given": false,
   "short_day": true,
-  "verdict": "標準時不明"
+  "alt": -27.6,
+  "verdict": "日付あり・合う"
  },
  {
   "id": "L01778",
@@ -38570,11 +38675,22 @@
    "key": "パンポル",
    "lat": 48.78,
    "lon": -3.05,
-   "zone": null,
+   "zone": "Europe/Paris",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 209,
+  "fit": [
+   [
+    "01-01",
+    "04-03"
+   ],
+   [
+    "09-07",
+    "12-31"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "L02414",
@@ -38861,7 +38977,7 @@
    "key": "クスコ",
    "lat": -13.52,
    "lon": -71.97,
-   "zone": null,
+   "zone": "LMT",
    "radius": 10
   },
   "height": 0
@@ -39340,11 +39456,15 @@
    "key": "ダージリン",
    "lat": 27.0,
    "lon": 88.28,
-   "zone": null,
+   "zone": "LMT",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "calc_rise": "06:45",
+  "calc_set": "17:11",
+  "calc_year_given": true,
+  "alt": -9.9,
+  "verdict": "日付あり・合う"
  },
  {
   "id": "M00168",
@@ -39761,10 +39881,13 @@
    "key": "ガタパラ",
    "lat": -21.5,
    "lon": -48.0,
-   "zone": null,
+   "zone": "LMT",
    "radius": 20
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "05:52",
+  "calc_set": "17:56",
+  "calc_year_given": true
  },
  {
   "id": "M00212",
@@ -41749,10 +41872,13 @@
    "key": "カトマンズ",
    "lat": 27.71,
    "lon": 85.31,
-   "zone": null,
+   "zone": "LMT",
    "radius": 10
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "06:51",
+  "calc_set": "17:32",
+  "calc_year_given": true
  },
  {
   "id": "M00802",
@@ -48127,11 +48253,15 @@
    "key": "キングス・ベイ",
    "lat": 78.92,
    "lon": 11.93,
-   "zone": null,
+   "zone": "Europe/Oslo",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "calc_rise": null,
+  "calc_set": null,
+  "calc_year_given": true,
+  "alt": 24.6,
+  "verdict": "日付あり・合う"
  },
  {
   "id": "M02218",
@@ -49377,10 +49507,13 @@
    "key": "サモア",
    "lat": -13.85,
    "lon": -171.75,
-   "zone": null,
+   "zone": "LMT",
    "radius": 30
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "05:24",
+  "calc_set": "18:16",
+  "calc_year_given": true
  },
  {
   "id": "M02443",
@@ -52585,10 +52718,13 @@
    "key": "セヴァストポリ",
    "lat": 44.6,
    "lon": 33.53,
-   "zone": null,
+   "zone": "Europe/Simferopol",
    "radius": 10
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "05:31",
+  "calc_set": "20:14",
+  "calc_year_given": true
  },
  {
   "id": "M03429",
@@ -52766,10 +52902,13 @@
    "key": "木浦",
    "lat": 34.8,
    "lon": 126.39,
-   "zone": null,
+   "zone": "Asia/Seoul",
    "radius": 10
   },
-  "height": 0
+  "height": 0,
+  "calc_rise": "05:40",
+  "calc_set": "19:23",
+  "calc_year_given": true
  },
  {
   "id": "M03611",
@@ -57616,10 +57755,18 @@
    "key": "サモア",
    "lat": -13.85,
    "lon": -171.75,
-   "zone": null,
+   "zone": "LMT",
    "radius": 30
   },
-  "height": 0
+  "height": 0,
+  "month_rise": [
+   "06:17",
+   "06:24"
+  ],
+  "month_set": [
+   "17:39",
+   "17:43"
+  ]
  },
  {
   "id": "P00651",
@@ -58533,11 +58680,22 @@
    "key": "ゲイツヘッド",
    "lat": 54.95,
    "lon": -1.6,
-   "zone": null,
+   "zone": "Europe/London",
    "radius": 10
   },
   "height": 0,
-  "verdict": "標準時不明"
+  "fit_days": 144,
+  "fit": [
+   [
+    "01-01",
+    "02-26"
+   ],
+   [
+    "10-06",
+    "12-31"
+   ]
+  ],
+  "verdict": "日付なし・絞れる"
  },
  {
   "id": "P00785",

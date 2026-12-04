@@ -21,6 +21,8 @@ s:M03573 a sora:Scene ;
   sora:yearBasis "本文" ;
   sora:placeText "朝鮮・木浦" ;
   sora:placeBasis "明記" ;
+  sora:sunrise "05:40:00"^^xsd:time ;
+  sora:sunset "19:23:00"^^xsd:time ;
   sora:seasonWord "五月" ;
   geo:lat "34.8"^^xsd:decimal ;
   geo:long "126.39"^^xsd:decimal ;

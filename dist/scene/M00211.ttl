@@ -21,6 +21,8 @@ s:M00211 a sora:Scene ;
   sora:yearBasis "曜日が合う" ;
   sora:placeText "ガタパラ（ブラジル、サンパウロ州）" ;
   sora:placeBasis "明記" ;
+  sora:sunrise "05:52:00"^^xsd:time ;
+  sora:sunset "17:56:00"^^xsd:time ;
   sora:seasonWord "春期" ;
   sora:note "南半球の春" ;
   geo:lat "-21.5"^^xsd:decimal ;

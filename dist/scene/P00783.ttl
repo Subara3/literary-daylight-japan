@@ -20,7 +20,7 @@ s:P00783 a sora:Scene ;
   sora:timeWord "過ぎ" ;
   sora:placeText "ゲイツヘッド" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:note "翻訳。部屋の中から外の明るさの衰えを見る" ;
   geo:lat "54.95"^^xsd:decimal ;
   geo:long "-1.6"^^xsd:decimal ;

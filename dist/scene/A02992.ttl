@@ -20,7 +20,7 @@ s:A02992 a sora:Scene ;
   sora:timeWord "以降" ;
   sora:placeText "エルサレム" ;
   sora:placeBasis "明記" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れない" ;
   sora:note "講話。五時から六時。イエスの裁判の時間を夜明けから数えるため" ;
   geo:lat "31.78"^^xsd:decimal ;
   geo:long "35.22"^^xsd:decimal ;

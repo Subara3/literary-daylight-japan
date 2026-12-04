@@ -21,6 +21,8 @@ s:L01317 a sora:Scene ;
   sora:yearBasis "推定" ;
   sora:placeText "エニン（ジェニーン）" ;
   sora:placeBasis "明記" ;
+  sora:sunrise "04:53:00"^^xsd:time ;
+  sora:sunset "19:04:00"^^xsd:time ;
   sora:note "直前に「日没椶櫚生ふるエニンに到り」。このあと明星、月の夜へ続く。年は蘆花の明治39年の巡礼旅行による" ;
   geo:lat "32.46"^^xsd:decimal ;
   geo:long "35.3"^^xsd:decimal ;

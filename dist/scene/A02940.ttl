@@ -20,7 +20,7 @@ s:A02940 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:placeText "プチ・ワスム（ベルギーの炭坑地帯）" ;
   sora:placeBasis "明記" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:note "日の入りは17:50頃という台詞。時計はなく見当の時刻。A02941も同じ場面" ;
   geo:lat "50.4"^^xsd:decimal ;
   geo:long "3.85"^^xsd:decimal ;

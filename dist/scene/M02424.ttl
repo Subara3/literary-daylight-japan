@@ -21,6 +21,8 @@ s:M02424 a sora:Scene ;
   sora:yearBasis "作品の離れた所に同じ年の語がある" ;
   sora:placeText "サモア、ヴァイリマ" ;
   sora:placeBasis "前後の文" ;
+  sora:sunrise "05:24:00"^^xsd:time ;
+  sora:sunset "18:16:00"^^xsd:time ;
   sora:note "スティヴンスンの死の二日前。夜明け前から一時間ほど丘に立って日の出を見る" ;
   geo:lat "-13.85"^^xsd:decimal ;
   geo:long "-171.75"^^xsd:decimal ;

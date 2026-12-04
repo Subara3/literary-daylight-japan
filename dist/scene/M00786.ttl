@@ -20,6 +20,8 @@ s:M00786 a sora:Scene ;
   sora:yearBasis "推定" ;
   sora:placeText "カトマンズ（迦葉波仏陀の塔）" ;
   sora:placeBasis "前後の文" ;
+  sora:sunrise "06:51:00"^^xsd:time ;
+  sora:sunset "17:32:00"^^xsd:time ;
   sora:note "二十一日にマルクーを出てその日カトマンズ着、その翌朝なので22日。一月十日にカルカッタを発っており明治36年1月と推定" ;
   geo:lat "27.71"^^xsd:decimal ;
   geo:long "85.31"^^xsd:decimal ;

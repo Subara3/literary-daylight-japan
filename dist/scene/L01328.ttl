@@ -22,7 +22,7 @@ s:L01328 a sora:Scene ;
   sora:date "--07"^^xsd:gMonth ;
   sora:placeText "ペテルブルグ" ;
   sora:placeBasis "明記" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:seasonWord "夏" ;
   sora:note "翻訳。白夜の季節。階段の上は暗いと続く" ;
   geo:lat "59.94"^^xsd:decimal ;

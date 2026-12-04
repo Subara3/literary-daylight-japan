@@ -20,7 +20,7 @@ s:L01754 a sora:Scene ;
   sora:timeWord "過ぎ" ;
   sora:placeText "ペテルブルグ" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "標準時不明" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:seasonWord "冬" ;
   sora:note "翻訳。冒頭に長い冬の夜とある" ;
   geo:lat "59.94"^^xsd:decimal ;
