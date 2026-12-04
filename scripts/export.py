@@ -131,7 +131,7 @@ TW = {}
 for r in S:
     g = r.get('geo') or {}; m = re.fullmatch(r'(?:(\d{4})-)?(\d\d)-(\d\d)', r.get('date_fixed') or r.get('date') or '')
     if not (m and r.get('calc_rise') and g.get('zone')): continue
-    y = int(m[1] or r.get('year_inferred') or 1930); TW[r['id']] = day(y, int(m[2]), int(m[3]), g['lat'], g['lon'], off(g['zone'], y, int(m[2]), int(m[3]), g['lon']))
+    y = int(m[1] or r.get('year_inferred') or 1930); ns['NOYEAR'] = not (m[1] or r.get('year_inferred')); TW[r['id']] = day(y, int(m[2]), int(m[3]), g['lat'], g['lon'], off(g['zone'], y, int(m[2]), int(m[3]), g['lon']))
 keep = ['id', 'kind', 'author', 'author_id', 'title', 'subtitle', 'card', 'translator', 'base_text', 'quote', 'sky', 'time', 'time_word', 'date', 'year_basis', 'place', 'lat', 'lon', 'wikidata', 'sunrise', 'sunset', 'month_sunrise_min', 'month_sunrise_max', 'month_sunset_min', 'month_sunset_max', 'sun_altitude', 'verdict', 'mismatch', 'mismatch_note', 'winter', 'weak', 'season']
 Vw = []
 for x in rows:
@@ -139,6 +139,7 @@ for x in rows:
     if x['id'] in TW: v['day'] = TW[x['id']]
     Vw.append(v)
 (O/'view.json').write_text(json.dumps(Vw, ensure_ascii=False, separators=(',', ':')), encoding='utf-8'); print('一日の帯', len(TW))
+ns['NOYEAR'] = False
 WS = (('根室', 43.33, 145.58, 'Asia/Tokyo'), ('札幌', 43.06, 141.35, 'Asia/Tokyo'), ('東京', 35.68, 139.75, 'Asia/Tokyo'), ('那覇', 26.21, 127.68, 'Asia/Tokyo'), ('ロンドン', 51.51, -0.13, 'Europe/London'), ('モスクワ', 55.75, 37.62, 'Europe/Moscow'))
 def rs(la, lo, z='Asia/Tokyo'):
     o = []

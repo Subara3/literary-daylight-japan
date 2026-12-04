@@ -9,7 +9,7 @@ R = pathlib.Path(__file__).resolve().parent.parent
 DEF = dict(sunrise=(-.833, -.833), sunset=(-.833, -.833), sun_low=(-.833, 15), sun_up=(-.833, 90), dawn_begin=(-18, -6), getting_light=(-12, 0), light=(-6, 90), getting_dark=(-12, 6), dusk=(-12, 0), dark=(-90, -6))
 ALT = {k: (max(-90, round(a-2, 1)), min(90, round(b+2, 1))) for k, (a, b) in DEF.items()}
 # 本文に無い年を、担当の読みや初出から補ったもの。dateには混ぜず year_inferred に出す
-YEAR = {'A02801': (1929, '翌日に時計を戻す記述'), 'A03164': (1912, '滞在年'), 'A01045': (1949, '名人戦の対局'), 'A01048': (1948, '後楽園の対局か興行。担当の推定')}
+YEAR = {'A02801': (1929, '翌日に時計を戻す記述'), 'A03164': (1912, '滞在年'), 'A01045': (1949, '名人戦の対局'), 'A01048': (1948, '後楽園の対局か興行。担当の推定'), 'A01846': (1956, '初出が1957年で、場面は十二月'), 'N00097': (1956, '初出が1957年で、場面は十二月')}
 HIGH = {'A00737': 3776}  # 見晴らしのよい高い場所（m）。地平線の下がりを足す
 def alt(y, m, d, minute, lat, lon, off):
     ut = minute/60-off; n = D.date(y, m, d).timetuple().tm_yday; g = 2*math.pi/365*(n-1+(ut-12)/24)
@@ -18,8 +18,10 @@ def alt(y, m, d, minute, lat, lon, off):
     ha = math.radians((ut*60+eq+4*lon)/4-180); L = math.radians(lat)
     return math.degrees(math.asin(math.sin(L)*math.sin(dc)+math.cos(L)*math.cos(dc)*math.cos(ha)))
 FZ = {'ちょうど': (5, 5), '頃': (20, 20), '過ぎ': (0, 30), '前': (30, 0), '以降': (0, 90), '以前': (90, 0)}
+NOYEAR = False
 def off(zone, y, m, d, lon=None):
     if zone == 'LMT' or (zone == 'Asia/Tokyo' and y < 1888 and lon is not None): return lon/15  # 標準時の前は地方平均時
+    if NOYEAR: m, d = 1, 15  # 年がわからない場面は夏時間を入れない（仮の年の夏時間に引きずられないように、1月の値を使う）
     return ZoneInfo(zone).utcoffset(D.datetime(y, m, d, 12)).total_seconds()/3600
 def fits(r, p, y, m, d):
     h, mi = map(int, r['time'].split(':')); t = h*60+mi; a, b = FZ.get(r['fuzz'], (15, 15)); lo, hi = ALT[r['sky']]; dip = .0321*math.sqrt(r.get('height', 0)); lo -= dip if lo > -90 else 0
@@ -32,9 +34,10 @@ for r in S:
     ky = re.match(r'(\d{4})-', r['date_fixed'] or '')
     if p and not p['zone'] and ky and int(ky[1]) < 1888: p = dict(p, zone='LMT'); r['geo'] = p  # 標準時のない時代は、どこでも地方平均時
     if r['id'] in YEAR: r['year_inferred'], r['year_why'] = YEAR[r['id']]
+    NOYEAR = not (re.match(r'\d{4}', r['date_fixed'] or r['date'] or '') or r.get('year_inferred'))
     r['height'] = HIGH.get(r['id'], 0)
     if r['place'] and not p: miss[r['place']] += 1
-    # 日付と場所があれば、その日の日の出・日の入り（太陽の上のふち、平地）を添える。年がなければ1930年で計算
+    # 日付と場所があれば、その日の日の出・日の入り（太陽の上のふち、平地）を添える。年がなければ1930年で計算（夏時間は入れない）
     k = re.fullmatch(r'(?:(\d{4})-)?(\d\d)-(\d\d)', r['date_fixed'] or r['date'] or '')
     if k and p and p['zone']:
         y = int(k[1] or r.get('year_inferred') or 1930); z = off(p['zone'], y, int(k[2]), int(k[3]), p['lon']); A = [alt(y, int(k[2]), int(k[3]), x, p['lat'], p['lon'], z) > -.833 for x in range(1440)]

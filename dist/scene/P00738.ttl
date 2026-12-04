@@ -20,7 +20,7 @@ s:P00738 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:placeText "ニース" ;
   sora:placeBasis "明記" ;
-  sora:verdict "日付なし・絞れない" ;
+  sora:verdict "日付なし・絞れる" ;
   sora:seasonWord "謝肉祭" ;
   sora:note "謝肉祭の花馬車の見物" ;
   geo:lat "43.7"^^xsd:decimal ;
