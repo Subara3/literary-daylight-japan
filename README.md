@@ -36,6 +36,7 @@
 - 青空文庫（[globis-university/aozorabunko-clean](https://huggingface.co/datasets/globis-university/aozorabunko-clean)、CC BY 4.0）
 - 国立国会図書館「[次世代デジタルライブラリー](https://lab.ndl.go.jp/dl/)」の全文テキストを加工して作成。国会図書館の本からの引用は、原本の画像で文字を確かめています。
 - Wikidata（CC0）
+- 地図の陸地の形は [Natural Earth](https://www.naturalearthdata.com/)（パブリックドメイン）。`scripts/map.py` で `site/map.json` にしています。
 
 ## 作り直す手順
 `scripts/` に取得・抽出・計算・出力のスクリプトがあります。全文（`data/raw/`）はリポジトリに入れていないので、取り直してから実行します。ふだんの順は次のとおりです。

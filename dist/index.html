@@ -15,33 +15,67 @@ button{font:inherit;padding:8px 18px;border:1px solid var(--line);border-radius:
 #tip{position:fixed;pointer-events:none;max-width:300px;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:8px 12px;font-size:13px;line-height:1.6;display:none;box-shadow:0 2px 8px #0002}
 .tw{border-collapse:collapse;font-size:14px;margin:10px 0 14px}.tw td,.tw th{padding:3px 14px 3px 0;text-align:left;font-weight:400;vertical-align:top}.tw th{color:var(--sub)}.tw .on td,.tw .on th{font-weight:700;color:var(--ink)}.big{font-size:18px;margin:8px 0}.mm{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;max-width:560px;font-size:15px}.mm button{padding:2px 0;border:0;background:none;text-align:left;text-decoration:underline;font-size:15px}.mm i{display:block;height:14px;background:var(--a);border-radius:0 4px 4px 0}.mm span{display:flex;align-items:center;gap:8px}h3{font-size:16px;margin:20px 0 4px}
 pre{background:var(--soft);padding:14px;overflow-x:auto;font-size:13px;line-height:1.6}.dot{fill:var(--a);fill-opacity:.55;stroke:var(--bg);cursor:pointer}.dot:focus{outline:none;stroke:var(--ink);stroke-width:2}
-</style></head><body><main>
+.hero{background:#0d112b;color:#eef0fa;padding:44px 20px 40px}.hw{max-width:1120px;margin:0 auto}
+.hero h1{font:600 clamp(30px,5.2vw,52px)/1.3 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;margin:0 0 4px;letter-spacing:.04em}
+.hero .voice{font-size:clamp(18px,2.4vw,24px);margin:0 0 6px;color:#eef0fa}.hl{color:#c9cdea;font-size:15px;margin:0 0 26px}
+.bar{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin:0 0 14px}
+.clock b{font:600 clamp(44px,8vw,72px)/1 system-ui,sans-serif;font-variant-numeric:tabular-nums}.clock span{margin-left:14px;color:#c9cdea;font-size:15px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.hero button,.hero input[type=date]{font:inherit;font-size:14px;padding:6px 14px;border:1px solid #ffffff55;border-radius:4px;background:#ffffff14;color:inherit;color-scheme:dark}
+.hero input[type=range]{width:min(300px,100%);accent-color:#ffc94a}.hero canvas{display:block;width:100%;border-radius:6px}
+#hq{margin:22px 0 26px;padding:0;border:0;min-height:180px}#hq p{font:500 clamp(19px,2.5vw,27px)/1.7 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;margin:0 0 8px}#hq footer{font-size:14px;color:#c9cdea}#hq a{color:inherit}
+#hq.in p,#hq.in footer{animation:fd .7s ease-out}@keyframes fd{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){#hq.in p,#hq.in footer{animation:none}}
+.jrow{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:28px;align-items:start}
+.pt{border-collapse:collapse;width:100%;font-size:15px}.pt th,.pt td{text-align:left;padding:6px 12px 6px 0;border-top:1px solid #ffffff22;font-weight:400;vertical-align:top}.pt td:nth-child(2),.pt td:nth-child(3),.pt th:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}.pt thead th{color:#c9cdea;font-size:13px;border-top:0}.pt .sep th,.pt .sep td{border-top:1px solid #ffffff77}
+.ramp{margin:20px 0 10px}.ramp i{display:block;height:12px;border-radius:3px}.ramp div{position:relative;height:22px;font-size:12px;color:#c9cdea}.ramp span{position:absolute;top:4px;transform:translateX(-50%);white-space:nowrap}.ramp span:first-child{transform:none}.ramp span:last-child{transform:translateX(-100%)}
+.hn{font-size:13px;color:#c9cdea;margin:0}
+@media(max-width:760px){.jrow{grid-template-columns:1fr}#hq{min-height:220px}.hero{padding:32px 16px}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 24px;margin:0 0 8px}.tiles div{border-top:2px solid var(--ink);padding:10px 0}.tiles b{display:block;font-size:34px;line-height:1.25;font-variant-numeric:tabular-nums}.tiles span{font-size:14px;color:var(--sub)}
+h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-top:18px;border-top:1px solid var(--line)}.fd span{color:var(--sub);margin-right:10px;font-variant-numeric:tabular-nums}
+#n button{padding:1px 10px;font-size:13px;margin-left:6px}
+</style></head><body>
+<header class="hero"><div class="hw">
 <h1>あの日の空はどう沈むか</h1>
 <p class="voice">「5時でもう外が暗いよ」</p>
-<h2 style="margin-top:8px">冬至の一日</h2>
-<p class="lead">濃いところが夜、中くらいが薄明（日の入りから空が暗くなるまで）、薄いところが昼です。縦の線が17時です。どれもその土地の時計の時刻です。</p>
+<p class="hl">小説・随筆・日記に書かれた時刻と空の明るさを、その日その場所の太陽の位置と並べました。</p>
+<div class="bar"><div class="clock"><b id="hc">17:00</b><span id="hd"></span></div>
+<div class="ctl"><button type="button" id="hp">止める</button><input type="range" id="hr" min="0" max="1439" step="1" aria-label="時刻"><input type="date" id="hdt" aria-label="日付"><button type="button" data-d="12-22">冬至</button><button type="button" data-d="06-21">夏至</button><button type="button" data-d="">今日</button></div></div>
+<canvas id="cw" role="img" aria-label="世界地図。昼と夜の境目と、場面のある場所"></canvas>
+<blockquote id="hq"></blockquote>
+<div class="jrow"><canvas id="cj" role="img" aria-label="日本とその周りの地図。昼と夜の境目と、場面のある場所"></canvas>
+<div><table class="pt" id="pt"></table>
+<div class="ramp"><i></i><div><span style="left:0">夜</span><span style="left:12.5%">-18度</span><span style="left:25%">-12度</span><span style="left:37.5%">-6度</span><span style="left:50%">0度</span><span style="left:100%">昼</span></div></div>
+<p class="hn">色は太陽の高さです。点は場面のある場所で、押すと下の一覧にその場所の場面が出ます。上の文は、日本の時計でこの時刻を書いた場面です。表の言葉は、その高さに合う言葉のうち、幅のいちばん狭いものです。</p></div></div>
+</div></header>
+<main>
+<div class="tiles" id="tiles"></div>
+<h2>わかったこと</h2>
+<h3 class="fd" style="margin-top:20px;border-top:0;padding-top:0"><span>1</span>同じ時計の17時に、根室は夜で、那覇はまだ昼です</h3>
+<p id="f1"></p>
+<p class="lead">冬至の一日です。濃いところが夜、中くらいが薄明（日の入りから空が暗くなるまで）、薄いところが昼です。縦の線が17時です。どれもその土地の時計の時刻です。</p>
 <div class="key"><span><i style="background:var(--day)"></i>昼</span><span><i style="background:var(--tw)"></i>薄明</span><span><i style="background:var(--night)"></i>夜</span></div>
 <div id="solstice"></div>
-<h2>本に書かれた北の夕方</h2>
+<h3>本に書かれた北の夕方</h3>
 <div class="trio" id="trio"></div>
+<h3>根室・札幌・東京・福岡・那覇の一年</h3>
+<p>上の段が日の出、下の段が日の入りです（2026年）。昼の時間は省いています。点線は17時です。</p>
+<div class="legend" id="lg1"></div>
+<div class="scroll" id="year1"></div>
+<h3 class="fd"><span>2</span>作家の言葉は、太陽の高さとおおむね合います</h3>
+<p id="f2"></p>
+<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さに置いた図です。0度が地平線で、左が沈んでいる側です。灰色の帯は、その言葉に合うとした高さの幅です。幅は薄明の区切り（-6度、-12度、-18度）に合わせ、前後に2度の余裕を足しました（<a href="ns#sky-dark">語彙</a>）。点を押すと場面が出ます。</p>
+<div class="scroll" id="alt"></div><div id="picked"></div>
+<h3 class="fd"><span>3</span>合わなかった場面を1つずつ読みました</h3>
+<p id="mmtext"></p>
+<div id="mm"></div>
+<h3 class="fd"><span>4</span>パリやロンドンの夏は、21時を過ぎても日が残ります</h3>
+<p id="f4"></p>
+<p>モスクワ・ロンドン・パリ・ニューヨークと東京です。それぞれの土地の時計の時刻です。春と秋の段差は、夏時間に切り替わるところです。データにはパリ29、モスクワ20、ロンドン13の場面があります。</p>
+<div class="legend" id="lg2"></div>
+<div class="scroll" id="year2"></div>
 <h2>日付と時刻から空を調べる</h2>
 <p>場所と日付と時刻を入れると、そのときの太陽の高さと、どの言葉が合うかが出ます。近い空を書いた場面も下に並びます。</p>
 <div class="f"><select id="tp" aria-label="場所"></select><input type="date" id="td" aria-label="日付"><input type="time" id="tt" value="17:00" aria-label="時刻"></div>
 <div id="tool"></div>
-<h2>根室・札幌・東京・福岡・那覇の日の出・日の入り</h2>
-<p>上の段が日の出、下の段が日の入りです（2026年）。昼の時間は省いています。日本中が同じ時刻を使っているので、東の根室と西の那覇では、冬の日の入りが2時間ちがいます。点線は17時です。</p>
-<div class="legend" id="lg1"></div>
-<div class="scroll" id="year1"></div>
-<h2>世界の日の出・日の入り</h2>
-<p>モスクワ・ロンドン・パリ・ニューヨークと東京です。それぞれの土地の時計の時刻です。春と秋の段差は、夏時間に切り替わるところです。データにはパリ29、モスクワ20、ロンドン13の場面があります。</p>
-<div class="legend" id="lg2"></div>
-<div class="scroll" id="year2"></div>
-<h2>空の言葉と太陽の高さ</h2>
-<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さに置いた図です。0度が地平線で、左が沈んでいる側です。灰色の帯は、その言葉に合うとした高さの幅です。幅は薄明の区切り（-6度、-12度、-18度）に合わせ、前後に2度の余裕を足しました（<a href="ns#sky-dark">語彙</a>）。点を押すと場面が出ます。</p>
-<div class="scroll" id="alt"></div><div id="picked"></div>
-<h2>計算と合わなかった場面</h2>
-<p id="mmtext"></p>
-<div id="mm"></div>
 <h2>場面を読む</h2>
 <div class="f"><input type="search" id="q" placeholder="作家、作品、場所、本文" aria-label="検索"><select id="sky" aria-label="空の言葉"><option value="">空の言葉すべて</option></select><select id="kind" aria-label="種類"><option value="">種類すべて</option></select><select id="vd" aria-label="計算との照合"><option value="">照合すべて</option><option value="ok">計算と合う</option><option value="ng">計算と合わない</option></select><label><input type="checkbox" id="north"> 北海道・樺太・千島</label><label><input type="checkbox" id="winter"> 冬</label></div>
 <p class="src">日付と場所がわかる場面には、その日の昼・薄明・夜の帯を付けました。帯の付いた場面から並べています。</p><p class="src" id="n"></p><div id="list"></div><button id="more">続きを出す</button>
@@ -50,7 +84,7 @@ pre{background:var(--soft);padding:14px;overflow-x:auto;font-size:13px;line-heig
 <p>場面ひとつずつにURIがあります（例：<a href="scene/A00061">scene/A00061</a>）。作家は<a href="https://www.wikidata.org/">Wikidata</a>・<a href="https://id.ndl.go.jp/auth/ndla">国立国会図書館の典拠</a>・VIAFに、作品と場所はWikidataに、日付は<a href="http://datetime.hutime.org/">HuTime</a>の暦のデータにつないでいます。<span id="links"></span></p>
 <p>ライセンスは<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>です。</p>
 <h2>もとにしたもの</h2>
-<p>本文は<a href="https://www.aozora.gr.jp/">青空文庫</a>（<a href="https://huggingface.co/datasets/globis-university/aozorabunko-clean">globis-university/aozorabunko-clean</a>、CC BY 4.0）と、国立国会図書館の<a href="https://lab.ndl.go.jp/dl/">次世代デジタルライブラリー</a>から引用しました。場所・作家・作品の番号は<a href="https://www.wikidata.org/">Wikidata</a>、作家の典拠は国立国会図書館の<a href="https://id.ndl.go.jp/auth/ndla">Web NDL Authorities</a>、旧暦の換算は<a href="http://datetime.hutime.org/">HuTime</a>です。日の出・日の入りと太陽の高さは、NOAAの近似式と当時の標準時で計算しました。</p>
+<p>本文は<a href="https://www.aozora.gr.jp/">青空文庫</a>（<a href="https://huggingface.co/datasets/globis-university/aozorabunko-clean">globis-university/aozorabunko-clean</a>、CC BY 4.0）と、国立国会図書館の<a href="https://lab.ndl.go.jp/dl/">次世代デジタルライブラリー</a>から引用しました。場所・作家・作品の番号は<a href="https://www.wikidata.org/">Wikidata</a>、作家の典拠は国立国会図書館の<a href="https://id.ndl.go.jp/auth/ndla">Web NDL Authorities</a>、旧暦の換算は<a href="http://datetime.hutime.org/">HuTime</a>です。日の出・日の入りと太陽の高さは、NOAAの近似式と当時の標準時で計算しました。地図の陸地の形は<a href="https://www.naturalearthdata.com/">Natural Earth</a>です。</p>
 </main><div id="tip"></div>
 <script>
 const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -68,8 +102,70 @@ const card=x=>`<div class="card"><div>${E(x.quote)}</div>${x.day?strip(x.day,mn(
 const ng=x=>/合わない|該当なし/.test(x.verdict||''),ok=x=>/合う/.test(x.verdict||'');
 const rad=Math.PI/180,alt=(y,m,d,min,lat,lon,off)=>{const ut=min/60-off,n=Math.round((Date.UTC(y,m-1,d)-Date.UTC(y,0,1))/864e5)+1,g=2*Math.PI/365*(n-1+(ut-12)/24),eq=229.18*(7.5e-5+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g)),dc=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g),ha=((ut*60+eq+4*lon)/4-180)*rad,L=lat*rad;return Math.asin(Math.sin(L)*Math.sin(dc)+Math.cos(L)*Math.cos(dc)*Math.cos(ha))/rad};
 const tzoff=(z,y,m,d,lon)=>{if(z=='Asia/Tokyo'&&y<1888)return lon/15;try{const o={};new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'}).formatToParts(new Date(Date.UTC(y,m-1,d,12))).forEach(p=>o[p.type]=+p.value);return (Date.UTC(o.year,o.month-1,o.day,o.hour,o.minute,o.second)-Date.UTC(y,m-1,d,12))/36e5}catch(e){return lon/15}};
-Promise.all(['view.json','daylight.json'].map(u=>fetch(u).then(r=>r.json()))).then(([S,Y])=>{
- const by=Object.fromEntries(S.map(x=>[x.id,x]));
+const AM=['dawn_begin','getting_light','sunrise'],PM=['sunset','dusk','getting_dark'],ORD=['dawn_begin','getting_light','sunrise','sun_low','sun_up','light','sunset','getting_dark','dusk','dark'];
+Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.json()))).then(([S,Y,MAP])=>{
+ const by=Object.fromEntries(S.map(x=>[x.id,x]));let pin=null,redraw=()=>{};
+ // 空の動く地図
+ {const pad=n=>String(n).padStart(2,'0'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,SPEED=5;
+ const STOPS=[[-24,13,17,43],[-18,16,22,56],[-12,40,44,98],[-6,110,84,140],[-2,214,120,120],[0,244,160,100],[4,248,214,150],[10,200,224,244],[24,176,212,242]],LUT=new Uint8ClampedArray(768),LUT2=new Uint8ClampedArray(768);
+ for(let i=0;i<256;i++){const a=-24+i/255*48;let k=1;while(k<STOPS.length-1&&STOPS[k][0]<a)k++;const p=STOPS[k-1],q=STOPS[k],f=Math.max(0,Math.min(1,(a-p[0])/(q[0]-p[0]))),w=.14+.36*i/255;for(let c=0;c<3;c++){const v=p[c+1]+(q[c+1]-p[c+1])*f;LUT[i*3+c]=v;LUT2[i*3+c]=v+(255-v)*w}}
+ $('.ramp i').style.background=`linear-gradient(to right,${STOPS.map(s=>`rgb(${s[1]},${s[2]},${s[3]}) ${((s[0]+24)/48*100).toFixed(1)}%`).join(',')})`;
+ const CITY=[['根室',43.33,145.58,'Asia/Tokyo',1],['札幌',43.06,141.35,'Asia/Tokyo',-1],['東京',35.68,139.76,'Asia/Tokyo',1],['福岡',33.59,130.4,'Asia/Tokyo',-1],['那覇',26.21,127.68,'Asia/Tokyo',1],['モスクワ',55.75,37.62,'Europe/Moscow',1],['ロンドン',51.51,-.13,'Europe/London',-1],['パリ',48.86,2.35,'Europe/Paris',1],['ニューヨーク',40.71,-74.01,'America/New_York',1]];
+ // 場面のある場所
+ const nameOf=Object.fromEntries(Y.places.map(p=>[p[1]+','+p[2],p[0]])),JP=new Set(Y.places.filter(p=>p[3]=='Asia/Tokyo').map(p=>p[1]+','+p[2])),G={};
+ S.forEach(x=>{if(x.lat==null||/-2$/.test(x.id))return;const k=x.lat+','+x.lon;(G[k]=G[k]||{lat:x.lat,lon:x.lon,n:0,name:nameOf[k]||x.place}).n++});const PTS=Object.values(G).sort((a,b)=>b.n-a.n);
+ // 太陽
+ const doy=(y,m,d)=>Math.round((Date.UTC(y,m-1,d)-Date.UTC(y,0,1))/864e5)+1;
+ const sun=(y,m,d,ut)=>{const g=2*Math.PI/365*(doy(y,m,d)-1+(ut/60-12)/24);return [.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g),229.18*(7.5e-5+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g))]};
+ const altAt=(dc,eq,ut,lat,lon)=>Math.asin(Math.sin(lat*rad)*Math.sin(dc)+Math.cos(lat*rad)*Math.cos(dc)*Math.cos(((ut+eq+4*lon)/4-180)*rad))/rad;
+ const DEF=Object.fromEntries(ORD.map(k=>{const z=Y.alt[k];return [k,k=='sunrise'||k=='sunset'?z:[z[0]<=-90?-90:z[0]+2,z[1]>=90?90:z[1]-2]]}));
+ const word=(a,up)=>{let b='',bw=1e9,bc=1e9;ORD.forEach(k=>{const z=DEF[k];if(a<z[0]||a>z[1]||(AM.includes(k)&&!up)||(PM.includes(k)&&up))return;const w=z[1]-z[0],c=Math.abs(a-(z[0]+z[1])/2);if(w<bw-1e-9||(Math.abs(w-bw)<1e-9&&c<bc)){b=k;bw=w;bc=c}});return SKY[b]||''};
+ // 地図
+ const mk=(id,rings,x0,x1,y0,y1,kx,gw,gh)=>{const cv=$(id),m={cv,ctx:cv.getContext('2d'),x0,x1,y0,y1,gw,gh,w:0,o1:document.createElement('canvas'),o2:document.createElement('canvas'),ch:new Float64Array(gw)};
+  m.o1.width=m.o2.width=gw;m.o1.height=m.o2.height=gh;m.c1=m.o1.getContext('2d');m.c2=m.o2.getContext('2d');m.i1=m.c1.createImageData(gw,gh);m.i2=m.c2.createImageData(gw,gh);
+  m.X=lon=>(lon-x0)/(x1-x0)*m.w;m.Y=lat=>(y1-lat)/(y1-y0)*m.h;
+  m.size=()=>{const w=cv.clientWidth;if(!w||w==m.w)return false;const dpr=Math.min(2,devicePixelRatio||1);m.w=w;m.h=Math.round(w/((x1-x0)*kx/(y1-y0)));cv.style.height=m.h+'px';cv.width=Math.round(w*dpr);cv.height=Math.round(m.h*dpr);m.dpr=dpr;
+   const p=new Path2D();rings.forEach(r=>{for(let i=0;i<r.length;i+=2)i?p.lineTo(m.X(r[i]),m.Y(r[i+1])):p.moveTo(m.X(r[i]),m.Y(r[i+1]));p.closePath()});m.path=p;
+   m.pts=PTS.filter(q=>q.lon>x0&&q.lon<x1&&q.lat>y0&&q.lat<y1).map(q=>({q,x:m.X(q.lon),y:m.Y(q.lat)}));return true};
+  return m};
+ const MW=mk('#cw',MAP.w,-180,180,-58,78,1,240,91),MJ=mk('#cj',MAP.j,121,157,23.5,54.5,Math.cos(39*rad),72,62),MAPS=[MW,MJ];
+ const paint=(m,dc,eq,ut,labs)=>{const {gw,gh,ctx}=m,d1=m.i1.data,d2=m.i2.data,sd=Math.sin(dc),cd=Math.cos(dc);
+  for(let i=0;i<gw;i++)m.ch[i]=Math.cos(((ut+eq+4*(m.x0+(i+.5)/gw*(m.x1-m.x0)))/4-180)*rad);
+  for(let j=0,o=0;j<gh;j++){const L=(m.y1-(j+.5)/gh*(m.y1-m.y0))*rad,sl=Math.sin(L)*sd,cl=Math.cos(L)*cd;for(let i=0;i<gw;i++,o+=4){let k=Math.floor((Math.asin(sl+cl*m.ch[i])/rad+24)/48*255);k=(k<0?0:k>255?255:k)*3;d1[o]=LUT[k];d1[o+1]=LUT[k+1];d1[o+2]=LUT[k+2];d1[o+3]=255;d2[o]=LUT2[k];d2[o+1]=LUT2[k+1];d2[o+2]=LUT2[k+2];d2[o+3]=255}}
+  m.c1.putImageData(m.i1,0,0);m.c2.putImageData(m.i2,0,0);ctx.setTransform(m.dpr,0,0,m.dpr,0,0);ctx.imageSmoothingEnabled=true;ctx.drawImage(m.o1,0,0,m.w,m.h);ctx.save();ctx.clip(m.path,'evenodd');ctx.drawImage(m.o2,0,0,m.w,m.h);ctx.restore();
+  const small=m.w<500&&m==MW;ctx.lineWidth=1;ctx.strokeStyle='rgba(13,17,43,.55)';ctx.fillStyle='rgba(255,255,255,.92)';
+  for(let i=m.pts.length-1;i>=0;i--){const p=m.pts[i],r=Math.min(7,1.6+Math.sqrt(p.q.n)*.55)*(small?.6:1);ctx.beginPath();ctx.arc(p.x,p.y,r,0,7);ctx.fill();ctx.stroke()}
+  if(cur&&cur.lon>m.x0&&cur.lon<m.x1&&cur.lat>m.y0&&cur.lat<m.y1){ctx.beginPath();ctx.arc(m.X(cur.lon),m.Y(cur.lat),small?7:11,0,7);ctx.strokeStyle='#0d112b';ctx.lineWidth=5;ctx.stroke();ctx.strokeStyle='#ffc94a';ctx.lineWidth=2.5;ctx.stroke()}
+  ctx.font=`600 ${small?11:13}px system-ui,"Hiragino Sans","Yu Gothic UI",sans-serif`;ctx.textBaseline='middle';ctx.lineJoin='round';
+  labs.forEach(([name,lat,lon,side,dy])=>{const x=m.X(lon),y=m.Y(lat);ctx.beginPath();ctx.arc(x,y,3.5,0,7);ctx.strokeStyle='#0d112b';ctx.lineWidth=3.5;ctx.stroke();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();ctx.textAlign=side>0?'left':'right';ctx.strokeStyle='rgba(13,17,43,.85)';ctx.lineWidth=3.5;ctx.strokeText(name,x+side*8,y+dy);ctx.fillStyle='#fff';ctx.fillText(name,x+side*8,y+dy)})};
+ // 状態
+ const n0=new Date();let D=[n0.getFullYear(),n0.getMonth()+1,n0.getDate()],t=1020,start=780,end=1230,playing=!reduce,dirty=true,cur=null,shownAt=-1e9,OFF=[],EL=[],lastMin=-1;const recent=[];
+ const mOf=x=>{const m=/^(?:\d{4}-)?(\d\d)(?:-\d\d)?$/.exec(x.date||'');if(m){const k=+m[1];return [k==1?12:k-1,k,k%12+1]}const s=x.season||'';return /冬/.test(s)?[12,1,2]:/秋/.test(s)?[9,10,11]:/夏/.test(s)?[6,7,8]:/春/.test(s)?[3,4,5]:null};
+ const POOL=S.filter(x=>x.time&&x.lat!=null&&JP.has(x.lat+','+x.lon)&&x.quote.length<=90&&!x.weak&&!ng(x)&&!/-2$/.test(x.id)).map(x=>({x,t:mn(x.time),ms:mOf(x)})).filter(o=>o.ms&&o.t!=null);
+ const show=x=>{const q=$('#hq');q.innerHTML=`<p>${E(x.quote)}</p><footer>${E(x.author)}『${E(x.title)}』　${E(x.place||'')}　${dt(x.date)}　${x.time}　<a href="scene/${x.id}">この場面のページ</a></footer>`;q.classList.remove('in');void q.offsetWidth;q.classList.add('in')};
+ const pick=force=>{const now=performance.now();if(!force&&now-shownAt<5000)return;let c=EL.filter(o=>Math.abs(o.t-t)<=12&&!recent.includes(o.x.id));
+  if(force||!cur){const s=[...EL].sort((a,b)=>Math.abs(a.t-t)-Math.abs(b.t-t));c=s.slice(0,1)}if(!c.length)return;const o=c[Math.random()*c.length|0];if(cur&&o.x.id==cur.id)return;cur=o.x;recent.push(cur.id);if(recent.length>12)recent.shift();shownAt=now;show(cur);dirty=true};
+ const setDate=(y,m,d)=>{D=[y,m,d];$('#hdt').value=`${y}-${pad(m)}-${pad(d)}`;OFF=CITY.map(c=>tzoff(c[3],y,m,d,c[2]));EL=POOL.filter(o=>o.ms.includes(m));
+  const cross=(c,h)=>{for(let i=720;i<1440;i++)if(alt(y,m,d,i,c[1],c[2],9)<h)return i;return 1380};start=Math.max(600,cross(CITY[0],-.833)-100);end=Math.min(1425,cross(CITY[4],-12)+40);lastMin=-1;dirty=true};
+ const render=()=>{dirty=false;const [y,m,d]=D,ut=t-540,[dc,eq]=sun(y,m,d,ut),tm=Math.floor(t);
+  const loc=i=>((tm-540+OFF[i]*60)%1440+1440)%1440;
+  const sm=MW.w<500;paint(MW,dc,eq,ut,[5,6,7,8,2].map(i=>[CITY[i][0]+(sm?'':' '+hm(Math.round(loc(i)))),CITY[i][1],CITY[i][2],sm&&i==8?-1:CITY[i][4],i==7?9:i==6?-7:0]));
+  paint(MJ,dc,eq,ut,[0,1,2,3,4].map(i=>[CITY[i][0],CITY[i][1],CITY[i][2],CITY[i][4],0]));
+  if(tm!=lastMin){lastMin=tm;$('#hc').textContent=hm(tm);$('#hd').textContent=`${m}月${d}日　日本の時計`;$('#hr').value=tm;const [dc2,eq2]=sun(y,m,d,ut+1);
+   $('#pt').innerHTML='<thead><tr><th>場所</th><th>時計</th><th>太陽の高さ</th><th>空の言葉</th></tr></thead>'+CITY.map((c,i)=>{const a=altAt(dc,eq,ut,c[1],c[2]),up=altAt(dc2,eq2,ut+1,c[1],c[2])>a;return `<tr${i==5?' class="sep"':''}><th>${c[0]}</th><td>${hm(Math.round(loc(i)))}</td><td>${a.toFixed(1)}度</td><td>${word(a,up)}</td></tr>`}).join('')}};
+ // 操作
+ const hp=$('#hp'),lab=()=>{hp.textContent=playing?'止める':'動かす'};lab();hp.onclick=()=>{playing=!playing;lab()};
+ $('#hr').oninput=e=>{t=+e.target.value;playing=false;lab();pick(true);dirty=true};
+ $('#hdt').oninput=e=>{const m=/^(\d+)-(\d\d)-(\d\d)$/.exec(e.target.value);if(m){setDate(+m[1],+m[2],+m[3]);pick(true)}};
+ document.querySelectorAll('.ctl button[data-d]').forEach(b=>b.onclick=()=>{const v=b.dataset.d,q=new Date();v?setDate(q.getFullYear(),+v.slice(0,2),+v.slice(3)):setDate(q.getFullYear(),q.getMonth()+1,q.getDate());t=reduce?1020:start;pick(true)});
+ const near=(m,e)=>{const r=m.cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,bd=196;m.pts.forEach(p=>{const v=(p.x-x)**2+(p.y-y)**2;if(v<bd){bd=v;b=p}});return b};
+ MAPS.forEach(m=>{m.cv.onpointermove=e=>{const p=near(m,e);m.cv.style.cursor=p?'pointer':'';if(!p){$('#tip').style.display='none';return}const [dc,eq]=sun(D[0],D[1],D[2],t-540);tip(e,`${E(p.q.name)}<br>${p.q.n}場面<br>太陽の高さ ${altAt(dc,eq,t-540,p.q.lat,p.q.lon).toFixed(1)}度`)};
+  m.cv.onpointerleave=()=>$('#tip').style.display='none';m.cv.onclick=e=>{const p=near(m,e);if(p){pin=p.q;redraw();$('#q').scrollIntoView({behavior:'smooth',block:'start'})}}});
+ let vis=true,last=performance.now();if('IntersectionObserver' in window)new IntersectionObserver(e=>vis=e[0].isIntersecting).observe($('.hero'));
+ const fit=()=>{MAPS.forEach(m=>{if(m.size())dirty=true})};addEventListener('resize',fit);
+ setDate(...D);t=reduce?1020:start;fit();pick(true);
+ const loop=now=>{const s=Math.min(.1,(now-last)/1000);last=now;if(playing&&vis&&!document.hidden){t+=s*SPEED;if(t>end||t>=1440)t=start;dirty=true;pick(false)}if(dirty&&MW.w)render();requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+
  $('#trio').innerHTML=['A01847','K00085','A01316'].map(i=>by[i]).filter(Boolean).map(x=>`<blockquote>${E(x.quote)}<div class="src"><a href="${E(x.card)}">${E(x.author)}『${E(x.title)}』</a>　${E(x.place)}</div></blockquote>`).join('');
  // 冬至
  const sol=()=>{const Z=Y['冬至'],box=$('#solstice'),W=Math.max(300,Math.min(840,box.clientWidth)),nw=W<560,row=36,L=nw?62:80,R=nw?44:150,H=Object.keys(Z).length*row+30,X=m=>L+m/1440*(W-L-R);let g='';
@@ -98,7 +194,6 @@ Promise.all(['view.json','daylight.json'].map(u=>fetch(u).then(r=>r.json()))).th
  function tip(e,h){const t=$('#tip');t.innerHTML=h;t.style.display='block';t.style.left=Math.min(innerWidth-t.offsetWidth-8,e.clientX+14)+'px';t.style.top=Math.min(innerHeight-t.offsetHeight-8,e.clientY+14)+'px'}
  // 調べる道具
  {const P=Y.places,tp=$('#tp'),td=$('#td'),tt=$('#tt');P.forEach((p,i)=>tp.add(new Option(p[0],i)));tp.value=Math.max(0,P.findIndex(p=>p[0]=='札幌'));const now=new Date();td.value=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
- const AM=['dawn_begin','getting_light','sunrise'],PM=['sunset','dusk','getting_dark'],ORD=['dawn_begin','getting_light','sunrise','sun_low','sun_up','light','sunset','getting_dark','dusk','dark'];
  const run=()=>{const p=P[tp.value],m=/^(\d+)-(\d\d)-(\d\d)$/.exec(td.value),t=mn(tt.value);if(!p||!m||t==null){$('#tool').innerHTML='';return}
   const y=+m[1],mo=+m[2],d=+m[3],off=tzoff(p[3],y,mo,d,p[2]),A=Array.from({length:1441},(_,i)=>alt(y,mo,d,i,p[1],p[2],off)),cr=(h,up)=>{for(let i=1;i<1440;i++)if((A[i]>h)!=(A[i-1]>h)&&(A[i]>h)==up)return i;return null},dy=[cr(-6,true),cr(-.833,true),cr(-.833,false),cr(-6,false)],a=A[t],up=A[Math.min(1440,t+1)]>A[t];
   const fit=k=>{const z=Y.alt[k];return (i)=>A[i]>=z[0]&&A[i]<=z[1]&&!(AM.includes(k)&&A[Math.min(1440,i+1)]<=A[i])&&!(PM.includes(k)&&A[Math.min(1440,i+1)]>A[i])};
@@ -112,13 +207,17 @@ Promise.all(['view.json','daylight.json'].map(u=>fetch(u).then(r=>r.json()))).th
  [tp,td,tt].forEach(e=>e.addEventListener('input',run));run()}
  // 合わなかった場面の内訳
  {const D=S.filter(x=>/^日付あり/.test(x.verdict||'')),N=S.filter(ng),C={};N.forEach(x=>C[x.mismatch||'わからない']=(C[x.mismatch||'わからない']||0)+1);const K=Object.keys(C).sort((a,b)=>(a=='わからない')-(b=='わからない')||C[b]-C[a]),mx=Math.max(...Object.values(C));
- $('#mmtext').textContent=`日付・時刻・場所がそろう${D.length}場面のうち、${D.filter(ok).length}場面は言葉と計算が合いました。月だけわかる場面や日付のない場面も入れると、合わなかったのは${N.length}場面です。1場面ずつ読んで、理由を分けました。押すと下の一覧に出ます。`;
+ const nS=new Set(S.map(x=>x.id.replace(/-2$/,''))).size,nW=new Set(S.map(x=>x.author+'\t'+x.title)).size,nA=new Set(S.map(x=>x.author_id)).size,nOk=D.filter(ok).length;
+ $('#tiles').innerHTML=[[nS.toLocaleString(),'場面'],[nW,'作品'],[nA,'作家'],[`${nOk}/${D.length}`,'日付・時刻・場所がそろう場面のうち、言葉と計算が合った数']].map(v=>`<div><b>${v[0]}</b><span>${v[1]}</span></div>`).join('');
+ $('#f2').textContent=`日付・時刻・場所がそろう${D.length}場面のうち、${nOk}場面（${Math.round(nOk/D.length*100)}%）で、書かれた言葉と計算した太陽の高さが合いました。`;
+ {const Z=Y['冬至'],jf=m=>`${m/60|0}時${m%60}分`,df=Z['那覇'][2]-Z['根室'][2];$('#f1').textContent=`冬至の日の入りは根室が${jf(Z['根室'][2])}、那覇が${jf(Z['那覇'][2])}で、${df/60|0}時間${df%60}分ちがいます。日本中が同じ時刻を使っているので、東と西で空がずれます。`;const mx=k=>jf(Math.max(...Y[k].map(v=>v[2])));$('#f4').textContent=`一年でいちばん遅い日の入りは、パリが${mx('パリ')}、ロンドンが${mx('ロンドン')}、モスクワが${mx('モスクワ')}、ニューヨークが${mx('ニューヨーク')}、東京が${mx('東京')}です。`}
+ $('#mmtext').textContent=`月だけわかる場面や日付のない場面も入れると、計算と合わなかったのは${N.length}場面です。理由を分けました。押すと下の一覧に出ます。`;
  $('#mm').innerHTML=`<div class="mm">${K.map(k=>`<button data-k="${k}">${k}</button><span><i style="width:calc((100% - 40px)*${(C[k]/mx).toFixed(3)})"></i>${C[k]}</span>`).join('')}</div>`;
  K.forEach(k=>$('#vd').add(new Option('合わない：'+k,k)));$('#mm').onclick=e=>{const k=e.target.dataset?.k;if(k){$('#vd').value=k;$('#vd').dispatchEvent(new Event('input'));$('#q').scrollIntoView({behavior:'smooth',block:'start'})}};
- $('#links').textContent=`いまは${new Set(S.map(x=>x.id.replace(/-2$/,''))).size}場面、${new Set(S.map(x=>x.author+'	'+x.title)).size}作品、${new Set(S.map(x=>x.author_id)).size}作家です。`}
+ $('#links').textContent=`いまは${nS}場面、${nW}作品、${nA}作家です。`}
  // 一覧
  for(const k in SKY)$('#sky').add(new Option(SKY[k],k));[...new Set(S.map(x=>x.kind))].forEach(k=>$('#kind').add(new Option(k,k)));let n=20;
- const SL=[...S.filter(x=>x.day),...S.filter(x=>!x.day)];const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=SL.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote).toLowerCase().includes(q))&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(v=>!v||(v=='ok'?ok(x):v=='ng'?ng(x):ng(x)&&(x.mismatch||'わからない')==v))($('#vd').value)&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').textContent=F.length+'件';$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
- ['q','sky','kind','vd','north','winter'].forEach(i=>$('#'+i).addEventListener('input',()=>{n=20;draw()}));$('#more').onclick=()=>{n+=40;draw()};draw();
+ const SL=[...S.filter(x=>x.day),...S.filter(x=>!x.day)];const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=SL.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote).toLowerCase().includes(q))&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(v=>!v||(v=='ok'?ok(x):v=='ng'?ng(x):ng(x)&&(x.mismatch||'わからない')==v))($('#vd').value)&&(!pin||(x.lat==pin.lat&&x.lon==pin.lon))&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').innerHTML=F.length+'件'+(pin?`　地図で選んだ場所：${E(pin.name)}<button type="button">解除</button>`:'');$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
+ ['q','sky','kind','vd','north','winter'].forEach(i=>$('#'+i).addEventListener('input',()=>{n=20;draw()}));$('#more').onclick=()=>{n+=40;draw()};$('#n').onclick=e=>{if(e.target.tagName=='BUTTON'){pin=null;draw()}};redraw=()=>{n=20;draw()};draw();
 });
 </script></body></html>
