@@ -4,9 +4,11 @@
 3. pickup.py の拾い方で候補を出し、あれば monthly_issue.md に書く（ワークフローがIssueにする）
 4. data/aozora_seen.txt を更新する（取れなかった作品は次の回に回す）
 候補を場面として採るかどうかは、人が data/JUDGE.md の決まりで読んで決める"""
-import sys, os, zipfile, csv, io, re, time, pathlib, urllib.request, collections, datetime
-R = pathlib.Path(__file__).resolve().parent.parent; sys.path.insert(0, str(R/'scripts'))
-from pickup import clean, pick
+import sys, pathlib
+R = pathlib.Path(__file__).resolve().parent.parent
+sys.path[:] = [x for x in sys.path if pathlib.Path(x or '.').resolve() != R/'scripts']  # scripts/select.py が標準の select と同じ名前なので、検索先から外す
+import os, zipfile, csv, io, re, time, urllib.request, collections, datetime, importlib.util
+_s = importlib.util.spec_from_file_location('pickup', R/'scripts/pickup.py'); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); clean, pick = _m.clean, _m.pick
 UA = {'User-Agent': 'literary-daylight-dataset/0.1 (research script)'}; LIMIT = 400
 get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read(40_000_000)
 S = R/'data/aozora_seen.txt'; seen = set(S.read_text(encoding='utf-8').split())
