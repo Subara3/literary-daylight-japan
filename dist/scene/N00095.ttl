@@ -23,6 +23,7 @@ s:N00095 a sora:Scene ;
   sora:note "トラックで二時間余り走った後" ;
   geo:lat "49.21"^^xsd:decimal ;
   geo:long "119.77"^^xsd:decimal ;
-  sora:radiusKm "80"^^xsd:decimal .
+  sora:radiusKm "80"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q986724> .
 <https://www.aozora.gr.jp/cards/001569/card56723.html> a schema:Book ; schema:name "永久凍土地帯"@ja ; schema:author p:a001569 ; sora:translated false ; sora:baseText "中谷宇吉郎紀行集　アラスカの氷河（岩波文庫、岩波書店）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "najuful"@ja .
 p:a001569 a schema:Person ; schema:name "中谷宇吉郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1569.html> ; schema:sameAs <http://www.wikidata.org/entity/Q218021>, <http://id.ndl.go.jp/auth/ndlna/00052941>, <http://viaf.org/viaf/30921664> .

@@ -23,7 +23,7 @@ cards = collections.defaultdict(list)
 for r in rows:
     if r['id'] in P and r.get('v') == 'fix': cards[P[r['id']]['card']].append(r)
 norm = lambda s: re.sub(r'[\s／【】]', '', s)
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     m = re.search(r'"図書カードURL": ?"([^"]+)"', l)
     if not m or m.group(1) not in cards: continue
     d = json.loads(l); t = norm(d['text'])+norm(' '.join(str(v) for v in d['meta'].values()))

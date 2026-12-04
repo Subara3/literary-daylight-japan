@@ -32,6 +32,7 @@ s:P00995 a sora:Scene ;
   geo:lat "36.78"^^xsd:decimal ;
   geo:long "138.79"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11555123> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1922-10-23> .
 <https://www.aozora.gr.jp/cards/000162/card56933.html> a schema:Book ; schema:name "みなかみ紀行"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "みなかみ紀行（中公文庫、中央公論社）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "岡村和彦"@ja .
 p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .

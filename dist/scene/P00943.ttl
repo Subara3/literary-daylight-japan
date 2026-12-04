@@ -27,7 +27,8 @@ s:P00943 a sora:Scene ;
   sora:note "同作冒頭に「初夏のハンガリヤの野」。夜中三時に陽が照るという描写（実際の日の出より早い）" ;
   geo:lat "47.5"^^xsd:decimal ;
   geo:long "19.04"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1781> .
 <https://www.aozora.gr.jp/cards/000168/card2155.html> a schema:Book ; schema:name "罌粟の中"@ja ; schema:author p:a000168 ; sora:translated false ; sora:baseText "機械・春は馬車に乗って（新潮文庫、新潮社）"@ja ; sora:inputBy "MAMI"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000168 a schema:Person ; schema:name "横光利一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person168.html> ; schema:sameAs <http://www.wikidata.org/entity/Q908573>, <http://id.ndl.go.jp/auth/ndlna/00096093>, <http://viaf.org/viaf/71520132> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -28,6 +28,7 @@ s:M00220 a sora:Scene ;
   geo:lat "-37.03"^^xsd:decimal ;
   geo:long "-73.15"^^xsd:decimal ;
   sora:radiusKm "40"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3873> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-10-26> .
 <https://www.aozora.gr.jp/cards/001021/card50119.html> a schema:Book ; schema:name "南半球五万哩"@ja ; schema:author p:a001021 ; sora:translated false ; sora:baseText "井上円了・世界旅行記（柏書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001021 a schema:Person ; schema:name "井上円了"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1021.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1414939>, <http://id.ndl.go.jp/auth/ndlna/00019450>, <http://viaf.org/viaf/8190908> .

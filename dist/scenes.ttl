@@ -11,12 +11,12 @@
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://subara3.github.io/literary-daylight-japan/> a schema:Dataset, void:Dataset ; schema:name "あの日の空はどう沈むか"@ja ; dcterms:title "あの日の空はどう沈むか"@ja ; dcterms:description "日本の小説・随筆・日記に書かれた時刻と空の明るさを、その日その場所の太陽の位置の計算と並べたデータ"@ja ; schema:license <https://creativecommons.org/licenses/by/4.0/> ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ; dcterms:modified "2026-12-04"^^xsd:date ; dcterms:source <https://www.aozora.gr.jp/>, <https://lab.ndl.go.jp/dl/>, <https://huggingface.co/datasets/globis-university/aozorabunko-clean> ; void:dataDump <https://subara3.github.io/literary-daylight-japan/scenes.ttl>, <https://subara3.github.io/literary-daylight-japan/scenes.jsonld> ; void:vocabulary <https://subara3.github.io/literary-daylight-japan/ns#> ; void:uriSpace "https://subara3.github.io/literary-daylight-japan/scene/" ; void:exampleResource s:A00061 ; void:entities 1571 .
-<https://subara3.github.io/literary-daylight-japan/#places-wikidata> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <https://www.wikidata.org/> ; void:linkPredicate schema:contentLocation ; void:triples 1111 .
+<https://subara3.github.io/literary-daylight-japan/> a schema:Dataset, void:Dataset ; schema:name "あの日の空はどう沈むか"@ja ; dcterms:title "あの日の空はどう沈むか"@ja ; dcterms:description "日本の小説・随筆・日記に書かれた時刻と空の明るさを、その日その場所の太陽の位置の計算と並べたデータ"@ja ; schema:license <https://creativecommons.org/licenses/by/4.0/> ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> ; dcterms:modified "2026-12-04"^^xsd:date ; dcterms:source <https://www.aozora.gr.jp/>, <https://lab.ndl.go.jp/dl/>, <https://huggingface.co/datasets/globis-university/aozorabunko-clean> ; void:dataDump <https://subara3.github.io/literary-daylight-japan/scenes.ttl>, <https://subara3.github.io/literary-daylight-japan/scenes.jsonld> ; void:vocabulary <https://subara3.github.io/literary-daylight-japan/ns#> ; void:uriSpace "https://subara3.github.io/literary-daylight-japan/scene/" ; void:exampleResource s:A00061 ; void:entities 1579 .
+<https://subara3.github.io/literary-daylight-japan/#places-wikidata> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <https://www.wikidata.org/> ; void:linkPredicate schema:contentLocation ; void:triples 1171 .
 <https://subara3.github.io/literary-daylight-japan/#persons-wikidata> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <https://www.wikidata.org/> ; void:linkPredicate schema:sameAs ; void:triples 237 .
 <https://subara3.github.io/literary-daylight-japan/#persons-ndl> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <https://id.ndl.go.jp/auth/ndla> ; void:linkPredicate schema:sameAs ; void:triples 231 .
 <https://subara3.github.io/literary-daylight-japan/#persons-viaf> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <http://viaf.org/> ; void:linkPredicate schema:sameAs ; void:triples 235 .
-<https://subara3.github.io/literary-daylight-japan/#dates-hutime> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <http://datetime.hutime.org/> ; void:linkPredicate dcterms:temporal ; void:triples 519 .
+<https://subara3.github.io/literary-daylight-japan/#dates-hutime> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <http://datetime.hutime.org/> ; void:linkPredicate dcterms:temporal ; void:triples 521 .
 <https://subara3.github.io/literary-daylight-japan/#works-wikidata> a void:Linkset ; void:subjectsTarget <https://subara3.github.io/literary-daylight-japan/> ; void:objectsTarget <https://www.wikidata.org/> ; void:linkPredicate schema:sameAs ; void:triples 49 .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
 sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
@@ -1683,7 +1683,8 @@ s:A00843 a sora:Scene ;
   sora:note "このあと「朝の七時頃」に見つかるので、朝日は四時から七時のあいだ" ;
   geo:lat "39.03"^^xsd:decimal ;
   geo:long "125.75"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q18808> .
 p:a001866 a schema:Person ; schema:name "楠田匡介"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1866.html> ; schema:sameAs <http://www.wikidata.org/entity/Q22126593>, <http://id.ndl.go.jp/auth/ndlna/00038743>, <http://viaf.org/viaf/185149365995585600282> .
 <https://www.aozora.gr.jp/cards/001866/card57499.html> a schema:Book ; schema:name "雪"@ja ; schema:author p:a001866 ; sora:translated false ; sora:baseText "探偵小説アンソロジー　甦る名探偵（光文社文庫、光文社）"@ja ; sora:inputBy "sogo"@ja ; sora:proofBy "雪森"@ja .
 s:A00857 a sora:Scene ;
@@ -2966,7 +2967,8 @@ s:A01438 a sora:Scene ;
   sora:note "A01434は旧字版の同じ場面" ;
   geo:lat "34.73"^^xsd:decimal ;
   geo:long "135.24"^^xsd:decimal ;
-  sora:radiusKm "6"^^xsd:decimal .
+  sora:radiusKm "6"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q462120> .
 s:A01441 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001383/card59827.html> ;
@@ -5786,6 +5788,7 @@ s:A02812 a sora:Scene ;
   geo:lat "37.83"^^xsd:decimal ;
   geo:long "140.45"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q17192714> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1917-04-02> .
 <https://www.aozora.gr.jp/cards/000311/card46240.html> a schema:Book ; schema:name "日記 07 一九二一年（大正十年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十三巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "青空文庫（校正支援）"@ja .
 s:A02820 a sora:Scene ;
@@ -6453,7 +6456,8 @@ s:A03025 a sora:Scene ;
   sora:note "時代物。師走五日は旧暦とみられる" ;
   geo:lat "36.04"^^xsd:decimal ;
   geo:long "138.11"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q846338> .
 <https://www.aozora.gr.jp/cards/001869/card57551.html> a schema:Book ; schema:name "葦は見ていた"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第二十五巻　三十ふり袖・みずぐるま（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "栗田美恵子"@ja .
 s:A03026 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -8223,7 +8227,8 @@ s:H00044 a sora:Scene ;
   sora:note "陽のくれぐれに室蘭を出た船。礼文華峠もかすむ。このあと日が隠れきるまでを書く" ;
   geo:lat "42.2"^^xsd:decimal ;
   geo:long "140.8"^^xsd:decimal ;
-  sora:radiusKm "30"^^xsd:decimal .
+  sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1036267> .
 <https://www.aozora.gr.jp/cards/000025/card216.html> a schema:Book ; schema:name "星座"@ja ; schema:author p:a000025 ; sora:translated false ; sora:baseText "日本文学全集25　有島武郎集（集英社）"@ja ; sora:inputBy "大野晋"@ja ; sora:proofBy "地田尚"@ja .
 s:H00054 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -12069,7 +12074,8 @@ s:L00720 a sora:Scene ;
   sora:note "後に「最後の残照を西の空一面に放ったまま」と続く" ;
   geo:lat "34.73"^^xsd:decimal ;
   geo:long "135.24"^^xsd:decimal ;
-  sora:radiusKm "6"^^xsd:decimal .
+  sora:radiusKm "6"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q462120> .
 p:a000255 a schema:Person ; schema:name "国枝史郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person255.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11420990>, <http://id.ndl.go.jp/auth/ndlna/00037367>, <http://viaf.org/viaf/4788767> .
 <https://www.aozora.gr.jp/cards/000255/card43661.html> a schema:Book ; schema:name "三甚内"@ja ; schema:author p:a000255 ; sora:translated false ; sora:baseText "銅銭会事変　短編（国枝史郎伝奇文庫27、講談社）"@ja ; sora:inputBy "阿和泉拓"@ja ; sora:proofBy "湯地光弘"@ja .
 s:L00737 a sora:Scene ;
@@ -13324,7 +13330,8 @@ s:L01021 a sora:Scene ;
   sora:note "明治になってからの話。病床の伊之助" ;
   geo:lat "35.53"^^xsd:decimal ;
   geo:long "137.57"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1433284> .
 <https://www.aozora.gr.jp/cards/000158/card845.html> a schema:Book ; schema:name "藁草履"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "旧主人・芽生（新潮文庫、新潮社）"@ja ; sora:inputBy "紅邪鬼"@ja ; sora:proofBy "伊藤時也"@ja .
 s:L01027 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -13407,7 +13414,8 @@ s:L01041 a sora:Scene ;
   sora:note "昼飯のあとから遊んでいた" ;
   geo:lat "36.03"^^xsd:decimal ;
   geo:long "140.35"^^xsd:decimal ;
-  sora:radiusKm "15"^^xsd:decimal .
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1077984> .
 p:a000956 a schema:Person ; schema:name "白柳秀湖"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person956.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11579841>, <http://id.ndl.go.jp/auth/ndlna/00073130>, <http://viaf.org/viaf/60503331> .
 <https://www.aozora.gr.jp/cards/000956/card46645.html> a schema:Book ; schema:name "駅夫日記"@ja ; schema:author p:a000956 ; sora:translated false ; sora:baseText "日本の文学　77　名作集（一）（中央公論社）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "土屋隆"@ja .
 s:L01045 a sora:Scene ;
@@ -13851,7 +13859,8 @@ s:L01223 a sora:Scene ;
   sora:note "三留野に着いたのが夕陽の薄らぐ頃。谷はもう暗い" ;
   geo:lat "35.7"^^xsd:decimal ;
   geo:long "137.69"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3503107> .
 <https://www.aozora.gr.jp/cards/000214/card4598.html> a schema:Book ; schema:name "朝"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "短篇小説名作選（現代企画室）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "林幸雄"@ja .
 s:L01224 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -14029,6 +14038,7 @@ s:L01252 a sora:Scene ;
   geo:lat "45.92"^^xsd:decimal ;
   geo:long "6.87"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q83236> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-01-13> .
 s:L01253 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -14113,6 +14123,7 @@ s:L01260 a sora:Scene ;
   geo:lat "46.9"^^xsd:decimal ;
   geo:long "8.62"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q69665> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-02-01> .
 s:L01262 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -14133,7 +14144,8 @@ s:L01262 a sora:Scene ;
   sora:note "冬の日が真西より南へ沈むことを書いている。二月三日に南へ発ったあとの日" ;
   geo:lat "46.0"^^xsd:decimal ;
   geo:long "8.97"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q7024> .
 s:L01264 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000277/card59445.html> ;
@@ -14718,21 +14730,6 @@ s:L01397 a sora:Scene ;
   sora:placeBasis "明記" ;
   sora:seasonWord "秋" ;
   sora:note "池の西にある本郷台に夕陽がかかる" ;
-  geo:lat "35.68"^^xsd:decimal ;
-  geo:long "139.76"^^xsd:decimal ;
-  sora:radiusKm "12"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
-<https://www.aozora.gr.jp/cards/001341/card56410.html> a schema:Book ; schema:name "勲章"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "荷風全集　第十八巻（岩波書店）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "きりんの手紙"@ja .
-s:L01405 a sora:Scene ;
-  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
-  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001341/card56410.html> ;
-  sora:kind "季節と空" ;
-  sora:quote "その時分には初夏の長い日もそろ〳〵たそがれかけて、興行町の燈影がそこら中一帯に輝き初める頃になるのである。"@ja ;
-  sora:sky sora:sky-getting_dark ;
-  sora:placeText "東京・浅草六区" ;
-  sora:placeBasis "前後の文" ;
-  sora:seasonWord "初夏" ;
-  sora:note "オペラ館の楽屋" ;
   geo:lat "35.68"^^xsd:decimal ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
@@ -15742,7 +15739,8 @@ s:L01775 a sora:Scene ;
   sora:note "翻訳。その半時間前には沈みかけた半月の光で着物を着ていたとある" ;
   geo:lat "54.95"^^xsd:decimal ;
   geo:long "-1.6"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q216372> .
 s:L01778 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001111/card42789.html> ;
@@ -16555,7 +16553,8 @@ s:L02067 a sora:Scene ;
   sora:note "翻訳。L02066の翌朝" ;
   geo:lat "34.97"^^xsd:decimal ;
   geo:long "136.62"^^xsd:decimal ;
-  sora:radiusKm "15"^^xsd:decimal .
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q26410> .
 <https://www.aozora.gr.jp/cards/000129/card2058.html> a schema:Book ; schema:name "渋江抽斎"@ja ; schema:author p:a000129 ; sora:translated false ; sora:baseText "渋江抽斎（岩波文庫、岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "松永正敏"@ja .
 s:L02092 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -18083,6 +18082,7 @@ s:M00220 a sora:Scene ;
   geo:lat "-37.03"^^xsd:decimal ;
   geo:long "-73.15"^^xsd:decimal ;
   sora:radiusKm "40"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3873> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-10-26> .
 s:M00221 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -21724,6 +21724,7 @@ s:M02069 a sora:Scene ;
   geo:lat "46.56"^^xsd:decimal ;
   geo:long "7.89"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q675392> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-01-23> .
 s:M02072 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -22745,6 +22746,7 @@ s:M02448 a sora:Scene ;
   geo:lat "33.6"^^xsd:decimal ;
   geo:long "130.4"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1330839> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-07-24> .
 s:M02450 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -24658,10 +24660,9 @@ s:M03710 a sora:Scene ;
   sora:sunset "16:46:00"^^xsd:time ;
   sora:seasonWord "正月" ;
   sora:note "続きに「湯から上がると六時でした」。日の出のあとに六時となり、一月の日の出より早い" ;
-  geo:lat "35.1"^^xsd:decimal ;
-  geo:long "139.07"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q653364> .
+  geo:lat "35.115"^^xsd:decimal ;
+  geo:long "139.085"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
 s:M03720 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000320/card2168.html> ;
@@ -24852,7 +24853,8 @@ s:M03860 a sora:Scene ;
   sora:note "直前に「五時少し過ぎたころ」から眠れず夜が明けていく。八月の七時すぎを「夜明けたばかり」と書く" ;
   geo:lat "32.0"^^xsd:decimal ;
   geo:long "130.76"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q8056154> .
 <https://www.aozora.gr.jp/cards/000162/card4393.html> a schema:Book ; schema:name "一家"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "若山牧水全集　第九卷（雄鶏社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "今井忠夫"@ja .
 s:M03870 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25151,7 +25153,8 @@ s:N00095 a sora:Scene ;
   sora:note "トラックで二時間余り走った後" ;
   geo:lat "49.21"^^xsd:decimal ;
   geo:long "119.77"^^xsd:decimal ;
-  sora:radiusKm "80"^^xsd:decimal .
+  sora:radiusKm "80"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q986724> .
 s:N00097 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001569/card56726.html> ;
@@ -25221,7 +25224,8 @@ s:P00008 a sora:Scene ;
   sora:note "続く文に「海はどこを見てもまっ暗だった」。季節は抜粋から決まらない" ;
   geo:lat "35.32"^^xsd:decimal ;
   geo:long "139.47"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11675779> .
 <https://www.aozora.gr.jp/cards/000879/card43016.html> a schema:Book ; schema:name "トロッコ"@ja ; schema:author p:a000879 ; sora:translated false ; sora:baseText "蜘蛛の糸・杜子春（新潮文庫、新潮社）"@ja ; sora:inputBy "蒋龍"@ja ; sora:proofBy "鈴木厚司"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q11322185> .
 s:P00017 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25320,7 +25324,8 @@ s:P00027 a sora:Scene ;
   sora:note "十一月の終り、日の暮れ方に部落に着いたときの光" ;
   geo:lat "36.5"^^xsd:decimal ;
   geo:long "137.9"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q385375> .
 <https://www.aozora.gr.jp/cards/000050/card1178.html> a schema:Book ; schema:name "海異記"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "泉鏡花集成4（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "門田裕志"@ja .
 s:P00041 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25337,7 +25342,8 @@ s:P00041 a sora:Scene ;
   sora:note "前に「日ざしに惜気なけれども」。影の長さに触れる" ;
   geo:lat "35.07"^^xsd:decimal ;
   geo:long "140.08"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11551343> .
 <https://www.aozora.gr.jp/cards/000050/card50778.html> a schema:Book ; schema:name "番茶話"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "鏡花全集　巻二十七（岩波書店）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "川山隆"@ja .
 s:P00054 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25449,7 +25455,8 @@ s:P00080 a sora:Scene ;
   sora:note "日は十六日だが月は抜粋になし（1910年3月発表）" ;
   geo:lat "36.29"^^xsd:decimal ;
   geo:long "137.65"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q656026> .
 <https://www.aozora.gr.jp/cards/000160/card1255.html> a schema:Book ; schema:name "海野十三敗戦日記"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集　別巻2　日記・書簡・雑纂（三一書房）"@ja ; sora:inputBy "青空文庫"@ja ; sora:proofBy "伊藤時也"@ja .
 s:P00088 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25559,7 +25566,8 @@ s:P00111 a sora:Scene ;
   sora:note "田中正造が新聞記者を案内した被害地視察。出発は「明けて三十年の一月三日」（P00110）。この場面が何日かは抜粋で決まらない" ;
   geo:lat "36.22"^^xsd:decimal ;
   geo:long "139.63"^^xsd:decimal ;
-  sora:radiusKm "8"^^xsd:decimal .
+  sora:radiusKm "8"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11629534> .
 s:P00112 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001476/card51155.html> ;
@@ -25593,7 +25601,8 @@ s:P00163 a sora:Scene ;
   sora:note "昼寝の直後、強い陽ざしの庭。開戦直後の収容所で、後に十二月十一日の記事が続く。時計を見ると二時十分の記述もある" ;
   geo:lat "14.6"^^xsd:decimal ;
   geo:long "120.98"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1461> .
 s:P00164 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001753/card59033.html> ;
@@ -25610,7 +25619,8 @@ s:P00164 a sora:Scene ;
   sora:note "1941年12月、十二月十一日より後。曇天による薄闇の可能性" ;
   geo:lat "14.6"^^xsd:decimal ;
   geo:long "120.98"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1461> .
 <https://www.aozora.gr.jp/cards/000933/card5009.html> a schema:Book ; schema:name "山の湯雑記"@ja ; schema:author p:a000933 ; sora:translated false ; sora:baseText "日本の名随筆10　山（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "多羅尾伴内"@ja .
 s:P00177 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25629,7 +25639,8 @@ s:P00177 a sora:Scene ;
   sora:note "七月七日に来て十日ほど居ついた頃。三時半に前山に日が隠れる（地形による）" ;
   geo:lat "37.78"^^xsd:decimal ;
   geo:long "140.12"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11579754> .
 s:P00183 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001468/card50750.html> ;
@@ -25684,7 +25695,8 @@ s:P00189 a sora:Scene ;
   sora:note "溪間の温泉宿。山に遮られて十時頃にやっと日が射す" ;
   geo:lat "34.89"^^xsd:decimal ;
   geo:long "138.93"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11563450> .
 p:a000247 a schema:Person ; schema:name "加能作次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person247.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11398818>, <http://id.ndl.go.jp/auth/ndlna/00157136>, <http://viaf.org/viaf/23615238> .
 <https://www.aozora.gr.jp/cards/000247/card3032.html> a schema:Book ; schema:name "少年と海"@ja ; schema:author p:a000247 ; sora:translated false ; sora:baseText "赤い鳥傑作集（新潮文庫、新潮社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "鈴木厚司"@ja .
 s:P00193 a sora:Scene ;
@@ -25731,7 +25743,8 @@ s:P00221 a sora:Scene ;
   sora:note "短歌。別所の男神・女神の両嶽の明け方。詞書に四月中旬、別所温泉に滞在" ;
   geo:lat "36.35"^^xsd:decimal ;
   geo:long "138.16"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11396788> .
 <https://www.aozora.gr.jp/cards/000106/card56563.html> a schema:Book ; schema:name "木曾川"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "日本八景　八大家執筆（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "sogo"@ja ; sora:proofBy "岡村和彦"@ja .
 s:P00224 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25745,7 +25758,8 @@ s:P00224 a sora:Scene ;
   sora:note "夏の長い薄明と短い夜。鵜舟の篝も出る花火見物" ;
   geo:lat "35.39"^^xsd:decimal ;
   geo:long "136.94"^^xsd:decimal ;
-  sora:radiusKm "30"^^xsd:decimal .
+  sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q779607> .
 <https://www.aozora.gr.jp/cards/000038/card42199.html> a schema:Book ; schema:name "おとずれ"@ja ; schema:author p:a000038 ; sora:translated false ; sora:baseText "武蔵野（岩波文庫、岩波書店）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "門田裕志"@ja .
 s:P00266 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25785,7 +25799,8 @@ s:P00271 a sora:Scene ;
   sora:note "同じ段落の前に「ある年の十二月末つ方」「この時日は西に入りぬ」" ;
   geo:lat "35.3"^^xsd:decimal ;
   geo:long "139.56"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6434252> .
 <https://www.aozora.gr.jp/cards/001151/card46888.html> a schema:Book ; schema:name "私の社交ダンス"@ja ; schema:author p:a001151 ; sora:translated false ; sora:baseText "日本の名随筆　別巻96　大正（作品社）"@ja ; sora:inputBy "浦山敦子"@ja ; sora:proofBy "noriko saito"@ja .
 s:P00277 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25852,6 +25867,7 @@ s:P00294 a sora:Scene ;
   geo:lat "35.73"^^xsd:decimal ;
   geo:long "138.75"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1345990> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1912-11-16> .
 s:P00295 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25871,6 +25887,7 @@ s:P00295 a sora:Scene ;
   geo:lat "35.87"^^xsd:decimal ;
   geo:long "138.83"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11418560> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1912-11-16> .
 s:P00296 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -25956,7 +25973,8 @@ s:P00310 a sora:Scene ;
   sora:note "西暦一九二二年の或る夏の夕、Gürtel街。夏の薄明の長さ" ;
   geo:lat "48.21"^^xsd:decimal ;
   geo:long "16.37"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1741> .
 s:P00311 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001059/card56884.html> ;
@@ -25997,6 +26015,7 @@ s:P00312 a sora:Scene ;
   geo:lat "31.8"^^xsd:decimal ;
   geo:long "131.47"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q4778779> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-01-04> .
 <https://www.aozora.gr.jp/cards/001248/card46799.html> a schema:Book ; schema:name "瀞"@ja ; schema:author p:a001248 ; sora:translated false ; sora:baseText "垢石釣り随筆（つり人ノベルズ、つり人社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 s:P00345 a sora:Scene ;
@@ -26093,7 +26112,8 @@ s:P00374 a sora:Scene ;
   sora:note "朝の四時頃に目をさまし、雨戸を開けると夏の空は明けかかっていた。蜂谷の医院は中央線の須原駅に近い" ;
   geo:lat "35.7"^^xsd:decimal ;
   geo:long "137.69"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3503107> .
 <https://www.aozora.gr.jp/cards/000158/card50306.html> a schema:Book ; schema:name "桜の実の熟する時"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "桜の実の熟する時（新潮文庫、新潮社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "officeshema"@ja .
 s:P00376 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -26168,7 +26188,8 @@ s:P00417 a sora:Scene ;
   sora:note "日は十八日だが月は抜粋になし（1916年5月発表）" ;
   geo:lat "37.0"^^xsd:decimal ;
   geo:long "139.17"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3695438> .
 <https://www.aozora.gr.jp/cards/000146/card48231.html> a schema:Book ; schema:name "行乞記 05 室積行乞"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第五巻（春陽堂書店）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 s:P00478 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -26327,7 +26348,8 @@ s:P00553 a sora:Scene ;
   sora:note "東京発の夜汽車で京都へ向かう朝。この後に関ヶ原を出抜けて江州" ;
   geo:lat "35.36"^^xsd:decimal ;
   geo:long "136.47"^^xsd:decimal ;
-  sora:radiusKm "15"^^xsd:decimal .
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q427600> .
 s:P00568 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000042/card24407.html> ;
@@ -26441,7 +26463,8 @@ s:P00583 a sora:Scene ;
   sora:note "年は不明" ;
   geo:lat "35.65"^^xsd:decimal ;
   geo:long "139.61"^^xsd:decimal ;
-  sora:radiusKm "3"^^xsd:decimal .
+  sora:radiusKm "3"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11604497> .
 s:P00591 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card1706.html> ;
@@ -26454,7 +26477,8 @@ s:P00591 a sora:Scene ;
   sora:note "千明の三階から見る夕景。このあと日落ちて黄昏" ;
   geo:lat "36.5"^^xsd:decimal ;
   geo:long "138.92"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1658038> .
 <https://www.aozora.gr.jp/cards/000906/card42437.html> a schema:Book ; schema:name "或る素描"@ja ; schema:author p:a000906 ; sora:translated false ; sora:baseText "豊島与志雄著作集　第二巻（小説Ⅱ）（未来社）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 s:P00601 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -26568,7 +26592,8 @@ s:P00651 a sora:Scene ;
   sora:note "峰の頂だけ日が当たり、歩く谷はまだ日がささない。P00652は同じ場面。年は抜粋になし（明治42年1月発表）" ;
   geo:lat "38.32"^^xsd:decimal ;
   geo:long "140.63"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q7403149> .
 s:P00665 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001954/card58704.html> ;
@@ -26624,7 +26649,8 @@ s:P00671 a sora:Scene ;
   sora:note "浜寺の料理屋で佐野と会った帰り。夏は前後の文（夏だから髪を短く刈っている）" ;
   geo:lat "34.54"^^xsd:decimal ;
   geo:long "135.44"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11557636> .
 s:P00674 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000148/card794.html> ;
@@ -26830,7 +26856,8 @@ s:P00738 a sora:Scene ;
   sora:note "謝肉祭の花馬車の見物" ;
   geo:lat "43.7"^^xsd:decimal ;
   geo:long "7.27"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q33959> .
 s:P00742 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001488/card56224.html> ;
@@ -26881,7 +26908,8 @@ s:P00760 a sora:Scene ;
   sora:note "翻訳。この後森の中は真っ暗" ;
   geo:lat "48.3"^^xsd:decimal ;
   geo:long "8.2"^^xsd:decimal ;
-  sora:radiusKm "60"^^xsd:decimal .
+  sora:radiusKm "60"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q4204> .
 s:P00763 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/001558/card52690.html> ;
@@ -26946,6 +26974,7 @@ s:P00777 a sora:Scene ;
   geo:lat "35.28"^^xsd:decimal ;
   geo:long "136.25"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q386635> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1938-12-08> .
 s:P00783 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -26961,7 +26990,8 @@ s:P00783 a sora:Scene ;
   sora:note "翻訳。部屋の中から外の明るさの衰えを見る" ;
   geo:lat "54.95"^^xsd:decimal ;
   geo:long "-1.6"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q216372> .
 s:P00785 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000997/card46907.html> ;
@@ -27217,6 +27247,7 @@ s:P00877 a sora:Scene ;
   geo:lat "36.0"^^xsd:decimal ;
   geo:long "139.4"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6940142> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-03-05> .
 <https://www.aozora.gr.jp/cards/000311/card46257.html> a schema:Book ; schema:name "日記 27 一九四四年（昭和十九年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十五巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "富田晶子"@ja .
 s:P00880 a sora:Scene ;
@@ -27358,6 +27389,7 @@ s:P00933 a sora:Scene ;
   geo:lat "50.68"^^xsd:decimal ;
   geo:long "4.41"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q179034> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1815-06-18> .
 s:P00938 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -27376,6 +27408,7 @@ s:P00938 a sora:Scene ;
   geo:lat "12.8"^^xsd:decimal ;
   geo:long "45.03"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q131694> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1936-03-17> .
 <https://www.aozora.gr.jp/cards/000168/card2155.html> a schema:Book ; schema:name "罌粟の中"@ja ; schema:author p:a000168 ; sora:translated false ; sora:baseText "機械・春は馬車に乗って（新潮文庫、新潮社）"@ja ; sora:inputBy "MAMI"@ja ; sora:proofBy "松永正敏"@ja .
 s:P00943 a sora:Scene ;
@@ -27395,7 +27428,8 @@ s:P00943 a sora:Scene ;
   sora:note "同作冒頭に「初夏のハンガリヤの野」。夜中三時に陽が照るという描写（実際の日の出より早い）" ;
   geo:lat "47.5"^^xsd:decimal ;
   geo:long "19.04"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1781> .
 s:P00952 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000320/card43481.html> ;
@@ -27449,6 +27483,7 @@ s:P00995 a sora:Scene ;
   geo:lat "36.78"^^xsd:decimal ;
   geo:long "138.79"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11555123> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1922-10-23> .
 s:P00996 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -27472,6 +27507,167 @@ s:P00996 a sora:Scene ;
   geo:long "138.86"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q241037> .
+<https://www.aozora.gr.jp/cards/000050/card50804.html> a schema:Book ; schema:name "左の窓"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "鏡花全集　巻二十七（岩波書店）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "岡村和彦"@ja .
+s:R00002 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000050/card50804.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "彌次はたゞ窓より顏を差出して、左手の海を視めしが、あけ行く漣の、旭に對して"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "06:30:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:dateInText "04-29" ;
+  sora:date "1904-04-29"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "東京 品川" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:52:00"^^xsd:time ;
+  sora:sunset "18:26:00"^^xsd:time ;
+  sora:seasonWord "春" ;
+  sora:note "新橋発午前六時半の汽車で品川を過ぎるとき海に朝日。時刻は前段の発車時刻。年は初出（明治37年7月）の「今年」から補った" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1904-04-29> .
+<https://www.aozora.gr.jp/cards/000304/card46461.html> a schema:Book ; schema:name "都会の類人猿"@ja ; schema:author p:a000304 ; sora:translated false ; sora:baseText "世界怪奇実話Ⅰ（桃源社）"@ja ; sora:inputBy "A子"@ja ; sora:proofBy "mt.battie"@ja .
+s:R00005 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000304/card46461.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "そのうちに夜が明け出して、もう「彼」は何うすることも出来なくなった。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "以前" ;
+  sora:dateInText "1927-06-16" ;
+  sora:date "1927-06-16"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "カナダ ワコパ村" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:34:00"^^xsd:time ;
+  sora:sunset "20:46:00"^^xsd:time ;
+  sora:note "時刻は次の段落「翌十六日木曜日の午前四時頃」。月と年は前後の文（一九二七年六月、ウイニペグ）" ;
+  geo:lat "49.07"^^xsd:decimal ;
+  geo:long "-99.85"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-06-16> .
+<https://www.aozora.gr.jp/cards/000304/card46476.html> a schema:Book ; schema:name "カラブウ内親王殿下"@ja ; schema:author p:a000304 ; sora:translated false ; sora:baseText "世界怪奇実話Ⅰ（桃源社）"@ja ; sora:inputBy "A子"@ja ; sora:proofBy "mt.battie"@ja .
+s:R00006 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000304/card46476.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "英吉利の四月は、春とはいってもまだ冬の感じだ。八時にはもう真っ暗で、ことに今夜は霧がある。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "20:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:dateInText "04" ;
+  sora:date "--04"^^xsd:gMonth ;
+  sora:placeText "イギリス グロスターシャー州 アルモンズベリイ" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:seasonWord "春" ;
+  sora:note "直前に「夜の八時過ぎだ」。年は抜粋になし" ;
+  geo:lat "51.555"^^xsd:decimal ;
+  geo:long "-2.572"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000304/card46479.html> a schema:Book ; schema:name "モンルアルの狼"@ja ; schema:author p:a000304 ; sora:translated false ; sora:baseText "世界怪奇実話Ⅰ（桃源社）"@ja ; sora:inputBy "A子"@ja ; sora:proofBy "mt.battie"@ja .
+s:R00007 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000304/card46479.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "モンルアルへ着いたのは、七時半頃でしたろう。暗くなっていました。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:30:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "05-26" ;
+  sora:date "--05-26"^^xsd:gMonthDay ;
+  sora:placeText "フランス モンルアル（里昂の近く）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "03:59:00"^^xsd:time ;
+  sora:sunset "19:16:00"^^xsd:time ;
+  sora:sunAltitude "-2.9"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "マリイ・パションの陳述。日付は前の段落「六年後の五月二十六日」、午後二時に里昂を汽車で出た。少し後で「もう真っ暗」。R00008・R00009は同じ場面。年は本文になし" ;
+  geo:lat "45.851"^^xsd:decimal ;
+  geo:long "5.057"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001341/card60032.html> a schema:Book ; schema:name "勲章"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "雨瀟瀟・雪解　他七篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "入江幹夫"@ja ; sora:proofBy "朱"@ja .
+s:R00031 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001341/card60032.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "その時分には初夏の長い日もそろそろたそがれかけて、興行町の燈影がそこら中一帯に輝き初める頃になるのである。"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:placeText "東京 浅草六区" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "初夏" ;
+  sora:note "オペラ館の楽屋。夕方の出前の頃" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001383/card60015.html> a schema:Book ; schema:name "過酸化マンガン水の夢"@ja ; schema:author p:a001383 ; sora:translated false ; sora:baseText "潤一郎ラビリンスⅪ――銀幕の彼方（中公文庫、中央公論新社）"@ja ; sora:inputBy "砂場清隆"@ja ; sora:proofBy "岡村和彦"@ja .
+s:R00040 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001383/card60015.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "ふと眼が覚めると午前四時半で障子の外が薄明るくなっている。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "04:30:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeText "伊豆山（興亜観音の近く）" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:note "山上の興亜観音の太鼓が聞こえる（熱海市伊豆山）。月日は本文になし、昭和卅年十月稿" ;
+  geo:lat "35.115"^^xsd:decimal ;
+  geo:long "139.085"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001569/card61468.html> a schema:Book ; schema:name "釣"@ja ; schema:author p:a001569 ; sora:translated false ; sora:baseText "百日物語（文藝春秋新社）"@ja ; sora:inputBy "砂場清隆"@ja ; sora:proofBy "木下聡"@ja .
+s:R00045 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001569/card61468.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "緯度が高いので、たそがれは、何時までもつづく。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:placeText "アメリカ（住んでいた町の近くの貯水池）" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "夏" ;
+  sora:note "夏時間の四時半に研究所を出ても暗くなるまで少くも五時間ある。町の名は本文になし" .
+<https://www.aozora.gr.jp/cards/001692/card59888.html> a schema:Book ; schema:name "浅草風土記"@ja ; schema:author p:a001692 ; sora:translated false ; sora:baseText "浅草風土記（中公文庫、中央公論新社）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "栗田美恵子"@ja .
+s:R00051 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001692/card59888.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "とにかくそれだけみて時計の七時すぎたのに驚いていそいで外へ出ました。――さすがにもう暮色は感じられるものの矢っ張まだ明るい。"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeText "東京 深川（深川座）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "かなりもう暑くなった時分" ;
+  sora:note "二十余年前の回想。月は「六月だったか七月だったか」で決まらない。R00050は同じ日（定刻六時の前、日のカンカンあかるかった）" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+s:R00052 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001692/card59888.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "時計をみると五時をまだ十分ほどすぎたばかり。……暗くなるにはまだ手間がかかります"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "17:10:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "東京 深川（富岡橋のあたり）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:seasonWord "梅雨の来るまえ" ;
+  sora:note "朝から降ったり止んだりの空。不動の縁日（例月二十八日）を見に来た日、月は本文になし" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
 <https://www.aozora.gr.jp/cards/000237/card50028.html> a schema:Book ; schema:name "碓氷峠"@ja ; schema:author p:a000237 ; sora:translated false ; sora:baseText "桂月全集　第二卷　紀行一（興文社内桂月全集刊行會）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "雪森"@ja .
 s:S00060 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -27562,6 +27758,7 @@ s:S00255 a sora:Scene ;
   geo:lat "45.92"^^xsd:decimal ;
   geo:long "6.87"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q83236> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-01-10> .
 s:S00306 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -27759,6 +27956,7 @@ s:D00005 a sora:Scene ;
   geo:lat "52.9"^^xsd:decimal ;
   geo:long "173.0"^^xsd:decimal ;
   sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q758260> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1943-05-16> .
 s:D00006 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
@@ -27780,6 +27978,7 @@ s:D00006 a sora:Scene ;
   geo:lat "52.9"^^xsd:decimal ;
   geo:long "173.0"^^xsd:decimal ;
   sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q758260> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1943-05-16> .
 <https://dl.ndl.go.jp/pid/978274> a schema:Book ; schema:name "寂しければ"@ja ; schema:author p:a001692 ; sora:translated false ; sora:baseText "春陽堂、1926年"@ja .
 s:D00007 a sora:Scene ;
@@ -27852,6 +28051,7 @@ s:D00010 a sora:Scene ;
   geo:lat "38.82"^^xsd:decimal ;
   geo:long "121.2"^^xsd:decimal ;
   sora:radiusKm "3"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q699755> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1904-11-27> .
 p:n982580 a schema:Person ; schema:name "安倍季雄"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q20038501>, <http://id.ndl.go.jp/auth/ndlna/00000241>, <http://viaf.org/viaf/1553074> .
 <https://dl.ndl.go.jp/pid/982580> a schema:Book ; schema:name "母のおもかげ"@ja ; schema:author p:n982580 ; sora:translated false ; sora:baseText "丁未出版社、1924年"@ja .
@@ -28060,7 +28260,8 @@ s:D00021 a sora:Scene ;
   sora:note "コマ55。「わか紫」の「裏関所」三。霜の朝。吉浜を過ぎ真鶴を越して江の浦へ向かう道" ;
   geo:lat "35.16"^^xsd:decimal ;
   geo:long "139.14"^^xsd:decimal ;
-  sora:radiusKm "8"^^xsd:decimal .
+  sora:radiusKm "8"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1202786> .
 p:n921198 a schema:Person ; schema:name "藤井伯民"@ja .
 <https://dl.ndl.go.jp/pid/921198> a schema:Book ; schema:name "快青年"@ja ; schema:author p:n921198 ; sora:translated false ; sora:baseText "教友社、1912年"@ja .
 s:D00022 a sora:Scene ;
@@ -28421,7 +28622,8 @@ s:P00177-2 a sora:Scene ;
   sora:note "七月七日に来て十日ほど居ついた頃。三時半に前山に日が隠れる（地形による）" ;
   geo:lat "37.78"^^xsd:decimal ;
   geo:long "140.12"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11579754> .
 s:P00877-2 a sora:Scene ;
   schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
   dcterms:isPartOf <https://www.aozora.gr.jp/cards/000311/card46254.html> ;
@@ -28443,4 +28645,5 @@ s:P00877-2 a sora:Scene ;
   geo:lat "36.0"^^xsd:decimal ;
   geo:long "139.4"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6940142> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-03-05> .

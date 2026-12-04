@@ -27,6 +27,7 @@ s:P00938 a sora:Scene ;
   geo:lat "12.8"^^xsd:decimal ;
   geo:long "45.03"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q131694> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1936-03-17> .
 <https://www.aozora.gr.jp/cards/000168/card56934.html> a schema:Book ; schema:name "欧洲紀行"@ja ; schema:author p:a000168 ; sora:translated false ; sora:baseText "欧洲紀行（講談社文芸文庫、講談社）"@ja ; sora:inputBy "酒井裕二"@ja ; sora:proofBy "岡村和彦"@ja .
 p:a000168 a schema:Person ; schema:name "横光利一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person168.html> ; schema:sameAs <http://www.wikidata.org/entity/Q908573>, <http://id.ndl.go.jp/auth/ndlna/00096093>, <http://viaf.org/viaf/71520132> .

@@ -25,7 +25,8 @@ s:P00041 a sora:Scene ;
   sora:note "前に「日ざしに惜気なけれども」。影の長さに触れる" ;
   geo:lat "35.07"^^xsd:decimal ;
   geo:long "140.08"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11551343> .
 <https://www.aozora.gr.jp/cards/000050/card1178.html> a schema:Book ; schema:name "海異記"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "泉鏡花集成4（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "門田裕志"@ja .
 p:a000050 a schema:Person ; schema:name "泉鏡花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person50.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1064272>, <http://id.ndl.go.jp/auth/ndlna/00024402>, <http://viaf.org/viaf/27207488> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

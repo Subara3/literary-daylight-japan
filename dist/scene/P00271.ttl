@@ -30,7 +30,8 @@ s:P00271 a sora:Scene ;
   sora:note "同じ段落の前に「ある年の十二月末つ方」「この時日は西に入りぬ」" ;
   geo:lat "35.3"^^xsd:decimal ;
   geo:long "139.56"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6434252> .
 <https://www.aozora.gr.jp/cards/000038/card335.html> a schema:Book ; schema:name "たき火"@ja ; schema:author p:a000038 ; sora:translated false ; sora:baseText "日本文学全集12　国木田独歩石川啄木集（集英社）"@ja ; sora:inputBy "j.utiyama"@ja ; sora:proofBy "八巻美恵"@ja .
 p:a000038 a schema:Person ; schema:name "国木田独歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person38.html> ; schema:sameAs <http://www.wikidata.org/entity/Q374817>, <http://id.ndl.go.jp/auth/ndlna/00037399>, <http://viaf.org/viaf/10000364> .
 sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

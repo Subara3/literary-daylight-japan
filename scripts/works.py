@@ -2,7 +2,7 @@
 import json, gzip, re, pathlib, urllib.request, time, html
 R = pathlib.Path(__file__).resolve().parent.parent; S = json.loads((R/'data/result.json').read_text(encoding='utf-8'))
 C = {r['card'] for r in S}; T = {r['card'] for r in S if r['translated']}; W = {}
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     m = re.search(r'"図書カードURL": ?"([^"]+)"', l)
     if m and m[1] in C:
         M = json.loads(l)['meta']; W[m[1]] = dict(person=M['人物ID'], source=M['底本名1'], publisher=M['底本出版社名1'], input=M['入力者'], proof=M['校正者'], copyright=M['作品著作権フラグ'], translator=None)

@@ -25,6 +25,7 @@ s:D00010 a sora:Scene ;
   geo:lat "38.82"^^xsd:decimal ;
   geo:long "121.2"^^xsd:decimal ;
   sora:radiusKm "3"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q699755> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1904-11-27> .
 <https://dl.ndl.go.jp/pid/917892> a schema:Book ; schema:name "礎"@ja ; schema:author p:a000575 ; sora:translated false ; sora:baseText "金尾文淵堂、1913年"@ja .
 p:a000575 a schema:Person ; schema:name "佐藤紅緑"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person575.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11384332>, <http://id.ndl.go.jp/auth/ndlna/00068175>, <http://viaf.org/viaf/6482687> .

@@ -22,7 +22,8 @@ s:P00224 a sora:Scene ;
   sora:note "夏の長い薄明と短い夜。鵜舟の篝も出る花火見物" ;
   geo:lat "35.39"^^xsd:decimal ;
   geo:long "136.94"^^xsd:decimal ;
-  sora:radiusKm "30"^^xsd:decimal .
+  sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q779607> .
 <https://www.aozora.gr.jp/cards/000106/card56563.html> a schema:Book ; schema:name "木曾川"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "日本八景　八大家執筆（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "sogo"@ja ; sora:proofBy "岡村和彦"@ja .
 p:a000106 a schema:Person ; schema:name "北原白秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person106.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1066026>, <http://id.ndl.go.jp/auth/ndlna/00032140>, <http://viaf.org/viaf/17342486> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -30,7 +30,8 @@ s:P00651 a sora:Scene ;
   sora:note "峰の頂だけ日が当たり、歩く谷はまだ日がささない。P00652は同じ場面。年は抜粋になし（明治42年1月発表）" ;
   geo:lat "38.32"^^xsd:decimal ;
   geo:long "140.63"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q7403149> .
 <https://www.aozora.gr.jp/cards/000118/card4523.html> a schema:Book ; schema:name "旅の日記"@ja ; schema:author p:a000118 ; sora:translated false ; sora:baseText "長塚節全集　第二巻（春陽堂書店）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "今井忠夫"@ja .
 p:a000118 a schema:Person ; schema:name "長塚節"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person118.html> ; schema:sameAs <http://www.wikidata.org/entity/Q554810>, <http://id.ndl.go.jp/auth/ndlna/00050508>, <http://viaf.org/viaf/40179017> .
 sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

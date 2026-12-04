@@ -25,7 +25,8 @@ s:A03025 a sora:Scene ;
   sora:note "時代物。師走五日は旧暦とみられる" ;
   geo:lat "36.04"^^xsd:decimal ;
   geo:long "138.11"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q846338> .
 <https://www.aozora.gr.jp/cards/001869/card57555.html> a schema:Book ; schema:name "足軽奉公"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第十九巻　蕭々十三年・水戸梅譜（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "北川松生"@ja .
 p:a001869 a schema:Person ; schema:name "山本周五郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1869.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7506266>, <http://id.ndl.go.jp/auth/ndlna/00093563>, <http://viaf.org/viaf/24758285> .
 sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

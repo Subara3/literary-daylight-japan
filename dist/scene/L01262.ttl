@@ -29,7 +29,8 @@ s:L01262 a sora:Scene ;
   sora:note "冬の日が真西より南へ沈むことを書いている。二月三日に南へ発ったあとの日" ;
   geo:lat "46.0"^^xsd:decimal ;
   geo:long "8.97"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q7024> .
 <https://www.aozora.gr.jp/cards/000277/card59445.html> a schema:Book ; schema:name "スウィス日記"@ja ; schema:author p:a000277 ; sora:translated false ; sora:baseText "スウィス日記（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a000277 a schema:Person ; schema:name "辻村伊助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person277.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11638256>, <http://id.ndl.go.jp/auth/ndlna/00087408>, <http://viaf.org/viaf/256129784> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

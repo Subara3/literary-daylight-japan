@@ -22,7 +22,8 @@ s:L01041 a sora:Scene ;
   sora:note "昼飯のあとから遊んでいた" ;
   geo:lat "36.03"^^xsd:decimal ;
   geo:long "140.35"^^xsd:decimal ;
-  sora:radiusKm "15"^^xsd:decimal .
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1077984> .
 <https://www.aozora.gr.jp/cards/001205/card45757.html> a schema:Book ; schema:name "あたまでっかち"@ja ; schema:author p:a001205 ; sora:translated false ; sora:baseText "赤い鳥代表作集　3（小峰書店）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "富田倫生"@ja .
 p:a001205 a schema:Person ; schema:name "下村千秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1205.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11360967>, <http://id.ndl.go.jp/auth/ndlna/00072009>, <http://viaf.org/viaf/56274004> .
 sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

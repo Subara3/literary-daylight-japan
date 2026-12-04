@@ -31,7 +31,8 @@ s:P00111 a sora:Scene ;
   sora:note "田中正造が新聞記者を案内した被害地視察。出発は「明けて三十年の一月三日」（P00110）。この場面が何日かは抜粋で決まらない" ;
   geo:lat "36.22"^^xsd:decimal ;
   geo:long "139.63"^^xsd:decimal ;
-  sora:radiusKm "8"^^xsd:decimal .
+  sora:radiusKm "8"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11629534> .
 <https://www.aozora.gr.jp/cards/001476/card51155.html> a schema:Book ; schema:name "渡良瀬川"@ja ; schema:author p:a001476 ; sora:translated false ; sora:baseText "渡良瀬川（新泉社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "富田晶子"@ja .
 p:a001476 a schema:Person ; schema:name "大鹿卓"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1476.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11442016>, <http://id.ndl.go.jp/auth/ndlna/00062515>, <http://viaf.org/viaf/261025645> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

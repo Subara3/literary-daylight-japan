@@ -23,7 +23,8 @@ s:A00843 a sora:Scene ;
   sora:note "このあと「朝の七時頃」に見つかるので、朝日は四時から七時のあいだ" ;
   geo:lat "39.03"^^xsd:decimal ;
   geo:long "125.75"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q18808> .
 <https://www.aozora.gr.jp/cards/000252/card52358.html> a schema:Book ; schema:name "土城廊"@ja ; schema:author p:a000252 ; sora:translated false ; sora:baseText "光の中に　金史良作品集（講談社文芸文庫、講談社）"@ja ; sora:inputBy "坂本真一"@ja ; sora:proofBy "富田晶子"@ja .
 p:a000252 a schema:Person ; schema:name "金史良"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person252.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4967613>, <http://id.ndl.go.jp/auth/ndlna/00333562>, <http://viaf.org/viaf/8801051> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -29,7 +29,8 @@ s:L01775 a sora:Scene ;
   sora:note "翻訳。その半時間前には沈みかけた半月の光で着物を着ていたとある" ;
   geo:lat "54.95"^^xsd:decimal ;
   geo:long "-1.6"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q216372> .
 <https://www.aozora.gr.jp/cards/001111/card42789.html> a schema:Book ; schema:name "ジエィン・エア 02 ジエィン・エア"@ja ; schema:author p:a001111 ; sora:translated true ; schema:translator "十一谷義三郎"@ja ; sora:baseText "第二期　世界文學全集（5）　ジエィン・エア（新潮社）"@ja ; sora:inputBy "osawa"@ja ; sora:proofBy "みきた"@ja .
 p:a001111 a schema:Person ; schema:name "ブロンテシャーロット"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1111.html> ; schema:sameAs <http://www.wikidata.org/entity/Q127332>, <http://id.ndl.go.jp/auth/ndlna/00434467>, <http://viaf.org/viaf/71388025> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

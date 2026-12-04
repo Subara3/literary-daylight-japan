@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:R00007 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000304/card46479.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "モンルアルへ着いたのは、七時半頃でしたろう。暗くなっていました。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:30:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "05-26" ;
+  sora:date "--05-26"^^xsd:gMonthDay ;
+  sora:placeText "フランス モンルアル（里昂の近く）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "03:59:00"^^xsd:time ;
+  sora:sunset "19:16:00"^^xsd:time ;
+  sora:sunAltitude "-2.9"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "マリイ・パションの陳述。日付は前の段落「六年後の五月二十六日」、午後二時に里昂を汽車で出た。少し後で「もう真っ暗」。R00008・R00009は同じ場面。年は本文になし" ;
+  geo:lat "45.851"^^xsd:decimal ;
+  geo:long "5.057"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000304/card46479.html> a schema:Book ; schema:name "モンルアルの狼"@ja ; schema:author p:a000304 ; sora:translated false ; sora:baseText "世界怪奇実話Ⅰ（桃源社）"@ja ; sora:inputBy "A子"@ja ; sora:proofBy "mt.battie"@ja .
+p:a000304 a schema:Person ; schema:name "牧逸馬"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person304.html> ; schema:sameAs <http://www.wikidata.org/entity/Q142444>, <http://id.ndl.go.jp/auth/ndlna/00007907>, <http://viaf.org/viaf/43280890> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

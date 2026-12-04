@@ -30,6 +30,7 @@ s:S00255 a sora:Scene ;
   geo:lat "45.92"^^xsd:decimal ;
   geo:long "6.87"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q83236> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-01-10> .
 <https://www.aozora.gr.jp/cards/000277/card59445.html> a schema:Book ; schema:name "スウィス日記"@ja ; schema:author p:a000277 ; sora:translated false ; sora:baseText "スウィス日記（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a000277 a schema:Person ; schema:name "辻村伊助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person277.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11638256>, <http://id.ndl.go.jp/auth/ndlna/00087408>, <http://viaf.org/viaf/256129784> .

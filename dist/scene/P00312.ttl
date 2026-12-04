@@ -30,6 +30,7 @@ s:P00312 a sora:Scene ;
   geo:lat "31.8"^^xsd:decimal ;
   geo:long "131.47"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q4778779> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-01-04> .
 <https://www.aozora.gr.jp/cards/001059/card56884.html> a schema:Book ; schema:name "つゆじも"@ja ; schema:author p:a001059 ; sora:translated false ; sora:baseText "歌集　つゆじも（短歌新聞社文庫、短歌新聞社）"@ja ; sora:inputBy "光森裕樹"@ja ; sora:proofBy "のぶい"@ja .
 p:a001059 a schema:Person ; schema:name "斎藤茂吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1059.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3319377>, <http://id.ndl.go.jp/auth/ndlna/00065154>, <http://viaf.org/viaf/49374303> .

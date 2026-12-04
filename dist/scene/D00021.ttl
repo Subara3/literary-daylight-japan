@@ -24,7 +24,8 @@ s:D00021 a sora:Scene ;
   sora:note "コマ55。「わか紫」の「裏関所」三。霜の朝。吉浜を過ぎ真鶴を越して江の浦へ向かう道" ;
   geo:lat "35.16"^^xsd:decimal ;
   geo:long "139.14"^^xsd:decimal ;
-  sora:radiusKm "8"^^xsd:decimal .
+  sora:radiusKm "8"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1202786> .
 <https://dl.ndl.go.jp/pid/886050> a schema:Book ; schema:name "鏡花集"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "春陽堂、1910年"@ja .
 p:a000050 a schema:Person ; schema:name "泉鏡花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person50.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1064272>, <http://id.ndl.go.jp/auth/ndlna/00024402>, <http://viaf.org/viaf/27207488> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

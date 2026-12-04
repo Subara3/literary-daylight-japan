@@ -24,7 +24,8 @@ s:P00080 a sora:Scene ;
   sora:note "日は十六日だが月は抜粋になし（1910年3月発表）" ;
   geo:lat "36.29"^^xsd:decimal ;
   geo:long "137.65"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q656026> .
 <https://www.aozora.gr.jp/cards/001375/card49582.html> a schema:Book ; schema:name "穂高岳槍ヶ岳縦走記"@ja ; schema:author p:a001375 ; sora:translated false ; sora:baseText "山の旅　明治・大正篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "門田裕志"@ja .
 p:a001375 a schema:Person ; schema:name "鵜殿正雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1375.html> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

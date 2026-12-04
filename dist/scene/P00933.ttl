@@ -30,6 +30,7 @@ s:P00933 a sora:Scene ;
   geo:lat "50.68"^^xsd:decimal ;
   geo:long "4.41"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q179034> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1815-06-18> .
 <https://www.aozora.gr.jp/cards/001094/card42601.html> a schema:Book ; schema:name "レ・ミゼラブル 05 第二部　コゼット"@ja ; schema:author p:a001094 ; sora:translated true ; schema:translator "豊島与志雄"@ja ; sora:baseText "レ・ミゼラブル（一）（岩波書店）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 p:a001094 a schema:Person ; schema:name "ユゴーヴィクトル"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1094.html> ; schema:sameAs <http://www.wikidata.org/entity/Q535>, <http://id.ndl.go.jp/auth/ndlna/00443985>, <http://viaf.org/viaf/9847974> .

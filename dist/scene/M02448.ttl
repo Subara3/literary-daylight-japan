@@ -27,6 +27,7 @@ s:M02448 a sora:Scene ;
   geo:lat "33.6"^^xsd:decimal ;
   geo:long "130.4"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1330839> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-07-24> .
 <https://www.aozora.gr.jp/cards/000118/card615.html> a schema:Book ; schema:name "長塚節歌集 3　下"@ja ; schema:author p:a000118 ; sora:translated false ; sora:baseText "長塚節名作選　三（春陽堂書店）"@ja ; sora:inputBy "町野修三"@ja ; sora:proofBy "浜野智"@ja .
 p:a000118 a schema:Person ; schema:name "長塚節"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person118.html> ; schema:sameAs <http://www.wikidata.org/entity/Q554810>, <http://id.ndl.go.jp/auth/ndlna/00050508>, <http://viaf.org/viaf/40179017> .

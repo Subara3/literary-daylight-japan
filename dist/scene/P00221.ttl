@@ -28,7 +28,8 @@ s:P00221 a sora:Scene ;
   sora:note "短歌。別所の男神・女神の両嶽の明け方。詞書に四月中旬、別所温泉に滞在" ;
   geo:lat "36.35"^^xsd:decimal ;
   geo:long "138.16"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11396788> .
 <https://www.aozora.gr.jp/cards/000106/card53187.html> a schema:Book ; schema:name "海阪"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "白秋全集　9（岩波書店）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "フクポー"@ja .
 p:a000106 a schema:Person ; schema:name "北原白秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person106.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1066026>, <http://id.ndl.go.jp/auth/ndlna/00032140>, <http://viaf.org/viaf/17342486> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

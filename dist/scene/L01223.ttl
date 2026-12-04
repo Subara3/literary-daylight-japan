@@ -22,7 +22,8 @@ s:L01223 a sora:Scene ;
   sora:note "三留野に着いたのが夕陽の薄らぐ頃。谷はもう暗い" ;
   geo:lat "35.7"^^xsd:decimal ;
   geo:long "137.69"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3503107> .
 <https://www.aozora.gr.jp/cards/000214/card59179.html> a schema:Book ; schema:name "秋の岐蘇路"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "明治文學全集　94　明治紀行文學集（筑摩書房）"@ja ; sora:inputBy "杉浦鳥見"@ja ; sora:proofBy "岡村和彦"@ja .
 p:a000214 a schema:Person ; schema:name "田山花袋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person214.html> ; schema:sameAs <http://www.wikidata.org/entity/Q332975>, <http://id.ndl.go.jp/auth/ndlna/00083295>, <http://viaf.org/viaf/66492915> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

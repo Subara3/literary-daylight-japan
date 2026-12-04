@@ -27,7 +27,8 @@ s:P00374 a sora:Scene ;
   sora:note "朝の四時頃に目をさまし、雨戸を開けると夏の空は明けかかっていた。蜂谷の医院は中央線の須原駅に近い" ;
   geo:lat "35.7"^^xsd:decimal ;
   geo:long "137.69"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3503107> .
 <https://www.aozora.gr.jp/cards/000158/card4623.html> a schema:Book ; schema:name "ある女の生涯"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "嵐・ある女の生涯（新潮文庫、新潮社）"@ja ; sora:inputBy "岳野義男"@ja ; sora:proofBy "林幸雄"@ja .
 p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

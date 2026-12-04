@@ -30,6 +30,7 @@ s:D00006 a sora:Scene ;
   geo:lat "52.9"^^xsd:decimal ;
   geo:long "173.0"^^xsd:decimal ;
   sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q758260> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1943-05-16> .
 <https://dl.ndl.go.jp/pid/1905213> a schema:Book ; schema:name "アッツ玉砕録"@ja ; schema:author p:n1905213 ; sora:translated false ; sora:baseText "札幌逓信局、1943年"@ja .
 p:n1905213 a schema:Person ; schema:name "札幌逓信局"@ja .

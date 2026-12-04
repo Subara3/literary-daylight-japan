@@ -28,7 +28,8 @@ s:H00044 a sora:Scene ;
   sora:note "陽のくれぐれに室蘭を出た船。礼文華峠もかすむ。このあと日が隠れきるまでを書く" ;
   geo:lat "42.2"^^xsd:decimal ;
   geo:long "140.8"^^xsd:decimal ;
-  sora:radiusKm "30"^^xsd:decimal .
+  sora:radiusKm "30"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1036267> .
 <https://www.aozora.gr.jp/cards/000025/card4694.html> a schema:Book ; schema:name "潮霧"@ja ; schema:author p:a000025 ; sora:translated false ; sora:baseText "有島武郎全集第二卷（筑摩書房）"@ja ; sora:inputBy "鈴木智子"@ja ; sora:proofBy "土屋隆"@ja .
 p:a000025 a schema:Person ; schema:name "有島武郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person25.html> ; schema:sameAs <http://www.wikidata.org/entity/Q577180>, <http://id.ndl.go.jp/auth/ndlna/00003269>, <http://viaf.org/viaf/44423914> .
 sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

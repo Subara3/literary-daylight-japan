@@ -25,7 +25,8 @@ s:P00310 a sora:Scene ;
   sora:note "西暦一九二二年の或る夏の夕、Gürtel街。夏の薄明の長さ" ;
   geo:lat "48.21"^^xsd:decimal ;
   geo:long "16.37"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1741> .
 <https://www.aozora.gr.jp/cards/001059/card42157.html> a schema:Book ; schema:name "接吻"@ja ; schema:author p:a001059 ; sora:translated false ; sora:baseText "現代日本文學大系　38　齋藤茂吉集（筑摩書房）"@ja ; sora:inputBy "しだひろし"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 p:a001059 a schema:Person ; schema:name "斎藤茂吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1059.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3319377>, <http://id.ndl.go.jp/auth/ndlna/00065154>, <http://viaf.org/viaf/49374303> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

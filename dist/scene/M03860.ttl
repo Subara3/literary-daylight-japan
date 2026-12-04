@@ -27,7 +27,8 @@ s:M03860 a sora:Scene ;
   sora:note "直前に「五時少し過ぎたころ」から眠れず夜が明けていく。八月の七時すぎを「夜明けたばかり」と書く" ;
   geo:lat "32.0"^^xsd:decimal ;
   geo:long "130.76"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q8056154> .
 <https://www.aozora.gr.jp/cards/001177/card49800.html> a schema:Book ; schema:name "八月の霧島"@ja ; schema:author p:a001177 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　南日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "岩澤秀紀"@ja .
 p:a001177 a schema:Person ; schema:name "吉田絃二郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1177.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3100750>, <http://id.ndl.go.jp/auth/ndlna/00096729>, <http://viaf.org/viaf/222129055> .
 sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -25,7 +25,8 @@ s:P00671 a sora:Scene ;
   sora:note "浜寺の料理屋で佐野と会った帰り。夏は前後の文（夏だから髪を短く刈っている）" ;
   geo:lat "34.54"^^xsd:decimal ;
   geo:long "135.44"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11557636> .
 <https://www.aozora.gr.jp/cards/000148/card775.html> a schema:Book ; schema:name "行人"@ja ; schema:author p:a000148 ; sora:translated false ; sora:baseText "夏目漱石全集7（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "伊藤時也"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q5824170> .
 p:a000148 a schema:Person ; schema:name "夏目漱石"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person148.html> ; schema:sameAs <http://www.wikidata.org/entity/Q180903>, <http://id.ndl.go.jp/auth/ndlna/00054222>, <http://viaf.org/viaf/56614190> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

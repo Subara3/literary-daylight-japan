@@ -11,7 +11,7 @@ def num(s):
     if '十' in s: a, b = s.split('十', 1); return (kn.get(a, 1) if a else 1)*10+(kn.get(b, 0) if b else 0)
     return int(''.join(str(kn[c]) for c in s)) if all(c in kn for c in s) else -1
 res = {}
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     m = re.search(r'"図書カードURL": ?"([^"]+)"', l)
     if not m or m[1] not in C: continue
     t = re.sub(r'\s', '', json.loads(l)['text'])

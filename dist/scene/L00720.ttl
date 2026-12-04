@@ -22,7 +22,8 @@ s:L00720 a sora:Scene ;
   sora:note "後に「最後の残照を西の空一面に放ったまま」と続く" ;
   geo:lat "34.73"^^xsd:decimal ;
   geo:long "135.24"^^xsd:decimal ;
-  sora:radiusKm "6"^^xsd:decimal .
+  sora:radiusKm "6"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q462120> .
 <https://www.aozora.gr.jp/cards/000254/card61120.html> a schema:Book ; schema:name "六甲山上の夏"@ja ; schema:author p:a000254 ; sora:translated false ; sora:baseText "ふるさと文学館　第三四巻　【兵庫】（ぎょうせい）"@ja ; sora:inputBy "かな　とよみ"@ja ; sora:proofBy "noriko saito"@ja .
 p:a000254 a schema:Person ; schema:name "九条武子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person254.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3514295>, <http://id.ndl.go.jp/auth/ndlna/00039107>, <http://viaf.org/viaf/45762556> .
 sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -19,7 +19,7 @@ def years(s):
     for n in re.findall('(?:18|19)[0-9]{2}(?=年|）|・|-)', s): o.add(int(n))
     for n in re.findall('一[八九][〇一二三四五六七八九]{2}(?=年)', s): o.add(num(n))
     return o
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     m = re.search(r'"図書カードURL": ?"([^"]+)"', l)
     if not m or m[1] not in C: continue
     d0 = json.loads(l); t = re.sub(r'[ 　]', '', d0['text'])

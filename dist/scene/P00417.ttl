@@ -24,7 +24,8 @@ s:P00417 a sora:Scene ;
   sora:note "日は十八日だが月は抜粋になし（1916年5月発表）" ;
   geo:lat "37.0"^^xsd:decimal ;
   geo:long "139.17"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3695438> .
 <https://www.aozora.gr.jp/cards/001371/card49578.html> a schema:Book ; schema:name "平ヶ岳登攀記"@ja ; schema:author p:a001371 ; sora:translated false ; sora:baseText "山の旅　明治・大正篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "門田裕志"@ja .
 p:a001371 a schema:Person ; schema:name "高頭仁兵衛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1371.html> ; schema:sameAs <http://www.wikidata.org/entity/Q117074024>, <http://id.ndl.go.jp/auth/ndlna/00079224>, <http://viaf.org/viaf/35919098> .
 sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -31,6 +31,7 @@ s:P00877-2 a sora:Scene ;
   geo:lat "36.0"^^xsd:decimal ;
   geo:long "139.4"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6940142> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-03-05> .
 <https://www.aozora.gr.jp/cards/000311/card46254.html> a schema:Book ; schema:name "日記 23 一九三九年（昭和十四年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十四巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "富田晶子"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .

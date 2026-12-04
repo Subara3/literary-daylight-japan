@@ -28,7 +28,8 @@ s:P00553 a sora:Scene ;
   sora:note "東京発の夜汽車で京都へ向かう朝。この後に関ヶ原を出抜けて江州" ;
   geo:lat "35.36"^^xsd:decimal ;
   geo:long "136.47"^^xsd:decimal ;
-  sora:radiusKm "15"^^xsd:decimal .
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q427600> .
 <https://www.aozora.gr.jp/cards/000275/card1676.html> a schema:Book ; schema:name "黒髪"@ja ; schema:author p:a000275 ; sora:translated false ; sora:baseText "日本の文学　8　田山花袋　岩野泡鳴　近松秋江（中央公論社）"@ja ; sora:inputBy "久保あきら"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000275 a schema:Person ; schema:name "近松秋江"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person275.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1072604>, <http://id.ndl.go.jp/auth/ndlna/00084074>, <http://viaf.org/viaf/77242205> .
 sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

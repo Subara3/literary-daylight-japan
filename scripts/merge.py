@@ -3,7 +3,7 @@ import gzip, json, pathlib, re, collections
 R = pathlib.Path(__file__).resolve().parent.parent
 P = json.loads((R/'data/pool_all.json').read_text(encoding='utf-8'))
 rows = []
-for i in range(1, 35):
+for i in range(1, 36):
     for l in (R/f'data/batches/out_{i}.jsonl').read_text(encoding='utf-8').splitlines():
         if l.strip(): rows.append(dict(json.loads(l), batch=i))
 FIX = json.loads((R/'data/fix.json').read_text(encoding='utf-8'))
@@ -15,11 +15,11 @@ for r in rows:
     r.setdefault('winter', False)
 bad = [r['id'] for r in rows if r['id'] not in P]; rows = [r for r in rows if r['id'] in P]
 for r in rows:
-    h = P[r['id']]; r.update(author=h['author'], title=h['title'], sub=h.get('sub', ''), card=h['card'], first=h.get('first', ''), kana=h['kana'], translated=h.get('kind') == 'T' or (r['note'] or '').startswith('翻訳'))
+    h = P[r['id']]; r.update(author=h['author'], title=h['title'], sub=h.get('sub', ''), card=h['card'], first=h.get('first', ''), kana=h['kana'], translated=h.get('kind') == 'T' or bool(h.get('translator')) or (r['note'] or '').startswith('翻訳'))
 cards = collections.defaultdict(list)
 for r in rows: cards[r['card']].append(r)
 norm = lambda s: re.sub(r'\s', '', s)
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     m = re.search(r'"図書カードURL": ?"([^"]+)"', l)
     if not m or m.group(1) not in cards: continue
     t = norm(json.loads(l)['text'])

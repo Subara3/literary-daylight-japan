@@ -5,7 +5,7 @@ a = sys.argv[1:]; n = 700
 if '--n' in a: i = a.index('--n'); n = int(a[i+1]); del a[i:i+2]
 P = json.loads((R/'data/pool_all.json').read_text(encoding='utf-8')); want = {}
 for k in a: want.setdefault(P[k]['card'], []).append(k)
-for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
+for l in __import__('raw').lines():
     if not any(c in l for c in want): continue
     d = json.loads(l); t = d['text'].replace('\n', '')
     for k in want.get(d['meta']['図書カードURL'], []):

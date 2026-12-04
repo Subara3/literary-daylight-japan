@@ -25,7 +25,8 @@ s:P00738 a sora:Scene ;
   sora:note "謝肉祭の花馬車の見物" ;
   geo:lat "43.7"^^xsd:decimal ;
   geo:long "7.27"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q33959> .
 <https://www.aozora.gr.jp/cards/001224/card47500.html> a schema:Book ; schema:name "ノンシャラン道中記 04 南風吹かば　――モンテ・カルロの巻――"@ja ; schema:author p:a001224 ; sora:translated false ; sora:baseText "久生十蘭全集　Ⅵ（三一書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "伊藤時也"@ja .
 p:a001224 a schema:Person ; schema:name "久生十蘭"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1224.html> ; schema:sameAs <http://www.wikidata.org/entity/Q460613>, <http://id.ndl.go.jp/auth/ndlna/00011852>, <http://viaf.org/viaf/122012767> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

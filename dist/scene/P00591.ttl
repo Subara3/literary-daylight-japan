@@ -22,7 +22,8 @@ s:P00591 a sora:Scene ;
   sora:note "千明の三階から見る夕景。このあと日落ちて黄昏" ;
   geo:lat "36.5"^^xsd:decimal ;
   geo:long "138.92"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1658038> .
 <https://www.aozora.gr.jp/cards/000280/card1706.html> a schema:Book ; schema:name "小説　不如帰"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "小説　不如帰（岩波文庫、岩波書店）"@ja ; sora:inputBy "鈴木伸吾"@ja ; sora:proofBy "林幸雄"@ja .
 p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

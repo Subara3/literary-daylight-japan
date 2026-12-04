@@ -3,7 +3,7 @@
 日本の小説・随筆・日記に書かれた「時刻」と「空の明るさ」を、その日その場所の太陽の位置の計算と並べたデータです。
 
 - 画面：https://subara3.github.io/literary-daylight-japan/
-- 1,555場面（1,571行）、827作品、255作家
+- 1,563場面（1,579行）、834作品、255作家
 - 形式：CSV、Turtle、JSON-LD（`dist/`）
 - 語彙：https://subara3.github.io/literary-daylight-japan/ns
 - SPARQLで引く：https://subara3.github.io/literary-daylight-japan/sparql.html
@@ -29,12 +29,13 @@
 | 国立国会図書館の典拠（Web NDL Authorities） | 作家 | 231人 |
 | VIAF | 作家 | 235人 |
 | Wikidata | 作品（青空文庫の作品ID P7312 で照合） | 49作品 |
-| Wikidata | 場面の場所 | 1,111行 |
-| HuTime（暦のLOD） | 年月日のそろう場面の日付。旧暦の日付も | 519行 |
+| Wikidata | 場面の場所 | 1,172行 |
+| HuTime（暦のLOD） | 年月日のそろう場面の日付。旧暦の日付も | 532行 |
 | 青空文庫の図書カード、国立国会図書館デジタルコレクション | 作品 | すべて |
 
 ## 出典
-- 青空文庫（[globis-university/aozorabunko-clean](https://huggingface.co/datasets/globis-university/aozorabunko-clean)、CC BY 4.0）
+- 青空文庫（[globis-university/aozorabunko-clean](https://huggingface.co/datasets/globis-university/aozorabunko-clean)、CC BY 4.0）。2023年7月24日までに公開された16,951作品です。
+- そこに入っていない作品（おもに、そのあとに公開されたもの）のうち、著作権の切れている375作品は、[青空文庫](https://www.aozora.gr.jp/)の作品一覧とテキストファイルから取りました（`scripts/aozora_new.py`、2026年12月4日）。
 - 国立国会図書館「[次世代デジタルライブラリー](https://lab.ndl.go.jp/dl/)」の全文テキストを加工して作成。国会図書館の本からの引用は、原本の画像で文字を確かめています。
 - Wikidata（CC0）
 - 地図の陸地の形は [Natural Earth](https://www.naturalearthdata.com/)（パブリックドメイン）。`scripts/map.py` で `site/map.json` にしています。

@@ -28,7 +28,8 @@ s:P00027 a sora:Scene ;
   sora:note "十一月の終り、日の暮れ方に部落に着いたときの光" ;
   geo:lat "36.5"^^xsd:decimal ;
   geo:long "137.9"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal .
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q385375> .
 <https://www.aozora.gr.jp/cards/001380/card57354.html> a schema:Book ; schema:name "可愛い山"@ja ; schema:author p:a001380 ; sora:translated false ; sora:baseText "可愛い山（白水社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001380 a schema:Person ; schema:name "石川欣一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1380.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11585874>, <http://id.ndl.go.jp/auth/ndlna/00021200>, <http://viaf.org/viaf/38483130> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

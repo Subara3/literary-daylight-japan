@@ -27,7 +27,8 @@ s:P00177 a sora:Scene ;
   sora:note "七月七日に来て十日ほど居ついた頃。三時半に前山に日が隠れる（地形による）" ;
   geo:lat "37.78"^^xsd:decimal ;
   geo:long "140.12"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11579754> .
 <https://www.aozora.gr.jp/cards/000933/card5009.html> a schema:Book ; schema:name "山の湯雑記"@ja ; schema:author p:a000933 ; sora:translated false ; sora:baseText "日本の名随筆10　山（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "多羅尾伴内"@ja .
 p:a000933 a schema:Person ; schema:name "折口信夫"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person933.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3482286>, <http://id.ndl.go.jp/auth/ndlna/00062213>, <http://viaf.org/viaf/2622387> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

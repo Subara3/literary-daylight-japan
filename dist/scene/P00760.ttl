@@ -27,7 +27,8 @@ s:P00760 a sora:Scene ;
   sora:note "翻訳。この後森の中は真っ暗" ;
   geo:lat "48.3"^^xsd:decimal ;
   geo:long "8.2"^^xsd:decimal ;
-  sora:radiusKm "60"^^xsd:decimal .
+  sora:radiusKm "60"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q4204> .
 <https://www.aozora.gr.jp/cards/001951/card59047.html> a schema:Book ; schema:name "秘密礼拝式"@ja ; schema:author p:a001951 ; sora:translated true ; schema:translator "森郁夫"@ja ; sora:baseText "別冊宝石一〇八号＝世界怪談傑作集〈第一四巻第五号〉（宝石社）"@ja ; sora:inputBy "sogo"@ja ; sora:proofBy "The Creative CAT"@ja .
 p:a001951 a schema:Person ; schema:name "ブラックウッドアルジャーノン"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1951.html> ; schema:sameAs <http://www.wikidata.org/entity/Q507991>, <http://id.ndl.go.jp/auth/ndlna/00433430>, <http://viaf.org/viaf/51685890> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
