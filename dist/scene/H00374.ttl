@@ -29,6 +29,13 @@ s:H00374 a sora:Scene ;
   geo:long "142.04"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q842279> ;
+  sora:obsStation "旭川"@ja ;
+  sora:obsDistanceKm "38"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=12&block_no=47407&year=1895&month=9&day=&view=> ;
+  sora:precipitation "15.0"^^xsd:decimal ;
+  sora:tempMax "18.5"^^xsd:decimal ;
+  sora:tempMin "10.7"^^xsd:decimal ;
+  sora:precipitationText "15.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1895-09-25> .
 <https://www.aozora.gr.jp/cards/000038/card333.html> a schema:Book ; schema:name "空知川の岸辺"@ja ; schema:author p:a000038 ; sora:translated false ; sora:baseText "現代日本文學大系　11　國木田獨歩・田山花袋集（筑摩書房）"@ja ; sora:inputBy "林田清明"@ja ; sora:proofBy "大西敦子"@ja .
 p:a000038 a schema:Person ; schema:name "国木田独歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person38.html> ; schema:sameAs <http://www.wikidata.org/entity/Q374817>, <http://id.ndl.go.jp/auth/ndlna/00037399>, <http://viaf.org/viaf/10000364> .

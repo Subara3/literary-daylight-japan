@@ -29,6 +29,13 @@ s:P00294 a sora:Scene ;
   geo:long "138.75"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1345990> ;
+  sora:obsStation "甲府"@ja ;
+  sora:obsDistanceKm "19"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47638&year=1912&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "13.8"^^xsd:decimal ;
+  sora:tempMin "-1.6"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1912-11-16> .
 <https://www.aozora.gr.jp/cards/001373/card55980.html> a schema:Book ; schema:name "奥秩父の山旅日記"@ja ; schema:author p:a001373 ; sora:translated false ; sora:baseText "山の憶い出　上（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "栗原晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001373 a schema:Person ; schema:name "木暮理太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1373.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11518461>, <http://id.ndl.go.jp/auth/ndlna/00034053>, <http://viaf.org/viaf/36022518> .

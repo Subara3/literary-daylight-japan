@@ -28,6 +28,15 @@ s:M02010 a sora:Scene ;
   geo:long "132.77"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q200022> ;
+  sora:obsStation "松山"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=73&block_no=47887&year=1940&month=3&day=&view=> ;
+  sora:precipitation "10.6"^^xsd:decimal ;
+  sora:tempMax "8.6"^^xsd:decimal ;
+  sora:tempMin "0.3"^^xsd:decimal ;
+  sora:snowDepth "6.0"^^xsd:decimal ;
+  sora:precipitationText "10.6mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1940-03-01> .
 <https://www.aozora.gr.jp/cards/000146/card50202.html> a schema:Book ; schema:name "松山日記"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第十巻（春陽堂書店）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .

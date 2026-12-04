@@ -33,6 +33,14 @@ s:A01921 a sora:Scene ;
   geo:long "135.71"^^xsd:decimal ;
   sora:radiusKm "1"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1736808> ;
+  sora:obsStation "京都"@ja ;
+  sora:obsDistanceKm "4"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=61&block_no=47759&year=1926&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "16.2"^^xsd:decimal ;
+  sora:tempMin "2.3"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1926-11-08> .
 <https://www.aozora.gr.jp/cards/000963/card43226.html> a schema:Book ; schema:name "桂離宮"@ja ; schema:author p:a000963 ; sora:translated false ; sora:baseText "草衣集（相模書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000963 a schema:Person ; schema:name "野上豊一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person963.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11644976>, <http://id.ndl.go.jp/auth/ndlna/00056111>, <http://viaf.org/viaf/8706339> .

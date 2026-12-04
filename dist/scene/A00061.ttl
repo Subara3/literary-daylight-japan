@@ -35,6 +35,14 @@ s:A00061 a sora:Scene ;
   geo:long "142.36"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q200740> ;
+  sora:obsStation "旭川"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=12&block_no=47407&year=1908&month=1&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "-10.2"^^xsd:decimal ;
+  sora:tempMin "-16.8"^^xsd:decimal ;
+  sora:snowDepth "79.0"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1908-01-20> .
 <https://www.aozora.gr.jp/cards/000153/card3410.html> a schema:Book ; schema:name "雪中行 小樽より釧路まで"@ja ; schema:author p:a000153 ; sora:translated false ; sora:baseText "日本随筆紀行第一巻　北海道　太古の原野に夢見て（作品社）"@ja ; sora:inputBy "mayu"@ja ; sora:proofBy "富田倫生"@ja .
 p:a000153 a schema:Person ; schema:name "石川啄木"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person153.html> ; schema:sameAs <http://www.wikidata.org/entity/Q467747>, <http://id.ndl.go.jp/auth/ndlna/00021358>, <http://viaf.org/viaf/51691113> .

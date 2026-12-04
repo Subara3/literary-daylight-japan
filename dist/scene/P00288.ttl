@@ -27,6 +27,13 @@ s:P00288 a sora:Scene ;
   geo:long "140.51"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1354481> ;
+  sora:obsStation "寿都"@ja ;
+  sora:obsDistanceKm "31"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=16&block_no=47421&year=1887&month=8&day=&view=> ;
+  sora:precipitation "0.8"^^xsd:decimal ;
+  sora:tempMax "22.9"^^xsd:decimal ;
+  sora:tempMin "17.2"^^xsd:decimal ;
+  sora:precipitationText "0.8mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1887-08-26> .
 <https://www.aozora.gr.jp/cards/000051/card830.html> a schema:Book ; schema:name "突貫紀行"@ja ; schema:author p:a000051 ; sora:translated false ; sora:baseText "ちくま日本文学全集　幸田露伴（筑摩書房）"@ja ; sora:inputBy "真先芳秋"@ja ; sora:proofBy "丹羽倫子"@ja .
 p:a000051 a schema:Person ; schema:name "幸田露伴"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person51.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1038466>, <http://id.ndl.go.jp/auth/ndlna/00033734>, <http://viaf.org/viaf/24772924> .

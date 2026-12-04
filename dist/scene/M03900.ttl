@@ -35,6 +35,13 @@ s:M03900 a sora:Scene ;
   geo:long "135.83"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q169134> ;
+  sora:obsStation "大阪"@ja ;
+  sora:obsDistanceKm "29"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=62&block_no=47772&year=1918&month=5&day=&view=> ;
+  sora:precipitation "5.3"^^xsd:decimal ;
+  sora:tempMax "22.7"^^xsd:decimal ;
+  sora:tempMin "13.1"^^xsd:decimal ;
+  sora:precipitationText "5.3mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1918-05-20> .
 <https://www.aozora.gr.jp/cards/001395/card49891.html> a schema:Book ; schema:name "古寺巡礼"@ja ; schema:author p:a001395 ; sora:translated false ; sora:baseText "古寺巡礼（岩波文庫、岩波書店）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001395 a schema:Person ; schema:name "和辻哲郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1395.html> ; schema:sameAs <http://www.wikidata.org/entity/Q969266>, <http://id.ndl.go.jp/auth/ndlna/00091426>, <http://viaf.org/viaf/253482> .

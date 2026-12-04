@@ -31,6 +31,13 @@ s:A01788 a sora:Scene ;
   geo:long "129.88"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q38234> ;
+  sora:obsStation "長崎"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=84&block_no=47817&year=1948&month=4&day=&view=> ;
+  sora:precipitation "3.1"^^xsd:decimal ;
+  sora:tempMax "17.2"^^xsd:decimal ;
+  sora:tempMin "12.6"^^xsd:decimal ;
+  sora:precipitationText "3.1mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1948-04-01> .
 <https://www.aozora.gr.jp/cards/000924/card49192.html> a schema:Book ; schema:name "この子を残して"@ja ; schema:author p:a000924 ; sora:translated false ; sora:baseText "この子を残して（サン　パウロ）"@ja ; sora:inputBy "菅野朋子"@ja ; sora:proofBy "富田倫生"@ja .
 p:a000924 a schema:Person ; schema:name "永井隆"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person924.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1337364>, <http://id.ndl.go.jp/auth/ndlna/00049716>, <http://viaf.org/viaf/92017950> .

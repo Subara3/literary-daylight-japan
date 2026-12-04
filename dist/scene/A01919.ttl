@@ -31,6 +31,13 @@ s:A01919 a sora:Scene ;
   geo:lat "36.9"^^xsd:decimal ;
   geo:long "139.6"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  sora:obsStation "宇都宮"@ja ;
+  sora:obsDistanceKm "46"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=1920&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "20.7"^^xsd:decimal ;
+  sora:tempMin "9.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1920-11-03> .
 <https://www.aozora.gr.jp/cards/002032/card59403.html> a schema:Book ; schema:name "黒岩山を探る"@ja ; schema:author p:a002032 ; sora:translated false ; sora:baseText "〈復刻版〉尾瀬と檜枝岐（木耳社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a002032 a schema:Person ; schema:name "沼井鉄太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person2032.html> .

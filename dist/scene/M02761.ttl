@@ -27,6 +27,13 @@ s:M02761 a sora:Scene ;
   geo:lat "35.28"^^xsd:decimal ;
   geo:long "139.7"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  sora:obsStation "横浜"@ja ;
+  sora:obsDistanceKm "18"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=46&block_no=47670&year=1945&month=8&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "30.6"^^xsd:decimal ;
+  sora:tempMin "25.7"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-08-29> .
 <https://www.aozora.gr.jp/cards/001224/card46105.html> a schema:Book ; schema:name "だいこん"@ja ; schema:author p:a001224 ; sora:translated false ; sora:baseText "久生十蘭全集　Ⅲ（三一書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "富田倫生"@ja .
 p:a001224 a schema:Person ; schema:name "久生十蘭"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1224.html> ; schema:sameAs <http://www.wikidata.org/entity/Q460613>, <http://id.ndl.go.jp/auth/ndlna/00011852>, <http://viaf.org/viaf/122012767> .

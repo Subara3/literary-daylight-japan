@@ -6,6 +6,8 @@ BASE = 'https://subara3.github.io/literary-daylight-japan/'  # GitHub Pages
 LIC = 'https://creativecommons.org/licenses/by/4.0/'; NAME = 'あの日の空はどう沈んだか'
 L = lambda n: json.loads((R/'data'/n).read_text(encoding='utf-8'))
 S, Y, W, WK, AU, WL, MM = L('result.json'), L('year_basis.json'), L('wikidata.json'), L('works.json'), L('authors.json'), L('work_links.json'), L('mismatch.json')
+WX = L('weather.json') if (R/'data/weather.json').exists() else {}; WC = L('weather_check.json') if (R/'data/weather_check.json').exists() else {}  # その日の気象台の観測（scripts/weather.py）
+wxt = lambda o: 'なし' if o['precip_raw'] == '--' else f"{o['precip']}mm" if o['precip'] is not None else None
 T = dict(clock='時刻と空', bound='前後関係', dated='日付と空', monthly='月と空', season='季節と空')
 SKY = dict(dark='暗い', dawn_begin='明け始め', getting_light='白む', light='明るい', sunrise='日の出', sun_up='日が出ている', sun_low='日が低い', sunset='日の入り', dusk='夕暮れ', getting_dark='暮れかかる')
 SKYDEF = dict(dark='市民薄明より暗い空（太陽が地平線の下6度より低い）', dawn_begin='天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）', getting_light='航海薄明の始まりから日の出まで（-12度から0度）', light='市民薄明より明るい空（-6度より高い）', sunrise='太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）', sun_up='日の出より上', sun_low='地平線から15度まで', sunset='太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）', dusk='日の入りから航海薄明の終わりまで（0度から-12度）', getting_dark='日の入り前の6度から航海薄明の終わりまで（6度から-12度）')
@@ -33,7 +35,8 @@ for r in S:
         quote=r['quote'], sky=r['sky'], time=r['time'], time_word=r['fuzz'], date_text=r['date'], date=r['date_fixed'] or r['date'], year_basis=yb[0], calendar_note=r.get('calendar_note'), lunar_date=r.get('lunar_date'), hutime=hut(r), place=r['place'], place_basis=r['place_basis'],
         lat=g.get('lat'), lon=g.get('lon'), radius_km=g.get('radius'), wikidata=w and WD+w['q'], sunrise=r.get('calc_rise'), sunset=r.get('calc_set'),
         month_sunrise_min=mr[0], month_sunrise_max=mr[1], month_sunset_min=ms[0], month_sunset_max=ms[1], sun_altitude=r.get('alt'), verdict=r.get('verdict'), mismatch=mm[0], mismatch_note=mm[1],
-        winter=r['winter'], short_day=bool(r.get('short_day')), weak=r.get('weak'), season=r['season'], note=r['note']))
+        winter=r['winter'], short_day=bool(r.get('short_day')), weak=r.get('weak'), season=r['season'], note=r['note'], weather_text=r.get('weather'),
+        **(lambda o: dict(obs_station=o.get('station'), obs_km=o.get('km'), precipitation=o.get('precip'), precipitation_text=o and wxt(o), temp_max=o.get('tmax'), temp_min=o.get('tmin'), snow_depth=o.get('snowdepth'), obs_source=o.get('url')))(WX.get(r['id']) or {}), weather_match=(WC.get(r['id']) or {}).get('match'), weather_class=(WC.get(r['id']) or {}).get('book'), obs_class=(WC.get(r['id']) or {}).get('obs')))
 with open(O/'scenes.csv', 'w', encoding='utf-8-sig', newline='') as f:
     c = csv.DictWriter(f, list(rows[0])); c.writeheader(); c.writerows(rows)
 
@@ -78,7 +81,7 @@ PR = [('kind', 'sora:kind', lit, '種類', '場面の種類。時刻と空、日
  ('weak', 'sora:weakReason', lit, '弱い点', '照合に使いにくい理由', 'xsd:string'),
  ('season', 'sora:seasonWord', lit, '季節の語', '本文の季節の語', 'xsd:string'),
  ('note', 'sora:note', lit, '注', '読んだときの注', 'xsd:string')]
-PR2 = [('sora:radiusKm', '場所の広さ', '緯度経度のまわりの、場所の広がり（km）', 'sora:Scene', 'xsd:decimal'), ('sora:translated', '翻訳', '翻訳作品かどうか', 'schema:Book', 'xsd:boolean'), ('sora:baseText', '底本', '青空文庫の底本', 'schema:Book', 'rdf:langString'), ('sora:inputBy', '入力', '青空文庫の入力者', 'schema:Book', 'rdf:langString'), ('sora:proofBy', '校正', '青空文庫の校正者', 'schema:Book', 'rdf:langString'),
+PR2 = [('sora:weatherText', '本文の天気', '本文に書かれた天気', 'sora:Scene', 'xsd:string'), ('sora:obsStation', '気象台', 'その日の観測を引いた気象台の名前。場面の場所にいちばん近く、その日の観測がある気象台（60kmまで）', 'sora:Scene', 'rdf:langString'), ('sora:obsDistanceKm', '気象台までの距離', '場面の場所から気象台までの距離（km）', 'sora:Scene', 'xsd:decimal'), ('sora:precipitation', 'その日の降水量', '気象台で観測した、その日の降水量（mm）。降水なしは0', 'sora:Scene', 'xsd:decimal'), ('sora:precipitationText', 'その日の降水', '「なし」か、降水量', 'sora:Scene', 'rdf:langString'), ('sora:tempMax', 'その日の最高気温', '気象台で観測した、その日の最高気温（度）', 'sora:Scene', 'xsd:decimal'), ('sora:tempMin', 'その日の最低気温', '気象台で観測した、その日の最低気温（度）', 'sora:Scene', 'xsd:decimal'), ('sora:snowDepth', 'その日の積雪', '気象台で観測した、その日の最深積雪（cm）', 'sora:Scene', 'xsd:decimal'), ('sora:weatherAgrees', '天気が合う', '本文の天気（降る・晴れ）と、気象台のその日の降水の記録が合うかどうか。降ると書かれた日は降水の記録があれば合う、晴れと書かれた日は降水が1mm未満なら合う。気象台が30kmより遠い場面は付けない', 'sora:Scene', 'xsd:boolean'), ('sora:obsSource', '観測の出典', '気象庁「過去の気象データ検索」の、その月のページ', 'sora:Scene', 'rdfs:Resource'), ('sora:radiusKm', '場所の広さ', '緯度経度のまわりの、場所の広がり（km）', 'sora:Scene', 'xsd:decimal'), ('sora:translated', '翻訳', '翻訳作品かどうか', 'schema:Book', 'xsd:boolean'), ('sora:baseText', '底本', '青空文庫の底本', 'schema:Book', 'rdf:langString'), ('sora:inputBy', '入力', '青空文庫の入力者', 'schema:Book', 'rdf:langString'), ('sora:proofBy', '校正', '青空文庫の校正者', 'schema:Book', 'rdf:langString'),
  ('sora:altitudeMin', '高さの幅（下）', '照合に使う太陽の高さの幅の下の端（度）。定義の区切りに2度の余裕を足した値', 'sora:Sky', 'xsd:decimal'), ('sora:altitudeMax', '高さの幅（上）', '照合に使う太陽の高さの幅の上の端（度）', 'sora:Sky', 'xsd:decimal')]
 PFX = f'@prefix sora: <{BASE}ns#> .\n@prefix s: <{BASE}scene/> .\n@prefix p: <{BASE}person/> .\n@prefix schema: <http://schema.org/> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix owl: <http://www.w3.org/2002/07/owl#> .\n@prefix skos: <http://www.w3.org/2004/02/skos/core#> .\n@prefix void: <http://rdfs.org/ns/void#> .\n@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n'
 skyttl = [f'sora:sky-{k} a sora:Sky, skos:Concept ; rdfs:label "{SKY[k]}"@ja ; skos:prefLabel "{SKY[k]}"@ja ; skos:definition "{SKYDEF[k]}"@ja ; sora:altitudeMin {lit(ALT[k][0])} ; sora:altitudeMax {lit(ALT[k][1])} ; rdfs:isDefinedBy <{BASE}ns> .' for k in SKY]
@@ -100,6 +103,7 @@ def scene(x):
     if x['lat'] is not None:
         a += [f'geo:lat {lit(x["lat"])}', f'geo:long {lit(x["lon"])}', f'sora:radiusKm {lit(x["radius_km"])}']
         if x['wikidata']: a.append(f'schema:contentLocation <{x["wikidata"]}>')
+    if x['obs_station']: a += [f'sora:obsStation {ja(x["obs_station"])}', f'sora:obsDistanceKm {lit(x["obs_km"])}', f'sora:obsSource <{x["obs_source"]}>']+[f'{q} {lit(x[k])}' for q, k in (('sora:precipitation', 'precipitation'), ('sora:tempMax', 'temp_max'), ('sora:tempMin', 'temp_min'), ('sora:snowDepth', 'snow_depth')) if x[k] is not None]+([f'sora:precipitationText {ja(x["precipitation_text"])}'] if x['precipitation_text'] else [])+([f'sora:weatherAgrees {lit(x["weather_match"])}'] if x['weather_match'] is not None else [])
     tp = [x['hutime']]+([HU+'1001.1/date/'+urllib.parse.quote(x['lunar_date'])] if x['lunar_date'] else [])
     if x['hutime']: a.append('dcterms:temporal '+', '.join(f'<{u}>' for u in tp))
     return f's:{x["id"]} '+' ;\n  '.join(a)+' .'
@@ -137,6 +141,9 @@ Vw = []
 for x in rows:
     v = {k: x[k] for k in keep if x[k] not in (None, '', False)}
     if x['id'] in TW: v['day'] = TW[x['id']]
+    if x['obs_station']: v['obs'] = [x['obs_station'], x['obs_km'], x['precipitation_text'], x['temp_max'], x['temp_min'], x['snow_depth']]
+    if x['weather_text']: v['weather'] = x['weather_text']
+    if x['weather_match'] is not None: v['wxc'] = [x['weather_class'], x['obs_class'], x['weather_match']]
     Vw.append(v)
 (O/'view.json').write_text(json.dumps(Vw, ensure_ascii=False, separators=(',', ':')), encoding='utf-8'); print('一日の帯', len(TW))
 ns['NOYEAR'] = False
@@ -184,7 +191,7 @@ for x in rows:
           ('日付', E(dt(x['date']))+('（年は推定）' if x['year_basis'] == '推定' else '')+(f"　{a_(x['hutime'], 'HuTime')}" if x['hutime'] else '')), ('旧暦の日付', (a_(HU+'1001.1/date/'+urllib.parse.quote(x['lunar_date']), x['lunar_date']) if x['lunar_date'] else '')), ('暦の注', E(x['calendar_note'])), ('時刻', E(x['time'])+(f"（{E(x['time_word'])}）" if x['time_word'] else '')),
           ('空の言葉', a_('../ns#sky-'+x['sky'], SKY[x['sky']]) if x['sky'] else ''), ('種類', E(x['kind'])),
           ('計算した日の出・日の入り', f"{x['sunrise']}、{x['sunset']}" if x['sunset'] else (f"その月の日の出 {x['month_sunrise_min']}〜{x['month_sunrise_max']}、日の入り {x['month_sunset_min']}〜{x['month_sunset_max']}" if x['month_sunset_min'] else '')),
-          ('太陽の高さ', f"{x['sun_altitude']}度" if x['sun_altitude'] is not None else ''), ('計算との照合', E(x['verdict'])), ('合わない理由', E(x['mismatch'])+(f"（{E(x['mismatch_note'])}）" if x['mismatch_note'] else '')), ('注', E(x['note']))]
+          ('太陽の高さ', f"{x['sun_altitude']}度" if x['sun_altitude'] is not None else ''), ('計算との照合', E(x['verdict'])), ('本文の天気', E(x['weather_text'])), ('天気の照合', (f"本文は「{x['weather_class']}」、観測の降水は{x['obs_class']}。{'合う' if x['weather_match'] else '合わない'}" if x['weather_match'] is not None else '')), ('その日の観測', (f"{E(x['obs_station'])}（{x['obs_km']}km）　"+'、'.join(t for t in (x['precipitation_text'] and '降水 '+x['precipitation_text'], x['temp_max'] is not None and f"最高 {x['temp_max']}度", x['temp_min'] is not None and f"最低 {x['temp_min']}度", x['snow_depth'] and f"積雪 {x['snow_depth']:g}cm") if t)+f"　{a_(x['obs_source'], '気象庁')}") if x['obs_station'] else ''), ('合わない理由', E(x['mismatch'])+(f"（{E(x['mismatch_note'])}）" if x['mismatch_note'] else '')), ('注', E(x['note']))]
     h = f'<blockquote>{E(x["quote"])}</blockquote>\n{strip(TW.get(x["id"]), t)}\n<table>'+''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k, v in tr if v)+f'</table>\n<p class="src">この場面のURI：<code>{BASE}scene/{x["id"]}</code>　{a_(x["id"]+".ttl", "Turtle")}</p>'
     page(O/'scene'/f'{x["id"]}.html', f"{x['author']}『{x['title']}』", h, extra=f'<link rel="alternate" type="text/turtle" href="{x["id"]}.ttl">')
     (O/'scene'/f'{x["id"]}.ttl').write_text(PFX+'\n'.join([scene(x), book(x), person(x['author_id'])]+([skyttl[list(SKY).index(x['sky'])]] if x['sky'] else []))+'\n', encoding='utf-8')

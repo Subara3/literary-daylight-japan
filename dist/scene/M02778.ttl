@@ -35,6 +35,13 @@ s:M02778 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1935&month=1&day=&view=> ;
+  sora:precipitation "9.3"^^xsd:decimal ;
+  sora:tempMax "14.2"^^xsd:decimal ;
+  sora:tempMin "2.0"^^xsd:decimal ;
+  sora:precipitationText "9.3mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1935-01-01> .
 <https://www.aozora.gr.jp/cards/001224/card46076.html> a schema:Book ; schema:name "魔都"@ja ; schema:author p:a001224 ; sora:translated false ; sora:baseText "久生十蘭全集　Ⅰ（三一書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001224 a schema:Person ; schema:name "久生十蘭"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1224.html> ; schema:sameAs <http://www.wikidata.org/entity/Q460613>, <http://id.ndl.go.jp/auth/ndlna/00011852>, <http://viaf.org/viaf/122012767> .

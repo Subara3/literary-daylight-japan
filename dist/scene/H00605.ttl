@@ -29,6 +29,14 @@ s:H00605 a sora:Scene ;
   geo:long "140.73"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q26418> ;
+  sora:obsStation "函館"@ja ;
+  sora:obsDistanceKm "6"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=23&block_no=47430&year=1932&month=10&day=&view=> ;
+  sora:precipitation "0.9"^^xsd:decimal ;
+  sora:tempMax "19.8"^^xsd:decimal ;
+  sora:tempMin "8.8"^^xsd:decimal ;
+  sora:precipitationText "0.9mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1932-10-06> .
 <https://www.aozora.gr.jp/cards/000042/card42260.html> a schema:Book ; schema:name "札幌まで"@ja ; schema:author p:a000042 ; sora:translated false ; sora:baseText "寺田寅彦全集　第四巻（岩波書店）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "浅原庸子"@ja .
 p:a000042 a schema:Person ; schema:name "寺田寅彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person42.html> ; schema:sameAs <http://www.wikidata.org/entity/Q895919>, <http://id.ndl.go.jp/auth/ndlna/00083550>, <http://viaf.org/viaf/76485138> .

@@ -31,6 +31,13 @@ s:H00054 a sora:Scene ;
   geo:long "141.35"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q37951> ;
+  sora:obsStation "札幌"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=1899&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "21.7"^^xsd:decimal ;
+  sora:tempMin "1.0"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1899-10-05> .
 <https://www.aozora.gr.jp/cards/000025/card216.html> a schema:Book ; schema:name "星座"@ja ; schema:author p:a000025 ; sora:translated false ; sora:baseText "日本文学全集25　有島武郎集（集英社）"@ja ; sora:inputBy "大野晋"@ja ; sora:proofBy "地田尚"@ja .
 p:a000025 a schema:Person ; schema:name "有島武郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person25.html> ; schema:sameAs <http://www.wikidata.org/entity/Q577180>, <http://id.ndl.go.jp/auth/ndlna/00003269>, <http://viaf.org/viaf/44423914> .

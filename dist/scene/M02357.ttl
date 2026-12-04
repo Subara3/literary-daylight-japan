@@ -27,6 +27,14 @@ s:M02357 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1921&month=2&day=&view=> ;
+  sora:precipitation "1.8"^^xsd:decimal ;
+  sora:tempMax "7.0"^^xsd:decimal ;
+  sora:tempMin "-2.0"^^xsd:decimal ;
+  sora:snowDepth "2.0"^^xsd:decimal ;
+  sora:precipitationText "1.8mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-02-22> .
 <https://www.aozora.gr.jp/cards/001341/card55302.html> a schema:Book ; schema:name "断腸亭日乗 06 断腸亭日記巻之五大正十年歳次辛酉"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "荷風全集　第二十一巻（岩波書店）"@ja ; sora:inputBy "米田"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a001341 a schema:Person ; schema:name "永井荷風"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1341.html> ; schema:sameAs <http://www.wikidata.org/entity/Q530588>, <http://id.ndl.go.jp/auth/ndlna/00049619>, <http://viaf.org/viaf/68933376> .

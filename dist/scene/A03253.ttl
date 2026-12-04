@@ -32,6 +32,14 @@ s:A03253 a sora:Scene ;
   geo:long "138.87"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1203756> ;
+  sora:obsStation "河口湖"@ja ;
+  sora:obsDistanceKm "13"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47640&year=1945&month=5&day=&view=> ;
+  sora:precipitation "0.3"^^xsd:decimal ;
+  sora:tempMax "14.4"^^xsd:decimal ;
+  sora:tempMin "6.1"^^xsd:decimal ;
+  sora:precipitationText "0.3mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-05-22> .
 <https://www.aozora.gr.jp/cards/001659/card55134.html> a schema:Book ; schema:name "三浦環のプロフィール"@ja ; schema:author p:a001659 ; sora:translated false ; sora:baseText "三浦環　「お蝶夫人」（人間の記録、日本図書センター）"@ja ; sora:inputBy "荒木則子"@ja ; sora:proofBy "小岩聖子"@ja .
 p:a001659 a schema:Person ; schema:name "吉本明光"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1659.html> .

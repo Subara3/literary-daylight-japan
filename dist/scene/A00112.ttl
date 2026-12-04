@@ -35,6 +35,14 @@ s:A00112 a sora:Scene ;
   geo:long "140.25"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q2669374> ;
+  sora:obsStation "福島"@ja ;
+  sora:obsDistanceKm "20"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=36&block_no=47595&year=1918&month=12&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "5.9"^^xsd:decimal ;
+  sora:tempMin "-6.6"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1918-12-30> .
 <https://www.aozora.gr.jp/cards/000864/card2640.html> a schema:Book ; schema:name "山と雪の日記"@ja ; schema:author p:a000864 ; sora:translated false ; sora:baseText "山と雪の日記（中公文庫、中央公論社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "田口彩子"@ja .
 p:a000864 a schema:Person ; schema:name "板倉勝宣"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person864.html> ; schema:sameAs <http://www.wikidata.org/entity/Q45830610> .

@@ -29,6 +29,14 @@ s:L00509 a sora:Scene ;
   geo:long "137.66"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q31696565> ;
+  sora:obsStation "松本"@ja ;
+  sora:obsDistanceKm "28"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47618&year=1934&month=4&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "13.6"^^xsd:decimal ;
+  sora:tempMin "-5.4"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1934-04-03> .
 <https://www.aozora.gr.jp/cards/000245/card1330.html> a schema:Book ; schema:name "単独行"@ja ; schema:author p:a000245 ; sora:translated false ; sora:baseText "単独行（二見書房）"@ja ; sora:inputBy "田　一木"@ja ; sora:proofBy "ゼファー生"@ja .
 p:a000245 a schema:Person ; schema:name "加藤文太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person245.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11399241>, <http://id.ndl.go.jp/auth/ndlna/00027599>, <http://viaf.org/viaf/254947582> .

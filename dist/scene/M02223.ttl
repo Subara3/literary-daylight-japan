@@ -28,6 +28,13 @@ s:M02223 a sora:Scene ;
   geo:long "138.21"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q3070253> ;
+  sora:obsStation "長野"@ja ;
+  sora:obsDistanceKm "19"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47610&year=1911&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "22.0"^^xsd:decimal ;
+  sora:tempMin "12.7"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-10-14> .
 <https://www.aozora.gr.jp/cards/001799/card56848.html> a schema:Book ; schema:name "島守"@ja ; schema:author p:a001799 ; sora:translated false ; sora:baseText "犬　他一篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "酒井裕二"@ja .
 p:a001799 a schema:Person ; schema:name "中勘助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1799.html> ; schema:sameAs <http://www.wikidata.org/entity/Q279987>, <http://id.ndl.go.jp/auth/ndlna/00050750>, <http://viaf.org/viaf/46932452> .

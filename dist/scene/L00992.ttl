@@ -29,6 +29,13 @@ s:L00992 a sora:Scene ;
   geo:long "133.05"^^xsd:decimal ;
   sora:radiusKm "8"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q207321> ;
+  sora:obsStation "境"@ja ;
+  sora:obsDistanceKm "19"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=69&block_no=47742&year=1927&month=7&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "33.0"^^xsd:decimal ;
+  sora:tempMin "24.3"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-07-18> .
 <https://www.aozora.gr.jp/cards/000158/card4710.html> a schema:Book ; schema:name "山陰土産"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　西日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .

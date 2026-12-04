@@ -28,6 +28,14 @@ s:L01230 a sora:Scene ;
   geo:lat "35.82"^^xsd:decimal ;
   geo:long "138.4"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  sora:obsStation "甲府"@ja ;
+  sora:obsDistanceKm "22"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47638&year=1910&month=12&day=&view=> ;
+  sora:precipitation "1.0"^^xsd:decimal ;
+  sora:tempMax "6.7"^^xsd:decimal ;
+  sora:tempMin "-5.3"^^xsd:decimal ;
+  sora:snowDepth "0.0"^^xsd:decimal ;
+  sora:precipitationText "1.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1910-12-31> .
 <https://www.aozora.gr.jp/cards/000214/card48125.html> a schema:Book ; schema:name "子供と旅"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "日本の名随筆78　育（作品社）"@ja ; sora:inputBy "ひより"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000214 a schema:Person ; schema:name "田山花袋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person214.html> ; schema:sameAs <http://www.wikidata.org/entity/Q332975>, <http://id.ndl.go.jp/auth/ndlna/00083295>, <http://viaf.org/viaf/66492915> .

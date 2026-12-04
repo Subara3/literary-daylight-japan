@@ -27,6 +27,13 @@ s:M01662 a sora:Scene ;
   geo:lat "33.2"^^xsd:decimal ;
   geo:long "130.1"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  sora:obsStation "佐賀"@ja ;
+  sora:obsDistanceKm "20"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=85&block_no=47813&year=1932&month=1&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "12.0"^^xsd:decimal ;
+  sora:tempMin "0.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1932-01-28> .
 <https://www.aozora.gr.jp/cards/000146/card45387.html> a schema:Book ; schema:name "行乞記 03 （二）"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第三巻（春陽堂書店）"@ja ; sora:inputBy "さくらんぼ"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .

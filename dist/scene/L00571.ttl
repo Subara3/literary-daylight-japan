@@ -29,6 +29,14 @@ s:L00571 a sora:Scene ;
   geo:long "130.27"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q620860> ;
+  sora:obsStation "雲仙岳"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=84&block_no=47818&year=1927&month=7&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "25.7"^^xsd:decimal ;
+  sora:tempMin "21.1"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-07-25> .
 <https://www.aozora.gr.jp/cards/000514/card57158.html> a schema:Book ; schema:name "雲仙岳"@ja ; schema:author p:a000514 ; sora:translated false ; sora:baseText "日本八景　八大家執筆（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "sogo"@ja .
 p:a000514 a schema:Person ; schema:name "菊池幽芳"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person514.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11619768>, <http://id.ndl.go.jp/auth/ndlna/00030756>, <http://viaf.org/viaf/26086704> .

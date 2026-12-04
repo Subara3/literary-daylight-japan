@@ -32,6 +32,13 @@ s:L00876 a sora:Scene ;
   geo:long "139.26"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1354853> ;
+  sora:obsStation "網代"@ja ;
+  sora:obsDistanceKm "32"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=50&block_no=47668&year=1941&month=12&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "18.9"^^xsd:decimal ;
+  sora:tempMin "9.5"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1941-12-08> .
 <https://www.aozora.gr.jp/cards/001095/card45872.html> a schema:Book ; schema:name "真珠"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　03（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "富田倫生"@ja .
 p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .

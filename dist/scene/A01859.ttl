@@ -33,6 +33,14 @@ s:A01859 a sora:Scene ;
   geo:long "141.35"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q37951> ;
+  sora:obsStation "札幌"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=1945&month=8&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "30.8"^^xsd:decimal ;
+  sora:tempMin "15.0"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-08-03> .
 <https://www.aozora.gr.jp/cards/001569/card59201.html> a schema:Book ; schema:name "八月三日の夢"@ja ; schema:author p:a001569 ; sora:translated false ; sora:baseText "中谷宇吉郎随筆選集第二巻（朝日新聞社）"@ja ; sora:inputBy "砂場清隆"@ja ; sora:proofBy "岡村和彦"@ja .
 p:a001569 a schema:Person ; schema:name "中谷宇吉郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1569.html> ; schema:sameAs <http://www.wikidata.org/entity/Q218021>, <http://id.ndl.go.jp/auth/ndlna/00052941>, <http://viaf.org/viaf/30921664> .

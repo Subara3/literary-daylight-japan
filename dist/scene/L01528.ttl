@@ -33,6 +33,13 @@ s:L01528 a sora:Scene ;
   geo:long "138.16"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q3695513> ;
+  sora:obsStation "飯田"@ja ;
+  sora:obsDistanceKm "31"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47637&year=1934&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "13.7"^^xsd:decimal ;
+  sora:tempMin "-2.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1934-11-22> .
 <https://www.aozora.gr.jp/cards/001954/card58704.html> a schema:Book ; schema:name "ある偃松の独白"@ja ; schema:author p:a001954 ; sora:translated false ; sora:baseText "ある偃松の独白（コマクサ叢書、朋文堂）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001954 a schema:Person ; schema:name "中村清太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1954.html> ; schema:sameAs <http://www.wikidata.org/entity/Q126006801>, <http://id.ndl.go.jp/auth/ndlna/00051926>, <http://viaf.org/viaf/251678293> .

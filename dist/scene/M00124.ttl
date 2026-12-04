@@ -30,6 +30,13 @@ s:M00124 a sora:Scene ;
   geo:lat "37.8"^^xsd:decimal ;
   geo:long "140.3"^^xsd:decimal ;
   sora:radiusKm "30"^^xsd:decimal ;
+  sora:obsStation "福島"@ja ;
+  sora:obsDistanceKm "16"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=36&block_no=47595&year=1917&month=12&day=&view=> ;
+  sora:precipitation "1.0"^^xsd:decimal ;
+  sora:tempMax "5.8"^^xsd:decimal ;
+  sora:tempMin "-5.0"^^xsd:decimal ;
+  sora:precipitationText "1.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1917-12-25> .
 <https://www.aozora.gr.jp/cards/000864/card2651.html> a schema:Book ; schema:name "五色温泉スキー日記"@ja ; schema:author p:a000864 ; sora:translated false ; sora:baseText "山と雪の日記（中公文庫、中央公論社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "ちはる"@ja .
 p:a000864 a schema:Person ; schema:name "板倉勝宣"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person864.html> ; schema:sameAs <http://www.wikidata.org/entity/Q45830610> .

@@ -32,6 +32,13 @@ s:A00659 a sora:Scene ;
   geo:long "135.51"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q35765> ;
+  sora:obsStation "大阪"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=62&block_no=47772&year=1940&month=3&day=&view=> ;
+  sora:precipitation "0.2"^^xsd:decimal ;
+  sora:tempMax "14.4"^^xsd:decimal ;
+  sora:tempMin "1.2"^^xsd:decimal ;
+  sora:precipitationText "0.2mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1940-03-21> .
 <https://www.aozora.gr.jp/cards/000040/card42688.html> a schema:Book ; schema:name "アド・バルーン"@ja ; schema:author p:a000040 ; sora:translated false ; sora:baseText "日本文学全集72　織田作之助　井上友一郎集（集英社）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "米田"@ja .
 p:a000040 a schema:Person ; schema:name "織田作之助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person40.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2856394>, <http://id.ndl.go.jp/auth/ndlna/00057386>, <http://viaf.org/viaf/46932651> .

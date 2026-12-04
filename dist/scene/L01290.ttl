@@ -29,6 +29,13 @@ s:L01290 a sora:Scene ;
   geo:long "132.46"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q34664> ;
+  sora:obsStation "広島"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=67&block_no=47765&year=1945&month=8&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "30.8"^^xsd:decimal ;
+  sora:tempMin "25.2"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-08-07> .
 <https://www.aozora.gr.jp/cards/001053/card4963.html> a schema:Book ; schema:name "原爆詩集"@ja ; schema:author p:a001053 ; sora:translated false ; sora:baseText "新編　原爆詩集（青木書店）"@ja ; sora:inputBy "広島に文学館を！　市民の会、福田真紀子"@ja ; sora:proofBy "LUNA CAT"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q11409717> .
 p:a001053 a schema:Person ; schema:name "峠三吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1053.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11476055>, <http://id.ndl.go.jp/auth/ndlna/00084428>, <http://viaf.org/viaf/33458412> .

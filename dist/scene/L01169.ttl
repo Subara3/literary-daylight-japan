@@ -28,6 +28,11 @@ s:L01169 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1923&month=9&day=&view=> ;
+  sora:precipitation "15.3"^^xsd:decimal ;
+  sora:precipitationText "15.3mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1923-09-01> .
 <https://www.aozora.gr.jp/cards/000154/card4287.html> a schema:Book ; schema:name "死体の匂い"@ja ; schema:author p:a000154 ; sora:translated false ; sora:baseText "貢太郎見聞録（中公文庫、中央公論社）"@ja ; sora:inputBy "鈴木厚司"@ja ; sora:proofBy "多羅尾伴内"@ja .
 p:a000154 a schema:Person ; schema:name "田中貢太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person154.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11575975>, <http://id.ndl.go.jp/auth/ndlna/00081676>, <http://viaf.org/viaf/3859415> .

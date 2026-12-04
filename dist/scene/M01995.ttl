@@ -31,6 +31,14 @@ s:M01995 a sora:Scene ;
   geo:lat "35.28"^^xsd:decimal ;
   geo:long "137.85"^^xsd:decimal ;
   sora:radiusKm "8"^^xsd:decimal ;
+  sora:obsStation "飯田"@ja ;
+  sora:obsDistanceKm "27"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47637&year=1939&month=5&day=&view=> ;
+  sora:precipitation "6.5"^^xsd:decimal ;
+  sora:tempMax "19.2"^^xsd:decimal ;
+  sora:tempMin "10.3"^^xsd:decimal ;
+  sora:precipitationText "6.5mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-05-02> .
 <https://www.aozora.gr.jp/cards/000146/card49784.html> a schema:Book ; schema:name "旅日記 03 昭和十四年"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第九巻（春陽堂書店）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .

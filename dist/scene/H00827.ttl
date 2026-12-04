@@ -33,6 +33,15 @@ s:H00827 a sora:Scene ;
   geo:long "141.35"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q37951> ;
+  sora:obsStation "札幌"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=1943&month=2&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "-0.8"^^xsd:decimal ;
+  sora:tempMin "-9.1"^^xsd:decimal ;
+  sora:snowDepth "57.0"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1943-02-05> .
 <https://www.aozora.gr.jp/cards/001569/card59815.html> a schema:Book ; schema:name "日食記"@ja ; schema:author p:a001569 ; sora:translated false ; sora:baseText "科学以前の心（河出文庫、河出書房新社）"@ja ; sora:inputBy "砂場清隆"@ja ; sora:proofBy "安野千歳"@ja .
 p:a001569 a schema:Person ; schema:name "中谷宇吉郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1569.html> ; schema:sameAs <http://www.wikidata.org/entity/Q218021>, <http://id.ndl.go.jp/auth/ndlna/00052941>, <http://viaf.org/viaf/30921664> .

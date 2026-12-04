@@ -28,6 +28,14 @@ s:L02432 a sora:Scene ;
   geo:long "137.65"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1048234> ;
+  sora:obsStation "松本"@ja ;
+  sora:obsDistanceKm "29"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47618&year=1921&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "18.4"^^xsd:decimal ;
+  sora:tempMin "1.6"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-10-15> .
 <https://www.aozora.gr.jp/cards/000162/card2634.html> a schema:Book ; schema:name "樹木とその葉 35 火山をめぐる温泉"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "若山牧水全集　第七卷（雄鷄社）"@ja ; sora:inputBy "柴武志"@ja ; sora:proofBy "林幸雄"@ja .
 p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .

@@ -34,6 +34,14 @@ s:M01405 a sora:Scene ;
   geo:long "135.51"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q35765> ;
+  sora:obsStation "大阪"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=62&block_no=47772&year=1916&month=4&day=&view=> ;
+  sora:precipitation "3.3"^^xsd:decimal ;
+  sora:tempMax "13.9"^^xsd:decimal ;
+  sora:tempMin "6.8"^^xsd:decimal ;
+  sora:precipitationText "3.3mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1916-04-16> .
 <https://www.aozora.gr.jp/cards/000150/card46615.html> a schema:Book ; schema:name "茶話 02 大正五（一九一六）年"@ja ; schema:author p:a000150 ; sora:translated false ; sora:baseText "完本　茶話　上（冨山房百科文庫、冨山房）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a000150 a schema:Person ; schema:name "薄田泣菫"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person150.html> ; schema:sameAs <http://www.wikidata.org/entity/Q995219>, <http://id.ndl.go.jp/auth/ndlna/00075078>, <http://viaf.org/viaf/18557447> .

@@ -32,6 +32,13 @@ s:A01097 a sora:Scene ;
   geo:long "139.15"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q267258> ;
+  sora:obsStation "三島"@ja ;
+  sora:obsDistanceKm "26"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=50&block_no=47657&year=1936&month=3&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "16.2"^^xsd:decimal ;
+  sora:tempMin "2.2"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1936-03-24> .
 <https://www.aozora.gr.jp/cards/001095/card42982.html> a schema:Book ; schema:name "牧野さんの死"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　02（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "今井忠夫"@ja .
 p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .

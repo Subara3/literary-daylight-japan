@@ -29,6 +29,14 @@ s:M03004 a sora:Scene ;
   geo:long "139.5"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q240489> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "24"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1937&month=9&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "26.4"^^xsd:decimal ;
+  sora:tempMin "14.7"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1937-09-26> .
 <https://www.aozora.gr.jp/cards/000997/card46907.html> a schema:Book ; schema:name "続重病室日誌"@ja ; schema:author p:a000997 ; sora:translated false ; sora:baseText "定本　北條民雄全集　下巻（東京創元社）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "富田晶子"@ja .
 p:a000997 a schema:Person ; schema:name "北条民雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person997.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1259446>, <http://id.ndl.go.jp/auth/ndlna/00013479>, <http://viaf.org/viaf/18541679> .

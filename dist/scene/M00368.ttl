@@ -28,6 +28,14 @@ s:M00368 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1927&month=7&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "35.0"^^xsd:decimal ;
+  sora:tempMin "24.3"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-07-22> .
 <https://www.aozora.gr.jp/cards/001908/card58142.html> a schema:Book ; schema:name "二つの絵 芥川竜之介の回想"@ja ; schema:author p:a001908 ; sora:translated false ; sora:baseText "二つの絵　芥川龍之介の囘想（中央公論社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001908 a schema:Person ; schema:name "小穴隆一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1908.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11463305>, <http://id.ndl.go.jp/auth/ndlna/00057093>, <http://viaf.org/viaf/254354860> .

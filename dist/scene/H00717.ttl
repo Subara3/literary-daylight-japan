@@ -28,6 +28,13 @@ s:H00717 a sora:Scene ;
   geo:long "140.67"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q10936312> ;
+  sora:obsStation "函館"@ja ;
+  sora:obsDistanceKm "19"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=23&block_no=47430&year=1910&month=9&day=&view=> ;
+  sora:precipitation "0.8"^^xsd:decimal ;
+  sora:tempMax "22.3"^^xsd:decimal ;
+  sora:tempMin "9.3"^^xsd:decimal ;
+  sora:precipitationText "0.8mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1910-09-15> .
 <https://www.aozora.gr.jp/cards/000280/card18326.html> a schema:Book ; schema:name "熊の足跡"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "現代紀行文学全集　北日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
 p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .

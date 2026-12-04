@@ -31,6 +31,7 @@
 | Wikidata | 作品（青空文庫の作品ID P7312 で照合） | 49作品 |
 | Wikidata | 場面の場所 | 1,172行 |
 | HuTime（暦のLOD） | 年月日のそろう場面の日付。旧暦の日付も | 532行 |
+| 気象庁「過去の気象データ検索」 | 年月日と日本の場所がそろう場面の、その日の気象台の降水量と気温 | 349行 |
 | 青空文庫の図書カード、国立国会図書館デジタルコレクション | 作品 | すべて |
 
 ## 出典
@@ -38,6 +39,7 @@
 - そこに入っていない作品（おもに、そのあとに公開されたもの）のうち、著作権の切れている375作品は、[青空文庫](https://www.aozora.gr.jp/)の作品一覧とテキストファイルから取りました（`scripts/aozora_new.py`、2026年12月4日）。
 - 国立国会図書館「[次世代デジタルライブラリー](https://lab.ndl.go.jp/dl/)」の全文テキストを加工して作成。国会図書館の本からの引用は、原本の画像で文字を確かめています。
 - Wikidata（CC0）
+- その日の降水量・気温・積雪は、気象庁ホームページ「[過去の気象データ検索](https://www.data.jma.go.jp/stats/etrn/index.php)」を加工して作成（`scripts/weather.py`）。場面の場所から60kmまでの、その日の観測があるいちばん近い気象台の値です。
 - 地図の陸地の形は [Natural Earth](https://www.naturalearthdata.com/)（パブリックドメイン）。`scripts/map.py` で `site/map.json` にしています。
 
 ## 作り直す手順
@@ -48,6 +50,8 @@ python scripts/review_apply.py   # 読み直しの結果（data/review/）があ
 python scripts/merge.py
 python scripts/ndl_add.py
 python scripts/compute.py
+python scripts/weather.py         # その日の気象台の観測（新しい場面のぶんだけ気象庁から取る）
+python scripts/weather_check.py   # 本文の天気と観測の突き合わせ
 python scripts/wikidata_pick.py
 python scripts/authors.py
 python scripts/export.py
@@ -55,6 +59,9 @@ python scripts/check_rdf.py
 ```
 
 `main` に push すると、GitHub Actions が `dist/` を GitHub Pages に出します。
+
+## 本文の天気と気象台の記録
+年月日と日本の場所がそろう場面に、その日の気象台の降水量・最高気温・最低気温・積雪を付けています（`sora:precipitation` など）。本文に雨・雪か晴れが書かれていて、気象台が30kmまでにある84場面では、77場面（92%）で本文と降水の記録が合いました（`sora:weatherAgrees`）。雨や雪と書かれた日は降水の記録があれば合う、晴れと書かれた日は降水が1mm未満なら合う、としています。気象台の記録は一日の合計なので、場面の時刻に降っていたかどうかまではわかりません。古い年の記録には日照時間と雲量がないので、曇りは突き合わせていません。
 
 ## 暦と時計の扱い
 同じ月日なら、年がちがっても日の出と日の入りは1分ほどしか変わりません（グレゴリオ暦が季節に合わせてあるためです）。計算では太陽の側の年による差は入れていません。年によって変わるのは暦と時計なので、次のように扱っています。

@@ -27,6 +27,13 @@ s:M03871 a sora:Scene ;
   geo:lat "35.92"^^xsd:decimal ;
   geo:long "138.42"^^xsd:decimal ;
   sora:radiusKm "8"^^xsd:decimal ;
+  sora:obsStation "甲府"@ja ;
+  sora:obsDistanceKm "31"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47638&year=1923&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "23.7"^^xsd:decimal ;
+  sora:tempMin "11.5"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1923-10-31> .
 <https://www.aozora.gr.jp/cards/000162/card4633.html> a schema:Book ; schema:name "木枯紀行"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　中部日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "浅原庸子"@ja .
 p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .

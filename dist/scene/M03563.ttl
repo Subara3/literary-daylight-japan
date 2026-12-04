@@ -28,6 +28,13 @@ s:M03563 a sora:Scene ;
   geo:long "138.6"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1012064> ;
+  sora:obsStation "長野"@ja ;
+  sora:obsDistanceKm "50"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47610&year=1890&month=8&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "30.9"^^xsd:decimal ;
+  sora:tempMin "24.2"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1890-08-17> .
 <https://www.aozora.gr.jp/cards/000129/card2083.html> a schema:Book ; schema:name "みちの記"@ja ; schema:author p:a000129 ; sora:translated false ; sora:baseText "日本の名随筆15　旅（作品社）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "noriko saito"@ja .
 p:a000129 a schema:Person ; schema:name "森鴎外"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person129.html> ; schema:sameAs <http://www.wikidata.org/entity/Q356960>, <http://id.ndl.go.jp/auth/ndlna/00046801>, <http://viaf.org/viaf/15096> .

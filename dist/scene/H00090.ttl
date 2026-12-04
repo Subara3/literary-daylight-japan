@@ -33,6 +33,15 @@ s:H00090 a sora:Scene ;
   geo:long "144.38"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q271917> ;
+  sora:obsStation "釧路"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=19&block_no=47418&year=1908&month=3&day=&view=> ;
+  sora:precipitation "6.0"^^xsd:decimal ;
+  sora:tempMax "-6.5"^^xsd:decimal ;
+  sora:tempMin "-23.6"^^xsd:decimal ;
+  sora:snowDepth "41.0"^^xsd:decimal ;
+  sora:precipitationText "6.0mm"@ja ;
+  sora:weatherAgrees false ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1908-03-01> .
 <https://www.aozora.gr.jp/cards/000153/card4100.html> a schema:Book ; schema:name "菊池君"@ja ; schema:author p:a000153 ; sora:translated false ; sora:baseText "石川啄木作品集　第二巻（昭和出版社）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000153 a schema:Person ; schema:name "石川啄木"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person153.html> ; schema:sameAs <http://www.wikidata.org/entity/Q467747>, <http://id.ndl.go.jp/auth/ndlna/00021358>, <http://viaf.org/viaf/51691113> .

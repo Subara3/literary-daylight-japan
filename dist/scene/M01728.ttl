@@ -28,6 +28,13 @@ s:M01728 a sora:Scene ;
   geo:long "131.4"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q11463855> ;
+  sora:obsStation "下関"@ja ;
+  sora:obsDistanceKm "47"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=81&block_no=47762&year=1933&month=9&day=&view=> ;
+  sora:precipitation "1.9"^^xsd:decimal ;
+  sora:tempMax "27.2"^^xsd:decimal ;
+  sora:tempMin "20.5"^^xsd:decimal ;
+  sora:precipitationText "1.9mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1933-09-04> .
 <https://www.aozora.gr.jp/cards/000146/card48291.html> a schema:Book ; schema:name "行乞記 11 大田から下関"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第五巻（春陽堂書店）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .

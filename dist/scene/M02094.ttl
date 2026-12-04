@@ -33,6 +33,13 @@ s:M02094 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1925&month=2&day=&view=> ;
+  sora:precipitation "0.1"^^xsd:decimal ;
+  sora:tempMax "4.9"^^xsd:decimal ;
+  sora:tempMin "-1.0"^^xsd:decimal ;
+  sora:precipitationText "0.1mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1925-02-21> .
 <https://www.aozora.gr.jp/cards/001875/card60070.html> a schema:Book ; schema:name "風"@ja ; schema:author p:a001875 ; sora:translated false ; sora:baseText "現代日本文學大系　59　前田河廣一郎　伊藤永之介　徳永直　壺井榮集（筑摩書房）"@ja ; sora:inputBy "芝裕久"@ja ; sora:proofBy "入江幹夫"@ja .
 p:a001875 a schema:Person ; schema:name "壺井栄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1875.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3469340>, <http://id.ndl.go.jp/auth/ndlna/00085995>, <http://viaf.org/viaf/39371170> .

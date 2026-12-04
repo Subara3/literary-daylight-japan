@@ -1,0 +1,422 @@
+{
+ "A00112": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A01747": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A01859": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A01921": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02504": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02507": {
+  "book": "晴れ",
+  "obs": "1mm以上",
+  "match": false
+ },
+ "A02665": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02737": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02742": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02744": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A02807": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "A03016": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "A03253": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "H00090": {
+  "book": "晴れ",
+  "obs": "1mm以上",
+  "match": false
+ },
+ "H00585": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "H00586": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "H00605": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "H00827": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "H00840": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "K00159": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "K00189": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "L00122": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "L00509": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "L00570": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "L00571": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "L00783": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "L01339": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "L01922": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "L02432": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M00131": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M00368": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M00729": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M00739": {
+  "book": "晴れ",
+  "obs": "1mm以上",
+  "match": false
+ },
+ "M00776": {
+  "book": "降る",
+  "obs": "なし",
+  "match": false
+ },
+ "M00918": {
+  "book": "晴れ",
+  "obs": "1mm以上",
+  "match": false
+ },
+ "M00943": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M01138": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01161": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M01405": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M01609": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01612": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01616": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01634": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01639": {
+  "book": "降る",
+  "obs": "なし",
+  "match": false
+ },
+ "M01672": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M01962": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01964": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "M01970": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01972": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01974": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01980": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M01985": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M01995": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02008": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02009": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02010": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02019": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02020": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02024": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02033": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02109": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02112": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02219": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02239": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02246": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02252": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02253": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02335": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02337": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02338": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02343": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M02362": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M02528": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "M02529": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "M02797": {
+  "book": "降る",
+  "obs": "なし",
+  "match": false
+ },
+ "M03004": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M03090": {
+  "book": "晴れ",
+  "obs": "なし",
+  "match": true
+ },
+ "M03323": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M03389": {
+  "book": "降る",
+  "obs": "1mm以上",
+  "match": true
+ },
+ "M03446": {
+  "book": "降る",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "P00544": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "P00777": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "S00306": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ },
+ "X00001": {
+  "book": "晴れ",
+  "obs": "1mm未満",
+  "match": true
+ }
+}

@@ -28,6 +28,13 @@ s:M01457 a sora:Scene ;
   geo:long "130.96"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1045113> ;
+  sora:obsStation "下関"@ja ;
+  sora:obsDistanceKm "3"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=81&block_no=47762&year=1941&month=6&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "27.7"^^xsd:decimal ;
+  sora:tempMin "18.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1941-06-01> .
 <https://www.aozora.gr.jp/cards/001310/card51840.html> a schema:Book ; schema:name "六百句"@ja ; schema:author p:a001310 ; sora:translated false ; sora:baseText "虚子五句集（上）〔全2冊〕（岩波文庫、岩波書店）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "酒井和郎"@ja .
 p:a001310 a schema:Person ; schema:name "高浜虚子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1310.html> ; schema:sameAs <http://www.wikidata.org/entity/Q743767>, <http://id.ndl.go.jp/auth/ndlna/00077492>, <http://viaf.org/viaf/7506575> .

@@ -29,6 +29,13 @@ s:M02042 a sora:Scene ;
   geo:long "139.55"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q847565> ;
+  sora:obsStation "熊谷"@ja ;
+  sora:obsDistanceKm "15"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=43&block_no=47626&year=1904&month=1&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "11.1"^^xsd:decimal ;
+  sora:tempMin "-3.7"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1904-01-01> .
 <https://www.aozora.gr.jp/cards/000214/card1668.html> a schema:Book ; schema:name "田舎教師"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "田舎教師　他一編（旺文社文庫、旺文社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000214 a schema:Person ; schema:name "田山花袋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person214.html> ; schema:sameAs <http://www.wikidata.org/entity/Q332975>, <http://id.ndl.go.jp/auth/ndlna/00083295>, <http://viaf.org/viaf/66492915> .

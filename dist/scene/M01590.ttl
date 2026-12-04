@@ -34,6 +34,13 @@ s:M01590 a sora:Scene ;
   geo:long "135.3"^^xsd:decimal ;
   sora:radiusKm "3"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q725514> ;
+  sora:obsStation "神戸"@ja ;
+  sora:obsDistanceKm "9"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=63&block_no=47770&year=1924&month=3&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "9.8"^^xsd:decimal ;
+  sora:tempMin "-0.1"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1924-03-20> .
 <https://www.aozora.gr.jp/cards/001383/card60857.html> a schema:Book ; schema:name "日本に於けるクリップン事件"@ja ; schema:author p:a001383 ; sora:translated false ; sora:baseText "谷崎潤一郎マゾヒズム小説集（集英社文庫、集英社）"@ja ; sora:inputBy "hitsuji"@ja ; sora:proofBy "きりんの手紙"@ja .
 p:a001383 a schema:Person ; schema:name "谷崎潤一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1383.html> ; schema:sameAs <http://www.wikidata.org/entity/Q316213>, <http://id.ndl.go.jp/auth/ndlna/00082731>, <http://viaf.org/viaf/95021658> .

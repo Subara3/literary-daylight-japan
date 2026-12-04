@@ -31,6 +31,13 @@ s:M01965 a sora:Scene ;
   geo:lat "33.4"^^xsd:decimal ;
   geo:long "134.0"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
+  sora:obsStation "室戸岬"@ja ;
+  sora:obsDistanceKm "23"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=74&block_no=47899&year=1939&month=11&day=&view=> ;
+  sora:precipitation "1.7"^^xsd:decimal ;
+  sora:tempMax "20.3"^^xsd:decimal ;
+  sora:tempMin "17.8"^^xsd:decimal ;
+  sora:precipitationText "1.7mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-11-08> .
 <https://www.aozora.gr.jp/cards/000146/card44914.html> a schema:Book ; schema:name "四国遍路日記"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "人生遍路（日本図書センター）"@ja ; sora:inputBy "さくらんぼ"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .

@@ -28,6 +28,13 @@ s:M03018 a sora:Scene ;
   geo:long "138.3"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q905588> ;
+  sora:obsStation "甲府"@ja ;
+  sora:obsDistanceKm "39"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47638&year=1935&month=12&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "13.0"^^xsd:decimal ;
+  sora:tempMin "1.8"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1935-12-05> .
 <https://www.aozora.gr.jp/cards/001030/card4803.html> a schema:Book ; schema:name "風立ちぬ"@ja ; schema:author p:a001030 ; sora:translated false ; sora:baseText "昭和文学全集　第6巻（小学館）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "浅原庸子"@ja .
 p:a001030 a schema:Person ; schema:name "堀辰雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1030.html> ; schema:sameAs <http://www.wikidata.org/entity/Q961645>, <http://id.ndl.go.jp/auth/ndlna/00012539>, <http://viaf.org/viaf/76385995> .

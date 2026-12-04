@@ -29,6 +29,14 @@ s:M00943 a sora:Scene ;
   geo:long "138.07"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q11385877> ;
+  sora:obsStation "松本"@ja ;
+  sora:obsDistanceKm "9"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=48&block_no=47618&year=1898&month=2&day=&view=> ;
+  sora:precipitation "3.9"^^xsd:decimal ;
+  sora:tempMax "8.7"^^xsd:decimal ;
+  sora:tempMin "1.5"^^xsd:decimal ;
+  sora:precipitationText "3.9mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1898-02-05> .
 <https://www.aozora.gr.jp/cards/000525/card43241.html> a schema:Book ; schema:name "鉄窓の歌"@ja ; schema:author p:a000525 ; sora:translated false ; sora:baseText "近代日本思想大系10　木下尚江集（筑摩書房）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000525 a schema:Person ; schema:name "木下尚江"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person525.html> ; schema:sameAs <http://www.wikidata.org/entity/Q552583>, <http://id.ndl.go.jp/auth/ndlna/00031462>, <http://viaf.org/viaf/56846003> .

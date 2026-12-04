@@ -32,6 +32,13 @@ s:M01094 a sora:Scene ;
   geo:long "139.33"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q11673475> ;
+  sora:obsStation "前橋"@ja ;
+  sora:obsDistanceKm "59"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=42&block_no=47624&year=1920&month=10&day=&view=> ;
+  sora:precipitation "6.4"^^xsd:decimal ;
+  sora:tempMax "21.3"^^xsd:decimal ;
+  sora:tempMin "13.0"^^xsd:decimal ;
+  sora:precipitationText "6.4mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1920-10-12> .
 <https://www.aozora.gr.jp/cards/001373/card55991.html> a schema:Book ; schema:name "秋の鬼怒沼"@ja ; schema:author p:a001373 ; sora:translated false ; sora:baseText "山の憶い出　上（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "栗原晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001373 a schema:Person ; schema:name "木暮理太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1373.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11518461>, <http://id.ndl.go.jp/auth/ndlna/00034053>, <http://viaf.org/viaf/36022518> .

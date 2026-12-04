@@ -28,6 +28,13 @@ s:M02248 a sora:Scene ;
   geo:long "139.93"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q209785> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "17"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1946&month=8&day=&view=> ;
+  sora:precipitation "13.2"^^xsd:decimal ;
+  sora:tempMax "29.9"^^xsd:decimal ;
+  sora:tempMin "23.8"^^xsd:decimal ;
+  sora:precipitationText "13.2mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1946-08-01> .
 <https://www.aozora.gr.jp/cards/001341/card51302.html> a schema:Book ; schema:name "荷風戦後日歴　第一"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "葛飾こよみ（毎日新聞社）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "米田"@ja .
 p:a001341 a schema:Person ; schema:name "永井荷風"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1341.html> ; schema:sameAs <http://www.wikidata.org/entity/Q530588>, <http://id.ndl.go.jp/auth/ndlna/00049619>, <http://viaf.org/viaf/68933376> .

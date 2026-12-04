@@ -29,6 +29,14 @@ s:L00783 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1896&month=11&day=&view=> ;
+  sora:precipitation "4.5"^^xsd:decimal ;
+  sora:tempMax "22.4"^^xsd:decimal ;
+  sora:tempMin "10.1"^^xsd:decimal ;
+  sora:precipitationText "4.5mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1896-11-27> .
 <https://www.aozora.gr.jp/cards/000038/card329.html> a schema:Book ; schema:name "武蔵野"@ja ; schema:author p:a000038 ; sora:translated false ; sora:baseText "日本文学全集12　国木田独歩　石川啄木集（集英社）"@ja ; sora:inputBy "j.utiyama"@ja ; sora:proofBy "八巻美恵"@ja .
 p:a000038 a schema:Person ; schema:name "国木田独歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person38.html> ; schema:sameAs <http://www.wikidata.org/entity/Q374817>, <http://id.ndl.go.jp/auth/ndlna/00037399>, <http://viaf.org/viaf/10000364> .

@@ -32,6 +32,13 @@ s:A00656 a sora:Scene ;
   geo:long "140.27"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q11391524> ;
+  sora:obsStation "宇都宮"@ja ;
+  sora:obsDistanceKm "56"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=41&block_no=47615&year=1911&month=8&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "31.4"^^xsd:decimal ;
+  sora:tempMin "22.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-08-13> .
 <https://www.aozora.gr.jp/cards/000077/card449.html> a schema:Book ; schema:name "本州横断　癇癪徒歩旅行"@ja ; schema:author p:a000077 ; sora:translated false ; sora:baseText "〔天狗倶楽部〕快傑伝　――元気と正義の男たち――（朝日ソノラマ）"@ja ; sora:inputBy "H.KoBaYaShi"@ja ; sora:proofBy "伊藤時也"@ja .
 p:a000077 a schema:Person ; schema:name "押川春浪"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person77.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7505122>, <http://id.ndl.go.jp/auth/ndlna/00062523>, <http://viaf.org/viaf/58942215> .

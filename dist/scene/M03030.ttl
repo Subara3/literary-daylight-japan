@@ -29,6 +29,13 @@ s:M03030 a sora:Scene ;
   geo:long "135.83"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q169134> ;
+  sora:obsStation "大阪"@ja ;
+  sora:obsDistanceKm "29"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=62&block_no=47772&year=1941&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "26.4"^^xsd:decimal ;
+  sora:tempMin "14.9"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1941-10-11> .
 <https://www.aozora.gr.jp/cards/001030/card4806.html> a schema:Book ; schema:name "大和路・信濃路"@ja ; schema:author p:a001030 ; sora:translated false ; sora:baseText "昭和文学全集　第6巻（小学館）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "松永正敏"@ja .
 p:a001030 a schema:Person ; schema:name "堀辰雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1030.html> ; schema:sameAs <http://www.wikidata.org/entity/Q961645>, <http://id.ndl.go.jp/auth/ndlna/00012539>, <http://viaf.org/viaf/76385995> .

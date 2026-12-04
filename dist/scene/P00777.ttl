@@ -36,6 +36,14 @@ s:P00777 a sora:Scene ;
   geo:long "136.25"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q386635> ;
+  sora:obsStation "彦根"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=60&block_no=47761&year=1938&month=12&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "11.2"^^xsd:decimal ;
+  sora:tempMin "2.5"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1938-12-08> .
 <https://www.aozora.gr.jp/cards/001558/card52692.html> a schema:Book ; schema:name "古川ロッパ昭和日記 04 昭和十三年"@ja ; schema:author p:a001558 ; sora:translated false ; sora:baseText "古川ロッパ昭和日記〈戦前篇〉　新装版（晶文社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001558 a schema:Person ; schema:name "古川緑波"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1558.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4204316>, <http://id.ndl.go.jp/auth/ndlna/00014749>, <http://viaf.org/viaf/8652793> .

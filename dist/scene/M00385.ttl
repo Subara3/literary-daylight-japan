@@ -31,6 +31,13 @@ s:M00385 a sora:Scene ;
   geo:lat "35.6"^^xsd:decimal ;
   geo:long "138.3"^^xsd:decimal ;
   sora:radiusKm "15"^^xsd:decimal ;
+  sora:obsStation "甲府"@ja ;
+  sora:obsDistanceKm "24"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=49&block_no=47638&year=1909&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "18.2"^^xsd:decimal ;
+  sora:tempMin "4.1"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1909-11-07> .
 <https://www.aozora.gr.jp/cards/001374/card49581.html> a schema:Book ; schema:name "白峰の麓"@ja ; schema:author p:a001374 ; sora:translated false ; sora:baseText "山の旅　明治・大正篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "門田裕志"@ja .
 p:a001374 a schema:Person ; schema:name "大下藤次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1374.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11431835>, <http://viaf.org/viaf/254684167> .

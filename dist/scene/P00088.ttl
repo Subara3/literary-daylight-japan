@@ -28,6 +28,13 @@ s:P00088 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1945&month=5&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "21.9"^^xsd:decimal ;
+  sora:tempMin "11.9"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-05-24> .
 <https://www.aozora.gr.jp/cards/000160/card1255.html> a schema:Book ; schema:name "海野十三敗戦日記"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集　別巻2　日記・書簡・雑纂（三一書房）"@ja ; sora:inputBy "青空文庫"@ja ; sora:proofBy "伊藤時也"@ja .
 p:a000160 a schema:Person ; schema:name "海野十三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person160.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4346825>, <http://id.ndl.go.jp/auth/ndlna/00088753>, <http://viaf.org/viaf/291415368> .

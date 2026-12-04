@@ -32,6 +32,13 @@ s:A01018 a sora:Scene ;
   geo:long "139.1"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q721163> ;
+  sora:obsStation "網代"@ja ;
+  sora:obsDistanceKm "8"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=50&block_no=47668&year=1950&month=4&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "19.2"^^xsd:decimal ;
+  sora:tempMin "12.9"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1950-04-13> .
 <https://www.aozora.gr.jp/cards/001095/card43178.html> a schema:Book ; schema:name "安吾巷談 07 熱海復興"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　08（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "宮元淳一"@ja .
 p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .

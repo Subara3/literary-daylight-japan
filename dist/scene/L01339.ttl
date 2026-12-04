@@ -29,6 +29,14 @@ s:L01339 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1918&month=5&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "21.1"^^xsd:decimal ;
+  sora:tempMin "10.4"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1918-05-08> .
 <https://www.aozora.gr.jp/cards/000677/card42298.html> a schema:Book ; schema:name "小さな旅"@ja ; schema:author p:a000677 ; sora:translated false ; sora:baseText "決定版富田木歩全集（世界文庫）"@ja ; sora:inputBy "土倉明彦"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000677 a schema:Person ; schema:name "富田木歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person677.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11457190>, <http://id.ndl.go.jp/auth/ndlna/00085106>, <http://viaf.org/viaf/253165853> .

@@ -32,6 +32,14 @@ s:A03016 a sora:Scene ;
   geo:long "139.9"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q319729> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "14"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1929&month=2&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "6.7"^^xsd:decimal ;
+  sora:tempMin "0.3"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1929-02-19> .
 <https://www.aozora.gr.jp/cards/001869/card59009.html> a schema:Book ; schema:name "青べか日記 ――吾が生活　し・さ"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "青べか日記（大和書房）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001869 a schema:Person ; schema:name "山本周五郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1869.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7506266>, <http://id.ndl.go.jp/auth/ndlna/00093563>, <http://viaf.org/viaf/24758285> .

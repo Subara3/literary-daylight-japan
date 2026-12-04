@@ -34,6 +34,13 @@ s:A01362 a sora:Scene ;
   geo:long "139.05"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q671040> ;
+  sora:obsStation "三島"@ja ;
+  sora:obsDistanceKm "17"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=50&block_no=47657&year=1943&month=12&day=&view=> ;
+  sora:precipitation "1.8"^^xsd:decimal ;
+  sora:tempMax "15.4"^^xsd:decimal ;
+  sora:tempMin "0.7"^^xsd:decimal ;
+  sora:precipitationText "1.8mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1943-12-30> .
 <https://www.aozora.gr.jp/cards/000126/card49384.html> a schema:Book ; schema:name "箱根の山"@ja ; schema:author p:a000126 ; sora:translated false ; sora:baseText "田中英光全集　6（芳賀書店）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a000126 a schema:Person ; schema:name "田中英光"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person126.html> ; schema:sameAs <http://www.wikidata.org/entity/Q512638>, <http://id.ndl.go.jp/auth/ndlna/00081459>, <http://viaf.org/viaf/73743634> .

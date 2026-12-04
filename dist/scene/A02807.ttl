@@ -31,6 +31,14 @@ s:A02807 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1916&month=10&day=&view=> ;
+  sora:precipitation "7.8"^^xsd:decimal ;
+  sora:tempMax "19.5"^^xsd:decimal ;
+  sora:tempMin "15.6"^^xsd:decimal ;
+  sora:precipitationText "7.8mm"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1916-10-04> .
 <https://www.aozora.gr.jp/cards/000311/card46236.html> a schema:Book ; schema:name "日記 03 一九一六年（大正五年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十三巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "青空文庫（校正支援）"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .

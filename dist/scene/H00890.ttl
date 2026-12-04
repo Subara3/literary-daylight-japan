@@ -28,6 +28,13 @@ s:H00890 a sora:Scene ;
   geo:long "144.46"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1186104> ;
+  sora:obsStation "釧路"@ja ;
+  sora:obsDistanceKm "57"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=19&block_no=47418&year=1934&month=6&day=&view=> ;
+  sora:precipitation "0.2"^^xsd:decimal ;
+  sora:tempMax "17.7"^^xsd:decimal ;
+  sora:tempMin "11.9"^^xsd:decimal ;
+  sora:precipitationText "0.2mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1934-06-16> .
 <https://www.aozora.gr.jp/cards/000291/card18329.html> a schema:Book ; schema:name "摩周湖紀行 ――北海道の旅より――"@ja ; schema:author p:a000291 ; sora:translated false ; sora:baseText "現代紀行文学全集　北日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "花田泰治郎"@ja .
 p:a000291 a schema:Person ; schema:name "林芙美子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person291.html> ; schema:sameAs <http://www.wikidata.org/entity/Q445839>, <http://id.ndl.go.jp/auth/ndlna/00009448>, <http://viaf.org/viaf/49372649> .

@@ -33,6 +33,13 @@ s:M00645 a sora:Scene ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1889&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "20.7"^^xsd:decimal ;
+  sora:tempMin "11.7"^^xsd:decimal ;
+  sora:precipitationText "0.0mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1889-10-18> .
 <https://www.aozora.gr.jp/cards/001753/card58614.html> a schema:Book ; schema:name "風蕭々"@ja ; schema:author p:a001753 ; sora:translated false ; sora:baseText "早稲田大学（岩波現代文庫、岩波書店）"@ja ; sora:inputBy "フクポー"@ja ; sora:proofBy "孝奈花"@ja .
 p:a001753 a schema:Person ; schema:name "尾崎士郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1753.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11465191>, <http://id.ndl.go.jp/auth/ndlna/00064113>, <http://viaf.org/viaf/41990100> .

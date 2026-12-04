@@ -31,6 +31,13 @@ s:L00363 a sora:Scene ;
   geo:long "138.93"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1109030> ;
+  sora:obsStation "前橋"@ja ;
+  sora:obsDistanceKm "50"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=42&block_no=47624&year=1930&month=7&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "31.0"^^xsd:decimal ;
+  sora:tempMin "24.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1930-07-18> .
 <https://www.aozora.gr.jp/cards/001379/card49592.html> a schema:Book ; schema:name "一ノ倉沢正面の登攀"@ja ; schema:author p:a001379 ; sora:translated false ; sora:baseText "山の旅　大正・昭和篇（岩波文庫、岩波書店）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "門田裕志"@ja .
 p:a001379 a schema:Person ; schema:name "小川登喜男"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1379.html> ; schema:sameAs <http://www.wikidata.org/entity/Q17227981>, <http://viaf.org/viaf/300310602> .

@@ -33,6 +33,13 @@ s:A01582 a sora:Scene ;
   geo:long "141.35"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q37951> ;
+  sora:obsStation "札幌"@ja ;
+  sora:obsDistanceKm "2"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=14&block_no=47412&year=1920&month=4&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "11.8"^^xsd:decimal ;
+  sora:tempMin "5.1"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1920-04-29> .
 <https://www.aozora.gr.jp/cards/000276/card46482.html> a schema:Book ; schema:name "手紙"@ja ; schema:author p:a000276 ; sora:translated false ; sora:baseText "銀のしずく　知里幸恵遺稿（草風館）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000276 a schema:Person ; schema:name "知里幸恵"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person276.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7315919>, <http://id.ndl.go.jp/auth/ndlna/00084156>, <http://viaf.org/viaf/8799237> .

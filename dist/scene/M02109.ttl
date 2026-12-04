@@ -29,6 +29,14 @@ s:M02109 a sora:Scene ;
   geo:long "139.62"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q1042254> ;
+  sora:obsStation "東京"@ja ;
+  sora:obsDistanceKm "27"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47662&year=1921&month=10&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "20.4"^^xsd:decimal ;
+  sora:tempMin "9.5"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
+  sora:weatherAgrees true ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-10-15> .
 <https://www.aozora.gr.jp/cards/000042/card2442.html> a schema:Book ; schema:name "写生紀行"@ja ; schema:author p:a000042 ; sora:translated false ; sora:baseText "寺田寅彦随筆集　第一巻（岩波文庫、岩波書店）"@ja ; sora:inputBy "（株）モモ"@ja ; sora:proofBy "かとうかおり"@ja .
 p:a000042 a schema:Person ; schema:name "寺田寅彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person42.html> ; schema:sameAs <http://www.wikidata.org/entity/Q895919>, <http://id.ndl.go.jp/auth/ndlna/00083550>, <http://viaf.org/viaf/76485138> .

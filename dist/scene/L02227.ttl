@@ -28,6 +28,13 @@ s:L02227 a sora:Scene ;
   geo:long "139.21"^^xsd:decimal ;
   sora:radiusKm "3"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q865280> ;
+  sora:obsStation "横浜"@ja ;
+  sora:obsDistanceKm "44"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=46&block_no=47670&year=1911&month=11&day=&view=> ;
+  sora:precipitation "0.0"^^xsd:decimal ;
+  sora:tempMax "20.8"^^xsd:decimal ;
+  sora:tempMin "12.8"^^xsd:decimal ;
+  sora:precipitationText "なし"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-11-13> .
 <https://www.aozora.gr.jp/cards/000885/card2551.html> a schema:Book ; schema:name "日記のうち"@ja ; schema:author p:a000885 ; sora:translated false ; sora:baseText "早稲田文学（早稲田文学社）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "門田裕志"@ja .
 p:a000885 a schema:Person ; schema:name "与謝野晶子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person885.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464104>, <http://id.ndl.go.jp/auth/ndlna/00096690>, <http://viaf.org/viaf/9966123> .

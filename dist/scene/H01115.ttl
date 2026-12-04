@@ -28,6 +28,13 @@ s:H01115 a sora:Scene ;
   geo:long "144.27"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
   schema:contentLocation <http://www.wikidata.org/entity/Q305640> ;
+  sora:obsStation "網走"@ja ;
+  sora:obsDistanceKm "1"^^xsd:decimal ;
+  sora:obsSource <https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=17&block_no=47409&year=1945&month=7&day=&view=> ;
+  sora:precipitation "11.4"^^xsd:decimal ;
+  sora:tempMax "11.4"^^xsd:decimal ;
+  sora:tempMin "9.8"^^xsd:decimal ;
+  sora:precipitationText "11.4mm"@ja ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-07-08> .
 <https://www.aozora.gr.jp/cards/000311/card33194.html> a schema:Book ; schema:name "獄中への手紙 12 一九四五年（昭和二十年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十二巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "花田泰治郎"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .
