@@ -79,7 +79,7 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <h3 class="fd"><span>5</span>本文の天気は、気象台の記録ともおおむね一致するようです</h3>
 <p id="f5"></p>
 <div class="scroll" id="wxt"></div>
-<p>気象台の記録は気象庁の過去の気象データで、場面の場所から30kmまでの、いちばん近い気象台のものです。記録は一日の合計なので、昼に晴れて夜に降った日は合わない側に入ります。</p>
+<p>※気象台の記録は気象庁の過去の気象データで、場面の場所から30kmまでの、いちばん近い気象台のものです。<br>記録は一日の合計なので、昼に晴れて夜に降った日は合致しません。</p>
 <h3>記録と合っていた場面から</h3>
 <div id="wxok"></div>
 <div class="mm"><button type="button" id="wxb"></button></div>
@@ -97,7 +97,7 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <p class="src">日付と場所がわかる場面には、その日の昼・薄明・夜の帯を付けました。帯の付いた場面から並べています。</p><p class="src" id="n"></p><div id="list"></div><button id="more">続きを出す</button>
 <h2 id="data">データ</h2>
 <p><a href="scenes.csv">CSV</a>　<a href="scenes.ttl">Turtle</a>　<a href="scenes.jsonld">JSON-LD</a>　<a href="ns">語彙</a>　<a href="sparql.html">SPARQLで引く</a></p>
-<p>場面ひとつずつにURIがあります（例：<a href="scene/A00061">scene/A00061</a>）。作家は<a href="https://www.wikidata.org/">Wikidata</a>・<a href="https://id.ndl.go.jp/auth/ndla">国立国会図書館の典拠</a>・VIAFに、作品と場所はWikidataに、日付は<a href="http://datetime.hutime.org/">HuTime</a>の暦のデータにつないでいます。<span id="links"></span></p>
+<p>URI付き。（例：<a href="scene/A00061">scene/A00061</a>）。作家は<a href="https://www.wikidata.org/">Wikidata</a>・<a href="https://id.ndl.go.jp/auth/ndla">国立国会図書館の典拠</a>・VIAFに、作品と場所はWikidataに、日付は<a href="http://datetime.hutime.org/">HuTime</a>の暦のデータに基づきます。<br><span id="links"></span></p>
 <p>ライセンスは<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>です。</p>
 <h2>もとにしたもの</h2>
 <p>本文は<a href="https://www.aozora.gr.jp/">青空文庫</a>（<a href="https://huggingface.co/datasets/globis-university/aozorabunko-clean">globis-university/aozorabunko-clean</a>、CC BY 4.0。そこに入っていない新しい作品は青空文庫のファイル）と、国立国会図書館の<a href="https://lab.ndl.go.jp/dl/">次世代デジタルライブラリー</a>から引用しました。場所・作家・作品の番号は<a href="https://www.wikidata.org/">Wikidata</a>、作家の典拠は国立国会図書館の<a href="https://id.ndl.go.jp/auth/ndla">Web NDL Authorities</a>、旧暦の換算は<a href="http://datetime.hutime.org/">HuTime</a>です。その日の降水量と気温は、気象庁ホームページの<a href="https://www.data.jma.go.jp/stats/etrn/index.php">過去の気象データ検索</a>を加工して作成しました。日の出・日の入りと太陽の高さは、NOAAの近似式と当時の標準時で計算しました。地図の陸地の形は<a href="https://www.naturalearthdata.com/">Natural Earth</a>です。</p>
@@ -263,7 +263,7 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  $('#mmtext').innerHTML=`月だけわかる場面や日付のない場面も入れると、計算と合わなかったのは${N.length}場面です。<br>場面を理由ごとに分けてみました。`;
  $('#mm').innerHTML=`<div class="mm">${K.map(k=>`<button data-k="${k}">${k}</button><span><i style="width:calc((100% - 40px)*${(C[k]/mx).toFixed(3)})"></i>${C[k]}</span>`).join('')}</div>`;
  K.forEach(k=>$('#vd').add(new Option('合わない：'+k,k)));let op=null;$('#mm').onclick=e=>{const k=e.target.dataset?.k;if(!k)return;op=op==k?null:k;$('#mmlist').innerHTML=op?`<h3>${E(k)}　${C[k]}場面</h3>`+N.filter(x=>(x.mismatch||'わからない')==k).map(card).join(''):''};
- $('#links').textContent=`いまは${nS}場面、${nW}作品、${nA}作家です。`}
+ $('#links').textContent=`現在：${nS}場面、${nW}作品、${nA}作家`}
  // 一覧
  for(const k in SKY)$('#sky').add(new Option(SKY[k],k));[...new Set(S.map(x=>x.kind))].forEach(k=>$('#kind').add(new Option(k,k)));let n=20;
  const wk=x=>{const t=x.weather||'';return /雨|雪|霙|みぞれ|時雨|しぐれ|夕立|霰|あられ/.test(t)&&!/雨雲|雪雲|雪晴|残雪|積雪|雪渓|雪原|雪の(?:山|上|原|中)|雪山|雪明|雪あかり|雪景|雪国/.test(t)?'rain':/曇|霧|靄|霞|くもり/.test(t)?'cloud':/晴|快晴|日本晴|上天気|好天/.test(t)?'fine':''},pr=x=>x.obs&&x.obs[2]?(x.obs[2]=='なし'?0:parseFloat(x.obs[2])):null;
