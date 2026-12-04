@@ -1,0 +1,9 @@
+__pycache__/
+NOTES.md
+data/raw/
+data/batches/
+data/*_raw.json
+data/pool_*.json
+data/wide_*.json
+data/candidates.json
+data/*.log

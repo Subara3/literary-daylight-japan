@@ -1,0 +1,62 @@
+"""公開用の試作：dist/ に CSV・Turtle・JSON-LD を書く。ライセンスは CC BY 4.0"""
+import json, csv, re, pathlib, collections
+R = pathlib.Path(__file__).resolve().parent.parent; O = R/'dist'; O.mkdir(exist_ok=True)
+BASE = 'https://subara3.github.io/literary-daylight-japan/'  # GitHub Pages
+LIC = 'https://creativecommons.org/licenses/by/4.0/'
+L = lambda n: json.loads((R/'data'/n).read_text(encoding='utf-8')); S, Y, W = L('result.json'), L('year_basis.json'), L('wikidata.json')
+WK = L('works.json')
+T = dict(clock='時刻と空', bound='前後関係', dated='日付と空', monthly='月と空', season='季節と空')
+rows = []
+for r in S:
+    g = r['geo'] or {}; b = re.sub('-2$', '', r['id']);
+    if b[0] == 'D' and r['date_fixed'] and not re.match(r'\d{4}', r['date']): Y[b] = ['本文', ''] if '960787' in r['card'] else ['推定', '']
+    w = W.get(g.get('key')); yb = Y.get(b, ['', ''])
+    if not yb[0] and re.match(r'\d{4}', r['date'] or ''): yb = ['本文', '']
+    mr, ms = r.get('month_rise') or ['', ''], r.get('month_set') or ['', '']
+    rows.append(dict(id=r['id'], kind=T[r['type']], author=r['author'], title=r['title'], subtitle=r['sub'], card=r['card'], translator='・'.join((WK.get(r['card']) or {}).get('translator') or []) or None, base_text=((lambda w: w and f"{w['source']}（{w['publisher']}）")(WK.get(r['card'])) or r['first']), input_by=(WK.get(r['card']) or {}).get('input'), proof_by=(WK.get(r['card']) or {}).get('proof'), translated=r['translated'], quote=r['quote'], sky=r['sky'], time=r['time'], time_word=r['fuzz'], date_text=r['date'], date=r['date_fixed'] or r['date'], year_basis=yb[0], place=r['place'], place_basis=r['place_basis'], lat=g.get('lat'), lon=g.get('lon'), radius_km=g.get('radius'), wikidata=w and 'http://www.wikidata.org/entity/'+w['q'], sunrise=r.get('calc_rise'), sunset=r.get('calc_set'), month_sunrise_min=mr[0], month_sunrise_max=mr[1], month_sunset_min=ms[0], month_sunset_max=ms[1], sun_altitude=r.get('alt'), winter=r['winter'], short_day=bool(r.get('short_day')), weak=r.get('weak'), season=r['season'], note=r['note']))
+with open(O/'scenes.csv', 'w', encoding='utf-8-sig', newline='') as f:
+    c = csv.DictWriter(f, list(rows[0])); c.writeheader(); c.writerows(rows)
+def lit(v):
+    if isinstance(v, bool): return str(v).lower()
+    if isinstance(v, (int, float)): return f'"{v}"^^xsd:decimal'
+    return json.dumps(str(v), ensure_ascii=False)
+def date(v):
+    for p, t in ((r'\d{4}-\d\d-\d\d', 'date'), (r'\d{4}-\d\d', 'gYearMonth'), (r'\d{4}', 'gYear')):
+        if re.fullmatch(p, v): return f'"{v}"^^xsd:{t}'
+    if re.fullmatch(r'\d\d-\d\d', v): return f'"--{v}"^^xsd:gMonthDay'
+    if re.fullmatch(r'\d\d', v): return f'"--{v}"^^xsd:gMonth'
+    return lit(v)
+tm = lambda v: f'"{v}:00"^^xsd:time' if re.fullmatch(r'([01]\d|2[0-3]):[0-5]\d', v) else lit(v)
+P = dict(kind=('sora:kind', lit), quote=('sora:quote', lambda v: lit(v)+'@ja'), sky=('sora:sky', lambda v: 'sora:sky-'+v), time=('sora:time', tm), time_word=('sora:timeWord', lit), date_text=('sora:dateInText', lit), date=('sora:date', date), year_basis=('sora:yearBasis', lit), place=('sora:placeText', lit), place_basis=('sora:placeBasis', lit), sunrise=('sora:sunrise', tm), sunset=('sora:sunset', tm), month_sunrise_min=('sora:monthSunriseMin', tm), month_sunrise_max=('sora:monthSunriseMax', tm), month_sunset_min=('sora:monthSunsetMin', tm), month_sunset_max=('sora:monthSunsetMax', tm), sun_altitude=('sora:sunAltitude', lit), winter=('sora:winter', lit), short_day=('sora:shortDay', lit), weak=('sora:weakReason', lit), season=('sora:seasonWord', lit), note=('sora:note', lit))
+out = [f'@prefix sora: <{BASE}ns#> .\n@prefix s: <{BASE}scene/> .\n@prefix schema: <http://schema.org/> .\n@prefix dcterms: <http://purl.org/dc/terms/> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n']
+SKY = dict(dark='暗い', dawn_begin='明け始め', getting_light='白む', light='明るい', sunrise='日の出', sun_up='日が出ている', sun_low='日が低い', sunset='日の入り', dusk='夕暮れ', getting_dark='暮れかかる')
+for k in sorted({r['sky'] for r in S if r['sky']}): out.append(f'sora:sky-{k} rdfs:label "{SKY.get(k, k)}"@ja .')
+out.append(f'<{BASE}> a schema:Dataset ; schema:name "あの日の空はどう沈むか"@ja ; schema:license <{LIC}> ; dcterms:license <{LIC}> ; dcterms:source <https://www.aozora.gr.jp/>, <https://lab.ndl.go.jp/dl/>, <https://huggingface.co/datasets/globis-university/aozorabunko-clean> .')
+seen = set()
+for x in rows:
+    c = x['card']
+    if c not in seen:
+        seen.add(c); out.append(f'<{c}> a schema:Book ; schema:name {lit((x["title"]+" "+x["subtitle"]).strip())}@ja ; schema:author {lit(x["author"])}@ja ; sora:translated {lit(x["translated"])}'+''.join(f' ; {p} {lit(x[k])}@ja' for p, k in (('schema:translator', 'translator'), ('sora:baseText', 'base_text'), ('sora:inputBy', 'input_by'), ('sora:proofBy', 'proof_by')) if x[k])+' .')
+    a = ['a sora:Scene', f'schema:isPartOf <{BASE}>', f'dcterms:isPartOf <{c}>'] + [f'{P[k][0]} {P[k][1](x[k])}' for k in P if x[k] not in (None, '', False)]
+    if x['lat'] is not None:
+        a += [f'geo:lat {lit(x["lat"])}', f'geo:long {lit(x["lon"])}', f'sora:radiusKm {lit(x["radius_km"])}']
+        if x['wikidata']: a.append(f'schema:contentLocation <{x["wikidata"]}>')
+    out.append(f's:{x["id"]} '+' ;\n  '.join(a)+' .')
+(O/'scenes.ttl').write_text('\n'.join(out)+'\n', encoding='utf-8')
+import rdflib
+g = rdflib.Graph().parse(O/'scenes.ttl')
+g.serialize(O/'scenes.jsonld', format='json-ld', encoding='utf-8', ensure_ascii=False, context=dict(sora=BASE+'ns#', schema='http://schema.org/', dcterms='http://purl.org/dc/terms/', geo='http://www.w3.org/2003/01/geo/wgs84_pos#', xsd='http://www.w3.org/2001/XMLSchema#', rdfs='http://www.w3.org/2000/01/rdf-schema#'))
+print(len(rows), '行 作品', len(seen), '語', collections.Counter(x['year_basis'] or 'なし' for x in rows)); print('日付が型に合わない', [x['date'] for x in rows if x['date'] and date(x['date']) == lit(x['date'])][:20]); print('時刻が型に合わない', [(x['id'], x['time']) for x in rows if x['time'] and tm(x['time']) == lit(x['time'])][:20])
+
+# 画面用：短い名前の列だけ
+keep = ['id', 'kind', 'author', 'title', 'subtitle', 'card', 'translator', 'base_text', 'quote', 'sky', 'time', 'time_word', 'date', 'year_basis', 'place', 'lat', 'lon', 'wikidata', 'sunrise', 'sunset', 'month_sunrise_min', 'month_sunrise_max', 'month_sunset_min', 'month_sunset_max', 'sun_altitude', 'winter', 'weak', 'season']
+(O/'view.json').write_text(json.dumps([{k: x[k] for k in keep if x[k] not in (None, '', False)} for x in rows], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+src = (R/'scripts/compute.py').read_text(encoding='utf-8'); ns = {}; exec("import math, datetime as D, re\nfrom zoneinfo import ZoneInfo\n"+src[src.index('def alt('):src.index('\ndef fits(')], ns)
+import datetime as D
+def rs(la, lo):
+    o = []
+    for n in range(0, 365, 7):
+        d = D.date(2026, 1, 1)+D.timedelta(n); A = [ns['alt'](d.year, d.month, d.day, m, la, lo, 9) > -.833 for m in range(1440)]; u = [m for m in range(1, 1440) if A[m] != A[m-1]]; o.append([n, u[0], u[-1]])
+    return o
+(O/'daylight.json').write_text(json.dumps({'札幌': rs(43.06, 141.35), '東京': rs(35.68, 139.75)}, ensure_ascii=False), encoding='utf-8')
+import shutil; shutil.copy(R/'site/index.html', O/'index.html')
