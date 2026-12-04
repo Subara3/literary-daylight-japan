@@ -4,13 +4,14 @@
 <style>
 textarea{width:100%;height:230px;font:13px/1.6 ui-monospace,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:inherit}
 select,button{font:inherit;font-size:15px;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--soft);color:inherit}button{cursor:pointer}
-.f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}.scroll{overflow-x:auto}td{word-break:break-word}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}.scroll{overflow-x:auto}td{word-break:break-word}pre{font-size:13px;background:var(--soft);padding:10px 12px;border-radius:4px;overflow-x:auto;margin:0 0 10px}
 </style></head><body><main>
 <p class="src"><a href="./">あの日の空はどう沈んだか</a></p>
 <h1>SPARQLで引く</h1>
 <p>このページの中で <a href="scenes.ttl">scenes.ttl</a> を読みこんで、SPARQLを実行します。例を選ぶか、書きかえて「実行」を押してください。語彙の一覧は<a href="ns">こちら</a>です。</p>
 <div class="f"><select id="ex" aria-label="例"></select><button id="run">実行</button><span class="src" id="st"></span></div>
 <textarea id="q" spellcheck="false" aria-label="SPARQL"></textarea>
+<div id="w2" hidden><p class="src">上の結果の ?wd を次の問い合わせの VALUES に入れて、<a href="https://query.wikidata.org/">Wikidata Query Service</a> に送ります。</p><pre id="q2"></pre></div>
 <div class="scroll" id="out"></div>
 </main>
 <script src="https://rdf.js.org/comunica-browser/versions/v4/engines/query-sparql/comunica-browser.js"></script>
@@ -47,16 +48,31 @@ const EX=[['17時に「暗い」と書かれた場面',`SELECT ?author ?title ?p
 ['空の言葉と、照合に使う太陽の高さの幅',`SELECT ?label ?min ?max (COUNT(?s) AS ?scenes) WHERE {
   ?k a sora:Sky ; rdfs:label ?label ; sora:altitudeMin ?min ; sora:altitudeMax ?max .
   OPTIONAL { ?s sora:sky ?k }
-} GROUP BY ?label ?min ?max ORDER BY ?min`]];
+} GROUP BY ?label ?min ?max ORDER BY ?min`],
+['Wikidataと合わせる：場面の多い作家の生まれた土地',`SELECT ?wd (SAMPLE(?nm) AS ?name) (COUNT(?s) AS ?n) WHERE {
+  ?s dcterms:isPartOf/schema:author ?p .
+  ?p schema:name ?nm ; schema:sameAs ?wd .
+  FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/"))
+} GROUP BY ?wd ORDER BY DESC(?n) LIMIT 20`,`PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?wd ?born WHERE {
+  VALUES ?wd { %WD% }
+  ?wd wdt:P19 ?b . ?b rdfs:label ?born . FILTER(LANG(?born) = "ja")
+}`]];
 const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-EX.forEach((e,i)=>$('#ex').add(new Option(e[0],i)));const set=()=>$('#q').value=P+EX[$('#ex').value][1];$('#ex').oninput=set;set();
+EX.forEach((e,i)=>$('#ex').add(new Option(e[0],i)));const set=()=>{const e=EX[$('#ex').value];$('#q').value=P+e[1];$('#q2').textContent=e[2]||'';$('#w2').hidden=!e[2]};$('#ex').oninput=set;set();
 const engine=new Comunica.QueryEngine(),src=new URL('scenes.ttl',location.href).href;let ttl=null;
 $('#run').onclick=async()=>{$('#st').textContent='実行しています';$('#out').innerHTML='';const t0=performance.now();
  try{ttl=ttl||await(await fetch(src)).text();const bs=await(await engine.queryBindings($('#q').value,{sources:[{type:'serialized',value:ttl,mediaType:'text/turtle',baseIRI:src}]})).toArray();
   if(!bs.length){$('#st').textContent='0件';return}
-  const vars=[...new Set(bs.flatMap(b=>[...b.keys()].map(v=>v.value)))];
-  const cell=t=>!t?'':t.termType=='NamedNode'?`<a href="${E(t.value)}">${E(t.value.replace('https://subara3.github.io/literary-daylight-japan/','').replace('http://www.wikidata.org/entity/','wd:'))}</a>`:E(t.value);
-  $('#out').innerHTML=`<table><tr>${vars.map(v=>`<th>${E(v)}</th>`).join('')}</tr>${bs.slice(0,500).map(b=>`<tr>${vars.map(v=>`<td>${cell(b.get(v))}</td>`).join('')}</tr>`).join('')}</table>`;
+  const vars=[...new Set(bs.flatMap(b=>[...b.keys()].map(v=>v.value)))],q2=EX[$('#ex').value][2],X={};
+  // 2段目：手元の結果の ?wd を VALUES に入れて、Wikidata の Query Service に問い合わせる
+  if(q2&&vars.includes('wd')){const ids=[...new Set(bs.map(b=>b.get('wd')?.value).filter(v=>/^http:\/\/www\.wikidata\.org\/entity\/Q\d+$/.test(v||'')))].map(v=>'wd:'+v.split('/').pop());
+   const r=await(await fetch('https://query.wikidata.org/sparql?format=json&query='+encodeURIComponent(q2.replace('%WD%',ids.join(' '))))).json();
+   r.results.bindings.forEach(o=>{const k=o.wd.value;X[k]=X[k]||{};r.head.vars.filter(v=>v!='wd'&&o[v]).forEach(v=>(X[k][v]=X[k][v]||new Set()).add(o[v].value))});r.head.vars.filter(v=>v!='wd').forEach(v=>vars.push(v))}
+  const cell0=t=>!t?'':t.termType=='NamedNode'?`<a href="${E(t.value)}">${E(t.value.replace('https://subara3.github.io/literary-daylight-japan/','').replace('http://www.wikidata.org/entity/','wd:'))}</a>`:E(t.value),cell=(b,v)=>b.has(v)?cell0(b.get(v)):E([...((X[b.get('wd')?.value]||{})[v]||[])].join('、'));
+  $('#out').innerHTML=`<table><tr>${vars.map(v=>`<th>${E(v)}</th>`).join('')}</tr>${bs.slice(0,500).map(b=>`<tr>${vars.map(v=>`<td>${cell(b,v)}</td>`).join('')}</tr>`).join('')}</table>`;
   $('#st').textContent=`${bs.length}件（${((performance.now()-t0)/1000).toFixed(1)}秒）${bs.length>500?'　表には500件まで出しています':''}`}
  catch(e){$('#st').textContent='エラー：'+e.message}};
 </script></body></html>

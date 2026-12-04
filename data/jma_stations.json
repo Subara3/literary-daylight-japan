@@ -1,0 +1,1433 @@
+[
+ {
+  "block": "47401",
+  "prec": "11",
+  "name": "稚内",
+  "lat": 45.415,
+  "lon": 141.6783,
+  "height": 2.5,
+  "end": null
+ },
+ {
+  "block": "47402",
+  "prec": "11",
+  "name": "北見枝幸",
+  "lat": 44.94,
+  "lon": 142.585,
+  "height": 6.7,
+  "end": null
+ },
+ {
+  "block": "47404",
+  "prec": "13",
+  "name": "羽幌",
+  "lat": 44.3633,
+  "lon": 141.7,
+  "height": 7.9,
+  "end": null
+ },
+ {
+  "block": "47405",
+  "prec": "17",
+  "name": "雄武",
+  "lat": 44.58,
+  "lon": 142.9633,
+  "height": 14.1,
+  "end": null
+ },
+ {
+  "block": "47406",
+  "prec": "13",
+  "name": "留萌",
+  "lat": 43.945,
+  "lon": 141.6317,
+  "height": 23.6,
+  "end": null
+ },
+ {
+  "block": "47407",
+  "prec": "12",
+  "name": "旭川",
+  "lat": 43.7567,
+  "lon": 142.3717,
+  "height": 119.6,
+  "end": null
+ },
+ {
+  "block": "47409",
+  "prec": "17",
+  "name": "網走",
+  "lat": 44.0167,
+  "lon": 144.2783,
+  "height": 37.6,
+  "end": null
+ },
+ {
+  "block": "47411",
+  "prec": "16",
+  "name": "小樽",
+  "lat": 43.1817,
+  "lon": 141.015,
+  "height": 24.9,
+  "end": null
+ },
+ {
+  "block": "47412",
+  "prec": "14",
+  "name": "札幌",
+  "lat": 43.06,
+  "lon": 141.3283,
+  "height": 17.2,
+  "end": null
+ },
+ {
+  "block": "47413",
+  "prec": "15",
+  "name": "岩見沢",
+  "lat": 43.2117,
+  "lon": 141.785,
+  "height": 42.3,
+  "end": null
+ },
+ {
+  "block": "47417",
+  "prec": "20",
+  "name": "帯広",
+  "lat": 42.9217,
+  "lon": 143.2117,
+  "height": 38.4,
+  "end": null
+ },
+ {
+  "block": "47418",
+  "prec": "19",
+  "name": "釧路",
+  "lat": 42.985,
+  "lon": 144.3767,
+  "height": 4.5,
+  "end": null
+ },
+ {
+  "block": "47420",
+  "prec": "18",
+  "name": "根室",
+  "lat": 43.33,
+  "lon": 145.585,
+  "height": 25.2,
+  "end": null
+ },
+ {
+  "block": "47421",
+  "prec": "16",
+  "name": "寿都",
+  "lat": 42.795,
+  "lon": 140.2233,
+  "height": 33.4,
+  "end": null
+ },
+ {
+  "block": "47423",
+  "prec": "21",
+  "name": "室蘭",
+  "lat": 42.3117,
+  "lon": 140.975,
+  "height": 39.7,
+  "end": null
+ },
+ {
+  "block": "47424",
+  "prec": "21",
+  "name": "苫小牧",
+  "lat": 42.6233,
+  "lon": 141.5467,
+  "height": 6.3,
+  "end": null
+ },
+ {
+  "block": "47426",
+  "prec": "22",
+  "name": "浦河",
+  "lat": 42.1617,
+  "lon": 142.7767,
+  "height": 36.7,
+  "end": null
+ },
+ {
+  "block": "47428",
+  "prec": "24",
+  "name": "江差",
+  "lat": 41.8667,
+  "lon": 140.1233,
+  "height": 3.7,
+  "end": null
+ },
+ {
+  "block": "47430",
+  "prec": "23",
+  "name": "函館",
+  "lat": 41.8167,
+  "lon": 140.7533,
+  "height": 35.0,
+  "end": null
+ },
+ {
+  "block": "47433",
+  "prec": "16",
+  "name": "倶知安",
+  "lat": 42.9,
+  "lon": 140.7567,
+  "height": 176.1,
+  "end": null
+ },
+ {
+  "block": "47435",
+  "prec": "17",
+  "name": "紋別",
+  "lat": 44.345,
+  "lon": 143.355,
+  "height": 15.8,
+  "end": null
+ },
+ {
+  "block": "47440",
+  "prec": "20",
+  "name": "広尾",
+  "lat": 42.2933,
+  "lon": 143.3167,
+  "height": 32.4,
+  "end": null
+ },
+ {
+  "block": "47512",
+  "prec": "33",
+  "name": "大船渡",
+  "lat": 39.0633,
+  "lon": 141.7133,
+  "height": 36.9,
+  "end": null
+ },
+ {
+  "block": "47520",
+  "prec": "35",
+  "name": "新庄",
+  "lat": 38.7567,
+  "lon": 140.3117,
+  "height": 105.1,
+  "end": null
+ },
+ {
+  "block": "47570",
+  "prec": "36",
+  "name": "若松",
+  "lat": 37.4883,
+  "lon": 139.91,
+  "height": 211.7,
+  "end": null
+ },
+ {
+  "block": "47574",
+  "prec": "31",
+  "name": "深浦",
+  "lat": 40.645,
+  "lon": 139.9317,
+  "height": 66.1,
+  "end": null
+ },
+ {
+  "block": "47575",
+  "prec": "31",
+  "name": "青森",
+  "lat": 40.8217,
+  "lon": 140.7683,
+  "height": 2.8,
+  "end": null
+ },
+ {
+  "block": "47576",
+  "prec": "31",
+  "name": "むつ",
+  "lat": 41.2833,
+  "lon": 141.21,
+  "height": 2.9,
+  "end": null
+ },
+ {
+  "block": "47581",
+  "prec": "31",
+  "name": "八戸",
+  "lat": 40.5267,
+  "lon": 141.5217,
+  "height": 27.1,
+  "end": null
+ },
+ {
+  "block": "47582",
+  "prec": "32",
+  "name": "秋田",
+  "lat": 39.7167,
+  "lon": 140.0983,
+  "height": 6.3,
+  "end": null
+ },
+ {
+  "block": "47584",
+  "prec": "33",
+  "name": "盛岡",
+  "lat": 39.6983,
+  "lon": 141.165,
+  "height": 154.9,
+  "end": null
+ },
+ {
+  "block": "47585",
+  "prec": "33",
+  "name": "宮古",
+  "lat": 39.6467,
+  "lon": 141.965,
+  "height": 42.5,
+  "end": null
+ },
+ {
+  "block": "47587",
+  "prec": "35",
+  "name": "酒田",
+  "lat": 38.9083,
+  "lon": 139.8433,
+  "height": 3.1,
+  "end": null
+ },
+ {
+  "block": "47588",
+  "prec": "35",
+  "name": "山形",
+  "lat": 38.255,
+  "lon": 140.345,
+  "height": 152.5,
+  "end": null
+ },
+ {
+  "block": "47590",
+  "prec": "34",
+  "name": "仙台",
+  "lat": 38.2617,
+  "lon": 140.8967,
+  "height": 38.7,
+  "end": null
+ },
+ {
+  "block": "47592",
+  "prec": "34",
+  "name": "石巻",
+  "lat": 38.4267,
+  "lon": 141.2983,
+  "height": 42.5,
+  "end": null
+ },
+ {
+  "block": "47595",
+  "prec": "36",
+  "name": "福島",
+  "lat": 37.7583,
+  "lon": 140.47,
+  "height": 67.1,
+  "end": null
+ },
+ {
+  "block": "47597",
+  "prec": "36",
+  "name": "白河",
+  "lat": 37.1317,
+  "lon": 140.215,
+  "height": 355.0,
+  "end": null
+ },
+ {
+  "block": "47598",
+  "prec": "36",
+  "name": "小名浜",
+  "lat": 36.9467,
+  "lon": 140.9033,
+  "height": 3.3,
+  "end": null
+ },
+ {
+  "block": "47600",
+  "prec": "56",
+  "name": "輪島",
+  "lat": 37.39,
+  "lon": 136.895,
+  "height": 5.2,
+  "end": null
+ },
+ {
+  "block": "47602",
+  "prec": "54",
+  "name": "相川",
+  "lat": 38.0283,
+  "lon": 138.24,
+  "height": 5.5,
+  "end": null
+ },
+ {
+  "block": "47604",
+  "prec": "54",
+  "name": "新潟",
+  "lat": 37.8933,
+  "lon": 139.0183,
+  "height": 4.1,
+  "end": null
+ },
+ {
+  "block": "47605",
+  "prec": "56",
+  "name": "金沢",
+  "lat": 36.5883,
+  "lon": 136.6333,
+  "height": 5.3,
+  "end": null
+ },
+ {
+  "block": "47606",
+  "prec": "55",
+  "name": "伏木",
+  "lat": 36.7917,
+  "lon": 137.055,
+  "height": 11.6,
+  "end": null
+ },
+ {
+  "block": "47607",
+  "prec": "55",
+  "name": "富山",
+  "lat": 36.7083,
+  "lon": 137.2017,
+  "height": 8.3,
+  "end": null
+ },
+ {
+  "block": "47610",
+  "prec": "48",
+  "name": "長野",
+  "lat": 36.6617,
+  "lon": 138.1917,
+  "height": 418.2,
+  "end": null
+ },
+ {
+  "block": "47612",
+  "prec": "54",
+  "name": "高田",
+  "lat": 37.1067,
+  "lon": 138.2467,
+  "height": 12.9,
+  "end": null
+ },
+ {
+  "block": "47615",
+  "prec": "41",
+  "name": "宇都宮",
+  "lat": 36.5483,
+  "lon": 139.8667,
+  "height": 119.2,
+  "end": null
+ },
+ {
+  "block": "47616",
+  "prec": "57",
+  "name": "福井",
+  "lat": 36.055,
+  "lon": 136.2217,
+  "height": 8.8,
+  "end": null
+ },
+ {
+  "block": "47617",
+  "prec": "52",
+  "name": "高山",
+  "lat": 36.155,
+  "lon": 137.2533,
+  "height": 560.0,
+  "end": null
+ },
+ {
+  "block": "47618",
+  "prec": "48",
+  "name": "松本",
+  "lat": 36.2467,
+  "lon": 137.97,
+  "height": 610.0,
+  "end": null
+ },
+ {
+  "block": "47620",
+  "prec": "48",
+  "name": "諏訪",
+  "lat": 36.045,
+  "lon": 138.1083,
+  "height": 760.1,
+  "end": null
+ },
+ {
+  "block": "47622",
+  "prec": "48",
+  "name": "軽井沢",
+  "lat": 36.3417,
+  "lon": 138.5467,
+  "height": 999.1,
+  "end": null
+ },
+ {
+  "block": "47624",
+  "prec": "42",
+  "name": "前橋",
+  "lat": 36.405,
+  "lon": 139.06,
+  "height": 112.0,
+  "end": null
+ },
+ {
+  "block": "47626",
+  "prec": "43",
+  "name": "熊谷",
+  "lat": 36.15,
+  "lon": 139.38,
+  "height": 30.0,
+  "end": null
+ },
+ {
+  "block": "47629",
+  "prec": "40",
+  "name": "水戸",
+  "lat": 36.38,
+  "lon": 140.4667,
+  "height": 29.0,
+  "end": null
+ },
+ {
+  "block": "47631",
+  "prec": "57",
+  "name": "敦賀",
+  "lat": 35.6533,
+  "lon": 136.0617,
+  "height": 1.6,
+  "end": null
+ },
+ {
+  "block": "47632",
+  "prec": "52",
+  "name": "岐阜",
+  "lat": 35.4,
+  "lon": 136.7617,
+  "height": 12.7,
+  "end": null
+ },
+ {
+  "block": "47636",
+  "prec": "51",
+  "name": "名古屋",
+  "lat": 35.1667,
+  "lon": 136.965,
+  "height": 51.1,
+  "end": null
+ },
+ {
+  "block": "47637",
+  "prec": "48",
+  "name": "飯田",
+  "lat": 35.5233,
+  "lon": 137.8217,
+  "height": 516.4,
+  "end": null
+ },
+ {
+  "block": "47638",
+  "prec": "49",
+  "name": "甲府",
+  "lat": 35.6667,
+  "lon": 138.5533,
+  "height": 272.8,
+  "end": null
+ },
+ {
+  "block": "47639",
+  "prec": "50",
+  "name": "富士山",
+  "lat": 35.36,
+  "lon": 138.7267,
+  "height": 3775.1,
+  "end": null
+ },
+ {
+  "block": "47640",
+  "prec": "49",
+  "name": "河口湖",
+  "lat": 35.5,
+  "lon": 138.76,
+  "height": 859.6,
+  "end": null
+ },
+ {
+  "block": "47641",
+  "prec": "43",
+  "name": "秩父",
+  "lat": 35.99,
+  "lon": 139.0733,
+  "height": 232.1,
+  "end": null
+ },
+ {
+  "block": "47646",
+  "prec": "40",
+  "name": "つくば（館野）",
+  "lat": 36.0567,
+  "lon": 140.125,
+  "height": 24.9,
+  "end": null
+ },
+ {
+  "block": "47648",
+  "prec": "45",
+  "name": "銚子",
+  "lat": 35.7383,
+  "lon": 140.8567,
+  "height": 19.8,
+  "end": null
+ },
+ {
+  "block": "47649",
+  "prec": "53",
+  "name": "上野",
+  "lat": 34.7617,
+  "lon": 136.1417,
+  "height": 159.2,
+  "end": null
+ },
+ {
+  "block": "47651",
+  "prec": "53",
+  "name": "津",
+  "lat": 34.7333,
+  "lon": 136.5183,
+  "height": 2.7,
+  "end": null
+ },
+ {
+  "block": "47653",
+  "prec": "51",
+  "name": "伊良湖",
+  "lat": 34.6283,
+  "lon": 137.0933,
+  "height": 6.2,
+  "end": null
+ },
+ {
+  "block": "47654",
+  "prec": "50",
+  "name": "浜松",
+  "lat": 34.7533,
+  "lon": 137.7117,
+  "height": 45.9,
+  "end": null
+ },
+ {
+  "block": "47655",
+  "prec": "50",
+  "name": "御前崎",
+  "lat": 34.6033,
+  "lon": 138.2133,
+  "height": 45.1,
+  "end": null
+ },
+ {
+  "block": "47656",
+  "prec": "50",
+  "name": "静岡",
+  "lat": 34.975,
+  "lon": 138.4033,
+  "height": 14.0,
+  "end": null
+ },
+ {
+  "block": "47657",
+  "prec": "50",
+  "name": "三島",
+  "lat": 35.1133,
+  "lon": 138.925,
+  "height": 20.5,
+  "end": null
+ },
+ {
+  "block": "47662",
+  "prec": "44",
+  "name": "東京",
+  "lat": 35.6917,
+  "lon": 139.75,
+  "height": 25.2,
+  "end": null
+ },
+ {
+  "block": "47663",
+  "prec": "53",
+  "name": "尾鷲",
+  "lat": 34.0683,
+  "lon": 136.1933,
+  "height": 15.3,
+  "end": null
+ },
+ {
+  "block": "47666",
+  "prec": "50",
+  "name": "石廊崎",
+  "lat": 34.6033,
+  "lon": 138.8417,
+  "height": 52.2,
+  "end": null
+ },
+ {
+  "block": "47668",
+  "prec": "50",
+  "name": "網代",
+  "lat": 35.045,
+  "lon": 139.0917,
+  "height": 66.9,
+  "end": null
+ },
+ {
+  "block": "47670",
+  "prec": "46",
+  "name": "横浜",
+  "lat": 35.4383,
+  "lon": 139.6517,
+  "height": 39.1,
+  "end": null
+ },
+ {
+  "block": "47672",
+  "prec": "45",
+  "name": "館山",
+  "lat": 34.9867,
+  "lon": 139.865,
+  "height": 5.8,
+  "end": null
+ },
+ {
+  "block": "47674",
+  "prec": "45",
+  "name": "勝浦",
+  "lat": 35.15,
+  "lon": 140.3117,
+  "height": 11.9,
+  "end": null
+ },
+ {
+  "block": "47675",
+  "prec": "44",
+  "name": "大島",
+  "lat": 34.7483,
+  "lon": 139.3617,
+  "height": 74.0,
+  "end": null
+ },
+ {
+  "block": "47677",
+  "prec": "44",
+  "name": "三宅島",
+  "lat": 34.1233,
+  "lon": 139.52,
+  "height": 38.2,
+  "end": null
+ },
+ {
+  "block": "47678",
+  "prec": "44",
+  "name": "八丈島",
+  "lat": 33.1217,
+  "lon": 139.7783,
+  "height": 151.2,
+  "end": null
+ },
+ {
+  "block": "47682",
+  "prec": "45",
+  "name": "千葉",
+  "lat": 35.6017,
+  "lon": 140.1033,
+  "height": 3.5,
+  "end": null
+ },
+ {
+  "block": "47684",
+  "prec": "53",
+  "name": "四日市",
+  "lat": 34.94,
+  "lon": 136.58,
+  "height": 55.1,
+  "end": null
+ },
+ {
+  "block": "47690",
+  "prec": "41",
+  "name": "奥日光（日光）",
+  "lat": 36.7383,
+  "lon": 139.5,
+  "height": 1291.9,
+  "end": null
+ },
+ {
+  "block": "47740",
+  "prec": "68",
+  "name": "西郷",
+  "lat": 36.2033,
+  "lon": 133.3333,
+  "height": 26.5,
+  "end": null
+ },
+ {
+  "block": "47741",
+  "prec": "68",
+  "name": "松江",
+  "lat": 35.4567,
+  "lon": 133.065,
+  "height": 16.9,
+  "end": null
+ },
+ {
+  "block": "47742",
+  "prec": "69",
+  "name": "境",
+  "lat": 35.5433,
+  "lon": 133.235,
+  "height": 2.0,
+  "end": null
+ },
+ {
+  "block": "47744",
+  "prec": "69",
+  "name": "米子",
+  "lat": 35.4333,
+  "lon": 133.3383,
+  "height": 6.5,
+  "end": null
+ },
+ {
+  "block": "47746",
+  "prec": "69",
+  "name": "鳥取",
+  "lat": 35.4867,
+  "lon": 134.2383,
+  "height": 7.1,
+  "end": null
+ },
+ {
+  "block": "47747",
+  "prec": "63",
+  "name": "豊岡",
+  "lat": 35.535,
+  "lon": 134.8217,
+  "height": 3.4,
+  "end": null
+ },
+ {
+  "block": "47750",
+  "prec": "61",
+  "name": "舞鶴",
+  "lat": 35.45,
+  "lon": 135.3167,
+  "height": 2.4,
+  "end": null
+ },
+ {
+  "block": "47751",
+  "prec": "60",
+  "name": "伊吹山",
+  "lat": 35.4183,
+  "lon": 136.4133,
+  "height": 1375.8,
+  "end": 2001
+ },
+ {
+  "block": "47754",
+  "prec": "81",
+  "name": "萩",
+  "lat": 34.41,
+  "lon": 131.405,
+  "height": 2.2,
+  "end": null
+ },
+ {
+  "block": "47755",
+  "prec": "68",
+  "name": "浜田",
+  "lat": 34.8967,
+  "lon": 132.07,
+  "height": 19.0,
+  "end": null
+ },
+ {
+  "block": "47756",
+  "prec": "66",
+  "name": "津山",
+  "lat": 35.0633,
+  "lon": 134.0083,
+  "height": 145.7,
+  "end": null
+ },
+ {
+  "block": "47759",
+  "prec": "61",
+  "name": "京都",
+  "lat": 35.0133,
+  "lon": 135.7317,
+  "height": 40.8,
+  "end": null
+ },
+ {
+  "block": "47761",
+  "prec": "60",
+  "name": "彦根",
+  "lat": 35.275,
+  "lon": 136.2433,
+  "height": 86.9,
+  "end": null
+ },
+ {
+  "block": "47762",
+  "prec": "81",
+  "name": "下関",
+  "lat": 33.9483,
+  "lon": 130.925,
+  "height": 3.3,
+  "end": null
+ },
+ {
+  "block": "47765",
+  "prec": "67",
+  "name": "広島",
+  "lat": 34.3983,
+  "lon": 132.4617,
+  "height": 3.6,
+  "end": null
+ },
+ {
+  "block": "47766",
+  "prec": "67",
+  "name": "呉",
+  "lat": 34.24,
+  "lon": 132.55,
+  "height": 3.5,
+  "end": null
+ },
+ {
+  "block": "47767",
+  "prec": "67",
+  "name": "福山",
+  "lat": 34.4467,
+  "lon": 133.2467,
+  "height": 1.6,
+  "end": null
+ },
+ {
+  "block": "47768",
+  "prec": "66",
+  "name": "岡山",
+  "lat": 34.685,
+  "lon": 133.925,
+  "height": 5.3,
+  "end": null
+ },
+ {
+  "block": "47769",
+  "prec": "63",
+  "name": "姫路",
+  "lat": 34.8383,
+  "lon": 134.67,
+  "height": 38.2,
+  "end": null
+ },
+ {
+  "block": "47770",
+  "prec": "63",
+  "name": "神戸",
+  "lat": 34.6967,
+  "lon": 135.2117,
+  "height": 5.3,
+  "end": null
+ },
+ {
+  "block": "47772",
+  "prec": "62",
+  "name": "大阪",
+  "lat": 34.6817,
+  "lon": 135.5183,
+  "height": 22.9,
+  "end": null
+ },
+ {
+  "block": "47776",
+  "prec": "63",
+  "name": "洲本",
+  "lat": 34.31,
+  "lon": 134.8483,
+  "height": 68.8,
+  "end": null
+ },
+ {
+  "block": "47777",
+  "prec": "65",
+  "name": "和歌山",
+  "lat": 34.2283,
+  "lon": 135.1633,
+  "height": 13.9,
+  "end": null
+ },
+ {
+  "block": "47778",
+  "prec": "65",
+  "name": "潮岬",
+  "lat": 33.45,
+  "lon": 135.7567,
+  "height": 67.5,
+  "end": null
+ },
+ {
+  "block": "47780",
+  "prec": "64",
+  "name": "奈良",
+  "lat": 34.6733,
+  "lon": 135.8367,
+  "height": 102.1,
+  "end": null
+ },
+ {
+  "block": "47784",
+  "prec": "81",
+  "name": "山口",
+  "lat": 34.1617,
+  "lon": 131.4617,
+  "height": 18.1,
+  "end": null
+ },
+ {
+  "block": "47800",
+  "prec": "84",
+  "name": "厳原",
+  "lat": 34.1967,
+  "lon": 129.2917,
+  "height": 4.6,
+  "end": null
+ },
+ {
+  "block": "47805",
+  "prec": "84",
+  "name": "平戸",
+  "lat": 33.36,
+  "lon": 129.55,
+  "height": 57.8,
+  "end": null
+ },
+ {
+  "block": "47807",
+  "prec": "82",
+  "name": "福岡",
+  "lat": 33.5817,
+  "lon": 130.375,
+  "height": 2.5,
+  "end": null
+ },
+ {
+  "block": "47809",
+  "prec": "82",
+  "name": "飯塚",
+  "lat": 33.6517,
+  "lon": 130.6933,
+  "height": 37.1,
+  "end": null
+ },
+ {
+  "block": "47812",
+  "prec": "84",
+  "name": "佐世保",
+  "lat": 33.1583,
+  "lon": 129.7267,
+  "height": 3.9,
+  "end": null
+ },
+ {
+  "block": "47813",
+  "prec": "85",
+  "name": "佐賀",
+  "lat": 33.265,
+  "lon": 130.305,
+  "height": 5.5,
+  "end": null
+ },
+ {
+  "block": "47814",
+  "prec": "83",
+  "name": "日田",
+  "lat": 33.3217,
+  "lon": 130.9283,
+  "height": 82.9,
+  "end": null
+ },
+ {
+  "block": "47815",
+  "prec": "83",
+  "name": "大分",
+  "lat": 33.235,
+  "lon": 131.6183,
+  "height": 4.6,
+  "end": null
+ },
+ {
+  "block": "47817",
+  "prec": "84",
+  "name": "長崎",
+  "lat": 32.7333,
+  "lon": 129.8667,
+  "height": 26.9,
+  "end": null
+ },
+ {
+  "block": "47818",
+  "prec": "84",
+  "name": "雲仙岳",
+  "lat": 32.7367,
+  "lon": 130.2617,
+  "height": 677.5,
+  "end": null
+ },
+ {
+  "block": "47819",
+  "prec": "86",
+  "name": "熊本",
+  "lat": 32.8133,
+  "lon": 130.7067,
+  "height": 37.7,
+  "end": null
+ },
+ {
+  "block": "47821",
+  "prec": "86",
+  "name": "阿蘇山",
+  "lat": 32.88,
+  "lon": 131.0733,
+  "height": 1142.3,
+  "end": 2017
+ },
+ {
+  "block": "47822",
+  "prec": "87",
+  "name": "延岡",
+  "lat": 32.5817,
+  "lon": 131.6567,
+  "height": 19.2,
+  "end": null
+ },
+ {
+  "block": "47823",
+  "prec": "88",
+  "name": "阿久根",
+  "lat": 32.0267,
+  "lon": 130.2,
+  "height": 40.1,
+  "end": null
+ },
+ {
+  "block": "47824",
+  "prec": "86",
+  "name": "人吉",
+  "lat": 32.2167,
+  "lon": 130.755,
+  "height": 145.8,
+  "end": null
+ },
+ {
+  "block": "47827",
+  "prec": "88",
+  "name": "鹿児島",
+  "lat": 31.555,
+  "lon": 130.5467,
+  "height": 3.9,
+  "end": null
+ },
+ {
+  "block": "47829",
+  "prec": "87",
+  "name": "都城",
+  "lat": 31.73,
+  "lon": 131.0817,
+  "height": 153.8,
+  "end": null
+ },
+ {
+  "block": "47830",
+  "prec": "87",
+  "name": "宮崎",
+  "lat": 31.9383,
+  "lon": 131.4133,
+  "height": 9.2,
+  "end": null
+ },
+ {
+  "block": "47831",
+  "prec": "88",
+  "name": "枕崎",
+  "lat": 31.2717,
+  "lon": 130.2917,
+  "height": 29.5,
+  "end": null
+ },
+ {
+  "block": "47835",
+  "prec": "87",
+  "name": "油津",
+  "lat": 31.5783,
+  "lon": 131.4067,
+  "height": 2.9,
+  "end": null
+ },
+ {
+  "block": "47836",
+  "prec": "88",
+  "name": "屋久島",
+  "lat": 30.385,
+  "lon": 130.6583,
+  "height": 37.3,
+  "end": null
+ },
+ {
+  "block": "47837",
+  "prec": "88",
+  "name": "種子島",
+  "lat": 30.72,
+  "lon": 130.9817,
+  "height": 24.9,
+  "end": null
+ },
+ {
+  "block": "47838",
+  "prec": "86",
+  "name": "牛深",
+  "lat": 32.1967,
+  "lon": 130.0267,
+  "height": 3.0,
+  "end": null
+ },
+ {
+  "block": "47843",
+  "prec": "84",
+  "name": "福江",
+  "lat": 32.6933,
+  "lon": 128.8267,
+  "height": 25.1,
+  "end": null
+ },
+ {
+  "block": "47887",
+  "prec": "73",
+  "name": "松山",
+  "lat": 33.8433,
+  "lon": 132.7767,
+  "height": 32.2,
+  "end": null
+ },
+ {
+  "block": "47890",
+  "prec": "72",
+  "name": "多度津",
+  "lat": 34.275,
+  "lon": 133.7517,
+  "height": 3.7,
+  "end": null
+ },
+ {
+  "block": "47891",
+  "prec": "72",
+  "name": "高松",
+  "lat": 34.3183,
+  "lon": 134.0533,
+  "height": 9.4,
+  "end": null
+ },
+ {
+  "block": "47892",
+  "prec": "73",
+  "name": "宇和島",
+  "lat": 33.2267,
+  "lon": 132.5517,
+  "height": 2.4,
+  "end": null
+ },
+ {
+  "block": "47893",
+  "prec": "74",
+  "name": "高知",
+  "lat": 33.5667,
+  "lon": 133.5483,
+  "height": 0.5,
+  "end": null
+ },
+ {
+  "block": "47894",
+  "prec": "71",
+  "name": "剣山",
+  "lat": 33.8533,
+  "lon": 134.0967,
+  "height": 1944.8,
+  "end": 2001
+ },
+ {
+  "block": "47895",
+  "prec": "71",
+  "name": "徳島",
+  "lat": 34.0667,
+  "lon": 134.5733,
+  "height": 1.6,
+  "end": null
+ },
+ {
+  "block": "47897",
+  "prec": "74",
+  "name": "宿毛",
+  "lat": 32.905,
+  "lon": 132.7167,
+  "height": 21.1,
+  "end": null
+ },
+ {
+  "block": "47898",
+  "prec": "74",
+  "name": "清水",
+  "lat": 32.7217,
+  "lon": 133.01,
+  "height": 31.0,
+  "end": null
+ },
+ {
+  "block": "47899",
+  "prec": "74",
+  "name": "室戸岬",
+  "lat": 33.2517,
+  "lon": 134.1767,
+  "height": 185.0,
+  "end": null
+ },
+ {
+  "block": "47909",
+  "prec": "88",
+  "name": "名瀬",
+  "lat": 28.385,
+  "lon": 129.4933,
+  "height": 3.3,
+  "end": null
+ },
+ {
+  "block": "47912",
+  "prec": "91",
+  "name": "与那国島",
+  "lat": 24.4667,
+  "lon": 123.01,
+  "height": 30.0,
+  "end": null
+ },
+ {
+  "block": "47917",
+  "prec": "91",
+  "name": "西表島",
+  "lat": 24.4267,
+  "lon": 123.765,
+  "height": 10.3,
+  "end": null
+ },
+ {
+  "block": "47918",
+  "prec": "91",
+  "name": "石垣島",
+  "lat": 24.3367,
+  "lon": 124.1633,
+  "height": 5.7,
+  "end": null
+ },
+ {
+  "block": "47927",
+  "prec": "91",
+  "name": "宮古島",
+  "lat": 24.7933,
+  "lon": 125.2783,
+  "height": 38.5,
+  "end": null
+ },
+ {
+  "block": "47929",
+  "prec": "91",
+  "name": "久米島",
+  "lat": 26.3367,
+  "lon": 126.8033,
+  "height": 4.6,
+  "end": null
+ },
+ {
+  "block": "47936",
+  "prec": "91",
+  "name": "那覇",
+  "lat": 26.2067,
+  "lon": 127.6867,
+  "height": 28.1,
+  "end": null
+ },
+ {
+  "block": "47940",
+  "prec": "91",
+  "name": "名護",
+  "lat": 26.5933,
+  "lon": 127.965,
+  "height": 6.2,
+  "end": null
+ },
+ {
+  "block": "47942",
+  "prec": "88",
+  "name": "沖永良部",
+  "lat": 27.4317,
+  "lon": 128.705,
+  "height": 26.8,
+  "end": null
+ },
+ {
+  "block": "47945",
+  "prec": "91",
+  "name": "南大東（南大東島）",
+  "lat": 25.8283,
+  "lon": 131.2283,
+  "height": 15.3,
+  "end": null
+ },
+ {
+  "block": "47971",
+  "prec": "44",
+  "name": "父島",
+  "lat": 27.0917,
+  "lon": 142.19,
+  "height": 2.7,
+  "end": null
+ },
+ {
+  "block": "47991",
+  "prec": "44",
+  "name": "南鳥島",
+  "lat": 24.2883,
+  "lon": 153.9833,
+  "height": 7.1,
+  "end": null
+ },
+ {
+  "block": "89532",
+  "prec": "99",
+  "name": "昭和",
+  "lat": -68.995,
+  "lon": 39.58,
+  "height": 29.1,
+  "end": null
+ }
+]
