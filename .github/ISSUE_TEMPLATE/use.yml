@@ -1,0 +1,13 @@
+name: 使った例の連絡
+description: このデータを作品・記事・アプリなどで使ったことを知らせる
+title: "使った例："
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 作品や記事のURL
+  - type: textarea
+    id: how
+    attributes:
+      label: どう使ったか
+      description: READMEの「使われた例」に載せてよいかどうかも書いてください。

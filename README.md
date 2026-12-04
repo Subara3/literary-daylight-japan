@@ -56,6 +56,11 @@ python scripts/check_rdf.py
 
 `main` に push すると、GitHub Actions が `dist/` を GitHub Pages に出します。
 
+## 続けるしくみ
+- 毎月1日に GitHub Actions（`.github/workflows/monthly.yml`）が青空文庫の作品一覧を取り、新しく公開された作品のうち著作権の切れているものから、時刻と空の言葉が近くにある箇所を拾います（`scripts/monthly.py`）。候補があればIssueになります。
+- Issueの候補を `data/JUDGE.md` の決まりで読み、採る場面をデータに足します。読んだ作品のIDは `data/aozora_seen.txt` に残るので、同じ作品を二度読みません。
+- 足したい場面や誤りは、Issueの「場面の追加・訂正」で受け付けます。このデータを使った作品や記事は「使った例の連絡」で知らせてください。
+
 ## 場面を足す・直す
 - 国会図書館の本の場面は、原本の画像で文字を確かめてから `scripts/ndl_add.py` の表に1行足します。書誌は `data/ndl_more.json` です。
 - 日付や場所の直し、外す場面は `data/fix.json` に書きます。読み直しの結果（`data/review.json`）より、こちらが優先されます。

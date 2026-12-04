@@ -29,13 +29,7 @@ if sys.argv[1] == 'fetch':
             if bad == 3: print('続けて失敗したので止める'); break
         if i % 50 == 0: print(i, len(W), flush=True)
     print('作品', len(W), '取れた', sum((N/'zip'/name(c)).exists() for c in W))
-def clean(t):
-    t = t.replace('\r\n', '\n'); L = t.split('\n'); k = [i for i, x in enumerate(L) if re.fullmatch('-{20,}', x.strip())]
-    if len(k) >= 2 and k[1] < 60: L = L[k[1]+1:]
-    else: L = L[next((i for i, x in enumerate(L) if not x.strip()), 0):]
-    e = next((i for i, x in enumerate(L) if re.match('底本[：:]', x)), len(L)); t = '\n'.join(L[:e])
-    t = re.sub('《[^》\n]*》', '', t); t = re.sub('［＃[^］\n]*］', '', t); t = t.replace('｜', '')
-    return re.sub('\n{3,}', '\n\n', t).strip()
+sys.path.insert(0, str(R/'scripts')); from pickup import clean
 if sys.argv[1] == 'build':
     n = 0; C = collections.Counter()
     with gzip.open(R/'data/raw/aozora_new.jsonl.gz', 'wt', encoding='utf-8') as o:

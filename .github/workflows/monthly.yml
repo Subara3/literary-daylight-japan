@@ -1,0 +1,31 @@
+name: monthly
+# 月に1回、青空文庫に新しく公開された作品から場面の候補を拾い、Issueにする
+on:
+  schedule:
+    - cron: '0 0 1 * *'   # 毎月1日の9時（日本時間）
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: monthly
+jobs:
+  pickup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - id: m
+        run: python -X utf8 scripts/monthly.py
+      - if: steps.m.outputs.issue == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ steps.m.outputs.title }}
+        run: gh issue create --title "$TITLE" --body-file monthly_issue.md
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/aozora_seen.txt
+          git diff --cached --quiet || (git commit -m "青空文庫の読んだ作品の一覧を更新" && git push)

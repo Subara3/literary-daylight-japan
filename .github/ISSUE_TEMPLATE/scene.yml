@@ -1,0 +1,33 @@
+name: 場面の追加・訂正
+description: 足したい場面や、日付・場所・引用の誤りを知らせる
+title: "場面："
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 新しい場面を足したい
+        - いまある場面の誤りを直したい
+    validations:
+      required: true
+  - type: input
+    id: scene
+    attributes:
+      label: 場面のURLかID（訂正のとき）
+      placeholder: https://subara3.github.io/literary-daylight-japan/scene/A00061
+  - type: input
+    id: work
+    attributes:
+      label: 作家と作品
+      placeholder: 中谷宇吉郎『ケリイさんのこと』
+  - type: textarea
+    id: quote
+    attributes:
+      label: 本文の引用
+      description: 時刻と空の明るさが書かれた箇所を、本文のまま書いてください。著作権の切れている作品に限ります。
+  - type: textarea
+    id: detail
+    attributes:
+      label: 日付・時刻・場所と、その根拠
+      description: 本文のどこから読み取れるかも書いてください。訂正のときは、どこをどう直すかを書いてください。
