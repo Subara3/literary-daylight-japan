@@ -53,10 +53,11 @@ keep = ['id', 'kind', 'author', 'title', 'subtitle', 'card', 'translator', 'base
 (O/'view.json').write_text(json.dumps([{k: x[k] for k in keep if x[k] not in (None, '', False)} for x in rows], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 src = (R/'scripts/compute.py').read_text(encoding='utf-8'); ns = {}; exec("import math, datetime as D, re\nfrom zoneinfo import ZoneInfo\n"+src[src.index('def alt('):src.index('\ndef fits(')], ns)
 import datetime as D
-def rs(la, lo):
+from zoneinfo import ZoneInfo
+def rs(la, lo, z='Asia/Tokyo'):
     o = []
     for n in range(0, 365, 7):
-        d = D.date(2026, 1, 1)+D.timedelta(n); A = [ns['alt'](d.year, d.month, d.day, m, la, lo, 9) > -.833 for m in range(1440)]; u = [m for m in range(1, 1440) if A[m] != A[m-1]]; o.append([n, u[0], u[-1]])
+        d = D.date(2026, 1, 1)+D.timedelta(n); off = ZoneInfo(z).utcoffset(D.datetime(d.year, d.month, d.day, 12)).total_seconds()/3600; A = [ns['alt'](d.year, d.month, d.day, m, la, lo, off) > -.833 for m in range(1440)]; u = [m for m in range(1, 1440) if A[m] != A[m-1]]; o.append([n, u[0], u[-1]])
     return o
-(O/'daylight.json').write_text(json.dumps({'札幌': rs(43.06, 141.35), '東京': rs(35.68, 139.75)}, ensure_ascii=False), encoding='utf-8')
+(O/'daylight.json').write_text(json.dumps({'根室': rs(43.33, 145.58), '札幌': rs(43.06, 141.35), '東京': rs(35.68, 139.75), '福岡': rs(33.59, 130.40), '那覇': rs(26.21, 127.68), 'モスクワ': rs(55.75, 37.62, 'Europe/Moscow'), 'ロンドン': rs(51.51, -0.13, 'Europe/London'), 'パリ': rs(48.86, 2.35, 'Europe/Paris'), 'ニューヨーク': rs(40.71, -74.0, 'America/New_York')}, ensure_ascii=False), encoding='utf-8')
 import shutil; shutil.copy(R/'site/index.html', O/'index.html')
