@@ -11,7 +11,7 @@
 @prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://subara3.github.io/literary-daylight-japan/ns> a owl:Ontology ; rdfs:label "「あの日の空はどう沈むか」の語彙"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
+<https://subara3.github.io/literary-daylight-japan/ns> a owl:Ontology ; rdfs:label "「あの日の空はどう沈んだか」の語彙"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
 sora:Scene a rdfs:Class ; rdfs:label "場面"@ja ; rdfs:comment "本文の引用ひとつと、その時刻・空の言葉・場所・日付、太陽の計算をまとめたもの"@ja ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
 sora:Sky a rdfs:Class ; rdfs:label "空の言葉"@ja ; rdfs:comment "空の明るさを10に分けたもの。それぞれに太陽の高さの幅を持つ"@ja ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
 sora:kind a rdf:Property ; rdfs:label "種類"@ja ; rdfs:comment "場面の種類。時刻と空、日付と空、月と空、季節と空、前後関係のどれか"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

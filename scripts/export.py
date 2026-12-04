@@ -3,7 +3,7 @@ import json, csv, re, pathlib, collections, html, shutil, urllib.parse, datetime
 from zoneinfo import ZoneInfo
 R = pathlib.Path(__file__).resolve().parent.parent; O = R/'dist'; O.mkdir(exist_ok=True)
 BASE = 'https://subara3.github.io/literary-daylight-japan/'  # GitHub Pages
-LIC = 'https://creativecommons.org/licenses/by/4.0/'; NAME = 'あの日の空はどう沈むか'
+LIC = 'https://creativecommons.org/licenses/by/4.0/'; NAME = 'あの日の空はどう沈んだか'
 L = lambda n: json.loads((R/'data'/n).read_text(encoding='utf-8'))
 S, Y, W, WK, AU, WL, MM = L('result.json'), L('year_basis.json'), L('wikidata.json'), L('works.json'), L('authors.json'), L('work_links.json'), L('mismatch.json')
 T = dict(clock='時刻と空', bound='前後関係', dated='日付と空', monthly='月と空', season='季節と空')
