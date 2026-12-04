@@ -80,6 +80,8 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <p id="f5"></p>
 <div class="scroll" id="wxt"></div>
 <p>気象台の記録は気象庁の過去の気象データで、場面の場所から30kmまでの、いちばん近い気象台のものです。記録は一日の合計なので、昼に晴れて夜に降った日は合わない側に入ります。</p>
+<h3>記録と合っていた場面から</h3>
+<div id="wxok"></div>
 <div class="mm"><button type="button" id="wxb"></button></div>
 <div id="wxl"></div>
 <h2 id="look">日付と時刻から空を調べる</h2>
@@ -91,7 +93,7 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <button type="button" id="i0">いまの地球に戻す</button></details>
 <div id="tool"></div>
 <h2 id="read">場面を読む</h2>
-<div class="f"><input type="search" id="q" placeholder="作家、作品、場所、本文" aria-label="検索"><select id="sky" aria-label="空の言葉"><option value="">空の言葉すべて</option></select><select id="kind" aria-label="種類"><option value="">種類すべて</option></select><select id="vd" aria-label="計算との照合"><option value="">照合すべて</option><option value="ok">計算と合う</option><option value="ng">計算と合わない</option></select><label><input type="checkbox" id="north"> 北海道・樺太・千島</label><label><input type="checkbox" id="winter"> 冬</label></div>
+<div class="f"><input type="search" id="q" placeholder="作家、作品、場所、本文、天気" aria-label="検索"><select id="sky" aria-label="空の言葉"><option value="">空の言葉すべて</option></select><select id="kind" aria-label="種類"><option value="">種類すべて</option></select><select id="vd" aria-label="計算との照合"><option value="">照合すべて</option><option value="ok">計算と合う</option><option value="ng">計算と合わない</option></select><select id="wx" aria-label="天気"><option value="">天気すべて</option><option value="rain">本文が雨・雪</option><option value="fine">本文が晴れ</option><option value="cloud">本文が曇り・霧</option><option value="wet">記録に降水あり（1mm以上）</option><option value="dry">記録に降水なし</option><option value="snow">記録に積雪あり</option><option value="ok">本文と記録が合う</option><option value="ng">本文と記録が合わない</option></select><label><input type="checkbox" id="north"> 北海道・樺太・千島</label><label><input type="checkbox" id="winter"> 冬</label></div>
 <p class="src">日付と場所がわかる場面には、その日の昼・薄明・夜の帯を付けました。帯の付いた場面から並べています。</p><p class="src" id="n"></p><div id="list"></div><button id="more">続きを出す</button>
 <h2 id="data">データ</h2>
 <p><a href="scenes.csv">CSV</a>　<a href="scenes.ttl">Turtle</a>　<a href="scenes.jsonld">JSON-LD</a>　<a href="ns">語彙</a>　<a href="sparql.html">SPARQLで引く</a></p>
@@ -250,6 +252,7 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  {const X=S.filter(x=>x.wxc),ok=X.filter(x=>x.wxc[2]),N=X.filter(x=>!x.wxc[2]),c=(b,o)=>X.filter(x=>x.wxc[0]==b&&x.wxc[1]==o).length,O=['なし','1mm未満','1mm以上'];
  $('#f5').textContent=`日付と場所がわかり、本文に雨・雪か晴れが書かれている${X.length}場面のうち、${ok.length}場面（${Math.round(ok.length/X.length*100)}%）で、気象台のその日の降水の記録と合いました。雨や雪と書かれた日は降水の記録があれば合う、晴れと書かれた日は降水が1mm未満なら合う、としています。`;
  $('#wxt').innerHTML=`<table class="tw wx"><tr><th>本文</th>${O.map(o=>`<th>降水 ${o}</th>`).join('')}</tr>${[['降る','雨・雪'],['晴れ','晴れ']].map(([b,l])=>`<tr><th>${l}</th>${O.map(o=>`<td>${c(b,o)}</td>`).join('')}</tr>`).join('')}</table>`;
+ $('#wxok').innerHTML=['M02010','M02362','M03389','H00840','M02020'].map(i=>by[i]).filter(x=>x&&x.wxc&&x.wxc[2]).map(card).join('');
  const bt=$('#wxb');let op=false;bt.textContent=`合わなかった${N.length}場面を見る`;bt.onclick=()=>{op=!op;$('#wxl').innerHTML=op?N.map(card).join(''):''}}
  // 合わなかった場面の内訳
  {const D=S.filter(x=>/^日付あり/.test(x.verdict||'')),N=S.filter(ng),C={};N.forEach(x=>C[x.mismatch||'わからない']=(C[x.mismatch||'わからない']||0)+1);const K=Object.keys(C).sort((a,b)=>(a=='わからない')-(b=='わからない')||C[b]-C[a]),mx=Math.max(...Object.values(C));
@@ -263,7 +266,9 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  $('#links').textContent=`いまは${nS}場面、${nW}作品、${nA}作家です。`}
  // 一覧
  for(const k in SKY)$('#sky').add(new Option(SKY[k],k));[...new Set(S.map(x=>x.kind))].forEach(k=>$('#kind').add(new Option(k,k)));let n=20;
- const SL=[...S.filter(x=>x.day),...S.filter(x=>!x.day)];const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=SL.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote).toLowerCase().includes(q))&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(v=>!v||(v=='ok'?ok(x):v=='ng'?ng(x):ng(x)&&(x.mismatch||'わからない')==v))($('#vd').value)&&(!pin||(x.lat==pin.lat&&x.lon==pin.lon))&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').innerHTML=F.length+'件'+(pin?`　地図で選んだ場所：${E(pin.name)}<button type="button">解除</button>`:'');$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
- ['q','sky','kind','vd','north','winter'].forEach(i=>$('#'+i).addEventListener('input',()=>{n=20;draw()}));$('#more').onclick=()=>{n+=40;draw()};$('#n').onclick=e=>{if(e.target.tagName=='BUTTON'){pin=null;draw()}};redraw=()=>{n=20;draw()};draw();
+ const wk=x=>{const t=x.weather||'';return /雨|雪|霙|みぞれ|時雨|しぐれ|夕立|霰|あられ/.test(t)&&!/雨雲|雪雲|雪晴|残雪|積雪|雪渓|雪原|雪の(?:山|上|原|中)|雪山|雪明|雪あかり|雪景|雪国/.test(t)?'rain':/曇|霧|靄|霞|くもり/.test(t)?'cloud':/晴|快晴|日本晴|上天気|好天/.test(t)?'fine':''},pr=x=>x.obs&&x.obs[2]?(x.obs[2]=='なし'?0:parseFloat(x.obs[2])):null;
+ const wxf=(x,v)=>!v||(v=='ok'?!!(x.wxc&&x.wxc[2]):v=='ng'?!!(x.wxc&&!x.wxc[2]):v=='wet'?pr(x)>=1:v=='dry'?pr(x)===0&&x.obs[2]=='なし':v=='snow'?!!(x.obs&&x.obs[5]):wk(x)==v);
+ const SL=[...S.filter(x=>x.day),...S.filter(x=>!x.day)];const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=SL.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote+(x.weather||'')).toLowerCase().includes(q))&&wxf(x,$('#wx').value)&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(v=>!v||(v=='ok'?ok(x):v=='ng'?ng(x):ng(x)&&(x.mismatch||'わからない')==v))($('#vd').value)&&(!pin||(x.lat==pin.lat&&x.lon==pin.lon))&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').innerHTML=F.length+'件'+(pin?`　地図で選んだ場所：${E(pin.name)}<button type="button">解除</button>`:'');$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
+ ['q','sky','kind','vd','wx','north','winter'].forEach(i=>$('#'+i).addEventListener('input',()=>{n=20;draw()}));$('#more').onclick=()=>{n+=40;draw()};$('#n').onclick=e=>{if(e.target.tagName=='BUTTON'){pin=null;draw()}};redraw=()=>{n=20;draw()};draw();
 });
 </script></body></html>
