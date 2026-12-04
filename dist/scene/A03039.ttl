@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03039 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001869/card57822.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "冬の日の午後四時すぎ、戸外もたそがれているし、小屋の中はもっと暗く"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "冬" .
+<https://www.aozora.gr.jp/cards/001869/card57822.html> a schema:Book ; schema:name "季節のない街"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第十四巻　青べか物語・季節のない街（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "富田晶子"@ja .
+p:a001869 a schema:Person ; schema:name "山本周五郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1869.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7506266>, <http://id.ndl.go.jp/auth/ndlna/00093563>, <http://viaf.org/viaf/24758285> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

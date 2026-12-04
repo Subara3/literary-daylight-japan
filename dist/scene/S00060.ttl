@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:S00060 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000237/card50028.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "午前五時、輕井澤驛に下れば、空は白みかけたり。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:placeText "軽井沢" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "紅葉" ;
+  geo:lat "36.35"^^xsd:decimal ;
+  geo:long "138.6"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1012064> .
+<https://www.aozora.gr.jp/cards/000237/card50028.html> a schema:Book ; schema:name "碓氷峠"@ja ; schema:author p:a000237 ; sora:translated false ; sora:baseText "桂月全集　第二卷　紀行一（興文社内桂月全集刊行會）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "雪森"@ja .
+p:a000237 a schema:Person ; schema:name "大町桂月"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person237.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11437999>, <http://id.ndl.go.jp/auth/ndlna/00061092>, <http://viaf.org/viaf/23464856> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

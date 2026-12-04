@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01499 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000119/card24439.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "冬の日は汽車の中ですっかり暮れてしまった。鉄道が山地にはいるに従って、窓の外に雪の積っているらしいのが分った。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "京城の南大門駅から沙里院の手前までの車中" ;
+  sora:placeBasis "前後の文" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "少し前に「発車は丁度四時」。すぐ後に、駅に着いた時は「もう七時を廻っていた」とある。日没は四時から七時過ぎのあいだ" .
+<https://www.aozora.gr.jp/cards/000119/card24439.html> a schema:Book ; schema:name "虎狩"@ja ; schema:author p:a000119 ; sora:translated false ; sora:baseText "中島敦全集　1（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "多羅尾伴内"@ja .
+p:a000119 a schema:Person ; schema:name "中島敦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person119.html> ; schema:sameAs <http://www.wikidata.org/entity/Q473538>, <http://id.ndl.go.jp/auth/ndlna/00053328>, <http://viaf.org/viaf/44469853> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

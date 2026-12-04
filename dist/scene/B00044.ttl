@@ -1,0 +1,23 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00044 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000416/card3616.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "近頃は日が長くなったので晩飯を食うとすぐ七時半頃になってしまう"@ja ;
+  sora:time "19:30:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeBasis "不明" ;
+  sora:note "手紙の文。空の様子そのものは書かれていない" .
+<https://www.aozora.gr.jp/cards/000416/card3616.html> a schema:Book ; schema:name "出奔"@ja ; schema:author p:a000416 ; sora:translated false ; sora:baseText "伊藤野枝全集　上（學藝書林）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "UMEKI Yoshimi"@ja .
+p:a000416 a schema:Person ; schema:name "伊藤野枝"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person416.html> ; schema:sameAs <http://www.wikidata.org/entity/Q260984>, <http://id.ndl.go.jp/auth/ndlna/00022998>, <http://viaf.org/viaf/35400414> .

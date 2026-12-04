@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02118 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000042/card1682.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "朝甲板へ出て見ると、もうカプリの島が見える。朝日が巌壁に照りはえて美しい。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:dateInText "05-02" ;
+  sora:date "1909-05-02"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "カプリ島沖" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:03:00"^^xsd:time ;
+  sora:sunset "18:59:00"^^xsd:time ;
+  sora:note "1909年のヨーロッパ行きの日記。年は留学の年から補った" ;
+  geo:lat "40.55"^^xsd:decimal ;
+  geo:long "14.2"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q173292> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1909-05-02> .
+<https://www.aozora.gr.jp/cards/000042/card1682.html> a schema:Book ; schema:name "旅日記から"@ja ; schema:author p:a000042 ; sora:translated false ; sora:baseText "寺田寅彦随筆集　第一巻（岩波文庫、岩波書店）"@ja ; sora:inputBy "田辺浩昭"@ja ; sora:proofBy "かとうかおり、田中敬三"@ja .
+p:a000042 a schema:Person ; schema:name "寺田寅彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person42.html> ; schema:sameAs <http://www.wikidata.org/entity/Q895919>, <http://id.ndl.go.jp/auth/ndlna/00083550>, <http://viaf.org/viaf/76485138> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

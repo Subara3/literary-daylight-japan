@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01332 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001499/card51277.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "早春の斜陽がガラス戸越しに差し入り、白い原稿用紙の上に、摩ガラスの模様を映している。ガラス障子は真中を開いておくので、まだ羽虫の群れが跳ねているのが見えている。日も幾分長くなったようである。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "東京 阿佐ヶ谷" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "早春" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001499/card51277.html> a schema:Book ; schema:name "澪標"@ja ; schema:author p:a001499 ; sora:translated false ; sora:baseText "澪標・落日の光景（講談社文芸文庫、講談社）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "門田裕志"@ja .
+p:a001499 a schema:Person ; schema:name "外村繁"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1499.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2442233>, <http://id.ndl.go.jp/auth/ndlna/00085420>, <http://viaf.org/viaf/34362405> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

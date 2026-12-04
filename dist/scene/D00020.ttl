@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:D00020 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://dl.ndl.go.jp/pid/886240> ;
+  sora:kind "時刻と空" ;
+  sora:quote "而も伯林の夏は、滅法日が長いので、午後の八時半と云つても、まだ人顏は確かに見える。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "20:30:00"^^xsd:time ;
+  sora:placeText "ベルリン" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:note "コマ157。「伯林十夜物語」の「画葉書の主」。続きに皇后ルイゼの像と花壇。前の頁に八月の語" ;
+  geo:lat "52.52"^^xsd:decimal ;
+  geo:long "13.4"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q64> .
+<https://dl.ndl.go.jp/pid/886240> a schema:Book ; schema:name "恋の画葉書 : 伯林土産"@ja ; schema:author p:n886240 ; sora:translated false ; sora:baseText "博文館、1905年"@ja .
+p:n886240 a schema:Person ; schema:name "巌谷小波"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q19366455>, <http://viaf.org/viaf/87475984> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

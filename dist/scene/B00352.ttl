@@ -1,0 +1,21 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00352 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001310/card51363.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "彼岸の中日（春季皇霊祭）になって昼夜平分し、それからだんだん日の方が永くなって夜の方が短くなる。"@ja ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "彼岸の中日" .
+<https://www.aozora.gr.jp/cards/001310/card51363.html> a schema:Book ; schema:name "俳句はかく解しかく味う"@ja ; schema:author p:a001310 ; sora:translated false ; sora:baseText "俳句はかく解しかく味う（岩波文庫、岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "木下聡"@ja .
+p:a001310 a schema:Person ; schema:name "高浜虚子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1310.html> ; schema:sameAs <http://www.wikidata.org/entity/Q743767>, <http://id.ndl.go.jp/auth/ndlna/00077492>, <http://viaf.org/viaf/7506575> .

@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01339 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000158/card1502.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "飯山へ着いたのは五時近い頃。其日は舟の都合で、乗客一同上の渡しまで。丑松は人々と一緒に其処から岸へ上つた。見れば雪は河原にも、船橋の上にも在つた。丁度小降のなかを暮れて、仄白く雪の町々。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:dateInText "11" ;
+  sora:date "--11"^^xsd:gMonth ;
+  sora:placeText "飯山" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "十一月上旬より後、十一月二十八日ごろより前。続きに灯がつき、冬の一日の暮れたことを報せる鐘" ;
+  geo:lat "36.85"^^xsd:decimal ;
+  geo:long "138.37"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q851097> .
+<https://www.aozora.gr.jp/cards/000158/card1502.html> a schema:Book ; schema:name "破戒"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "現代日本文學大系13　島崎藤村集（一）（筑摩書房）"@ja ; sora:inputBy "野口英司"@ja ; sora:proofBy "伊藤時也"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q3821853> .
+p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

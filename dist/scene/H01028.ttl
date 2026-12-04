@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H01028 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000303/card1875.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "陰暦八月の澄み渡った空は、草葉においた白い露から明らんで来た。やがて、東の空に、低く大きく、赤い太陽が肩をゆすって登りだした。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:date "1871-09"^^xsd:gYearMonth ;
+  sora:calendarNote "本文は旧暦の明治四年八月。今の暦に直した" ;
+  sora:placeText "石狩平野を東に見る丘（シップ）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:monthSunriseMin "05:23:00"^^xsd:time ;
+  sora:monthSunriseMax "05:54:00"^^xsd:time ;
+  sora:monthSunsetMin "17:46:00"^^xsd:time ;
+  sora:monthSunsetMax "18:38:00"^^xsd:time ;
+  sora:seasonWord "陰暦八月" ;
+  sora:note "旧八月一日は新暦1871-09-15。開通の直後なので九月とみた推定" ;
+  geo:lat "43.17"^^xsd:decimal ;
+  geo:long "141.32"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000303/card1875.html> a schema:Book ; schema:name "石狩川"@ja ; schema:author p:a000303 ; sora:translated false ; sora:baseText "石狩川　下（新日本文庫、新日本出版社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "茅渟鯛"@ja .
+p:a000303 a schema:Person ; schema:name "本庄陸男"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person303.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11520326>, <http://id.ndl.go.jp/auth/ndlna/00012400>, <http://viaf.org/viaf/13625686> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

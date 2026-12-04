@@ -1,0 +1,24 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00660 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000311/card7910.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "十二月の末、それはこの上なく日の短かい寒い時分なので"@ja ;
+  sora:dateInText "12" ;
+  sora:date "--12"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "十二月の末" ;
+  sora:note "東北の農村が舞台" .
+<https://www.aozora.gr.jp/cards/000311/card7910.html> a schema:Book ; schema:name "農村"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十九巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .

@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02454 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000026/card219.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "残んの雪が瓦に少なく固く枯木の小枝が鹿のやうに睡い、冬の朝の六時私の頭も睡い。烏が啼いて通る――庭の地面も鹿のやうに睡い。――林が逃げた農家が逃げた、空は悲しい衰弱"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "06:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "冬、残んの雪" ;
+  sora:note "詩「冬の明け方」。続きに「やがて薄日が射し青空が開く」" .
+<https://www.aozora.gr.jp/cards/000026/card219.html> a schema:Book ; schema:name "在りし日の歌 亡き児文也の霊に捧ぐ"@ja ; schema:author p:a000026 ; sora:translated false ; sora:baseText "中原中也詩集（岩波文庫、岩波書店）"@ja ; sora:inputBy "浜野安紀子"@ja ; sora:proofBy "浜野智"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q141678566> .
+p:a000026 a schema:Person ; schema:name "中原中也"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person26.html> ; schema:sameAs <http://www.wikidata.org/entity/Q278215>, <http://id.ndl.go.jp/auth/ndlna/00051241>, <http://viaf.org/viaf/92452732> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

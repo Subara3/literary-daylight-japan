@@ -1,0 +1,21 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00131 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001475/card52073.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "日の長い夏のころは、さほどでもなかったが、じきに暮れかかるこのごろでは、帰りに峠を一つ越すと、もう暗くなってしまうのでした。"@ja ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "晩秋から冬の前" .
+<https://www.aozora.gr.jp/cards/001475/card52073.html> a schema:Book ; schema:name "空晴れて"@ja ; schema:author p:a001475 ; sora:translated false ; sora:baseText "定本小川未明童話全集　10（講談社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001475 a schema:Person ; schema:name "小川未明"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1475.html> ; schema:sameAs <http://www.wikidata.org/entity/Q343215>, <http://id.ndl.go.jp/auth/ndlna/00057938>, <http://viaf.org/viaf/24756197> .

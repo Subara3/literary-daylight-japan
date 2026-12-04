@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01268 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001875/card59896.html> ;
+  sora:kind "月と空" ;
+  sora:quote "夕やけに照らされて山も木も橙色に輝いてまぶしかった。村じゅうの見わたせるその丘の上から見下す静かな入海も夕陽を受けて金色に光っている。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "03" ;
+  sora:date "--03"^^xsd:gMonth ;
+  sora:placeText "小豆島" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:monthSunriseMin "05:55:00"^^xsd:time ;
+  sora:monthSunriseMax "06:35:00"^^xsd:time ;
+  sora:monthSunsetMin "17:59:00"^^xsd:time ;
+  sora:monthSunsetMax "18:23:00"^^xsd:time ;
+  sora:seasonWord "三月末・桜の蕾" ;
+  geo:lat "34.48"^^xsd:decimal ;
+  geo:long "134.2"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q2166413> .
+<https://www.aozora.gr.jp/cards/001875/card59896.html> a schema:Book ; schema:name "暦"@ja ; schema:author p:a001875 ; sora:translated false ; sora:baseText "日本文学全集76　壺井栄　芝木好子集（集英社）"@ja ; sora:inputBy "芝裕久"@ja ; sora:proofBy "入江幹夫"@ja .
+p:a001875 a schema:Person ; schema:name "壺井栄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1875.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3469340>, <http://id.ndl.go.jp/auth/ndlna/00085995>, <http://viaf.org/viaf/39371170> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01040 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001095/card45863.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "東京で七時といへば薄暗らかつたが、長崎では、疲れきつた太陽がまだ光つてゐる。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:placeText "長崎（戸町）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:note "同じ七時に東京は薄暗い、長崎は太陽が出ている、という比較。初出1941年9月" ;
+  geo:lat "32.75"^^xsd:decimal ;
+  geo:long "129.88"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q38234> .
+<https://www.aozora.gr.jp/cards/001095/card45863.html> a schema:Book ; schema:name "島原の乱雑記"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　03（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "noriko saito"@ja .
+p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

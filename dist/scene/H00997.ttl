@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00997 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000303/card1875.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "見通しも利かないほど濶い原野の夕暮れは、ひととき赫ッと輝いて、あとはたちまち時雨れるようなうす墨であった。"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:placeText "札幌から石狩へ向かう原野" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "同じ日に受けた書付が明治四年六月（旧暦）" ;
+  sora:note "落日に向かって馬を急がせる。原野の夕暮れの速さ" ;
+  geo:lat "43.17"^^xsd:decimal ;
+  geo:long "141.32"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000303/card1875.html> a schema:Book ; schema:name "石狩川"@ja ; schema:author p:a000303 ; sora:translated false ; sora:baseText "石狩川　下（新日本文庫、新日本出版社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "茅渟鯛"@ja .
+p:a000303 a schema:Person ; schema:name "本庄陸男"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person303.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11520326>, <http://id.ndl.go.jp/auth/ndlna/00012400>, <http://viaf.org/viaf/13625686> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

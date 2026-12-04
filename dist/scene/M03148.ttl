@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03148 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000081/card1058.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "いまなん時です三時四十分？ちやうど一時間いや四十分ありますから寒いひとは提灯でも持つてこの岩のかげに居てください"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "03:40:00"^^xsd:time ;
+  sora:dateInText "1922-09-18" ;
+  sora:date "1922-09-18"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "岩手山（東岩手火山）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:18:00"^^xsd:time ;
+  sora:sunset "17:43:00"^^xsd:time ;
+  sora:sunAltitude "-19.2"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "日の出を待つ場面。前に「いまはまだなんにも見えませんから」とある。日付は詩の末尾" ;
+  geo:lat "39.85"^^xsd:decimal ;
+  geo:long "141.0"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q713836> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1922-09-18> .
+<https://www.aozora.gr.jp/cards/000081/card1058.html> a schema:Book ; schema:name "『春と修羅』"@ja ; schema:author p:a000081 ; sora:translated false ; sora:baseText "宮沢賢治全集1（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "かとうかおり"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q11513334> .
+p:a000081 a schema:Person ; schema:name "宮沢賢治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person81.html> ; schema:sameAs <http://www.wikidata.org/entity/Q55993>, <http://id.ndl.go.jp/auth/ndlna/00045685>, <http://viaf.org/viaf/68968087> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

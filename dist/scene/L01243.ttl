@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01243 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000275/card1675.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "冬の日は早く牛込の高台の彼方に落ちて、淡蒼く晴れ渡った寒空には、姿を没した夕陽の名残りが大きな、車の輻のような茜色の後光を大空いっぱいに美しく反射している。"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:placeText "東京 牛込・音羽" ;
+  sora:placeBasis "明記" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000275/card1675.html> a schema:Book ; schema:name "うつり香"@ja ; schema:author p:a000275 ; sora:translated false ; sora:baseText "日本の文学　8　田山花袋　岩野泡鳴　近松秋江（中央公論社）"@ja ; sora:inputBy "久保あきら"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000275 a schema:Person ; schema:name "近松秋江"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person275.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1072604>, <http://id.ndl.go.jp/auth/ndlna/00084074>, <http://viaf.org/viaf/77242205> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

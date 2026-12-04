@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00217 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000237/card48679.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "小岩停車場より汽車にのることと定めて、徒歩す。日暮れたり。螢ぼつ〳〵飛び來たる。夕闇や螢過ぎゆく鼻の先"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "1907-06-30" ;
+  sora:date "1907-07-01"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "東京 小岩" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:28:00"^^xsd:time ;
+  sora:sunset "19:01:00"^^xsd:time ;
+  sora:seasonWord "蛍" ;
+  sora:note "見出しの六月三十日は講演会の日。夜半を過ぎて「正しく云へば、今日也」とある遠足の日なので七月一日とした。末尾は句" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1907-07-01> .
+<https://www.aozora.gr.jp/cards/000237/card48679.html> a schema:Book ; schema:name "南洲留魂祠"@ja ; schema:author p:a000237 ; sora:translated false ; sora:baseText "桂月全集　第一卷　美文韻文（興文社内桂月全集刊行會）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a000237 a schema:Person ; schema:name "大町桂月"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person237.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11437999>, <http://id.ndl.go.jp/auth/ndlna/00061092>, <http://viaf.org/viaf/23464856> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

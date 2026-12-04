@@ -1,0 +1,1731 @@
+{
+ "a000879": {
+  "name": "芥川竜之介",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person879.html",
+  "wikidata": "Q186326",
+  "ndl": "00001509",
+  "viaf": "28807"
+ },
+ "a000153": {
+  "name": "石川啄木",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person153.html",
+  "wikidata": "Q467747",
+  "ndl": "00021358",
+  "viaf": "51691113"
+ },
+ "a000050": {
+  "name": "泉鏡花",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person50.html",
+  "wikidata": "Q1064272",
+  "ndl": "00024402",
+  "viaf": "27207488"
+ },
+ "a000864": {
+  "name": "板倉勝宣",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person864.html",
+  "wikidata": "Q45830610",
+  "ndl": null,
+  "viaf": null
+ },
+ "a000058": {
+  "name": "伊藤左千夫",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person58.html",
+  "wikidata": "Q176579",
+  "ndl": "00023053",
+  "viaf": "27870700"
+ },
+ "a000416": {
+  "name": "伊藤野枝",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person416.html",
+  "wikidata": "Q260984",
+  "ndl": "00022998",
+  "viaf": "35400414"
+ },
+ "a001543": {
+  "name": "犬養健",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1543.html",
+  "wikidata": "Q7678089",
+  "ndl": "00020000",
+  "viaf": "75401104"
+ },
+ "a001021": {
+  "name": "井上円了",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1021.html",
+  "wikidata": "Q1414939",
+  "ndl": "00019450",
+  "viaf": "8190908"
+ },
+ "a000137": {
+  "name": "岩野泡鳴",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person137.html",
+  "wikidata": "Q1506319",
+  "ndl": "00023823",
+  "viaf": "27301503"
+ },
+ "a000165": {
+  "name": "内田魯庵",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person165.html",
+  "wikidata": "Q11394384",
+  "ndl": "00089386",
+  "viaf": "44535299"
+ },
+ "a000160": {
+  "name": "海野十三",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person160.html",
+  "wikidata": "Q4346825",
+  "ndl": "00088753",
+  "viaf": "291415368"
+ },
+ "a001779": {
+  "name": "江戸川乱歩",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1779.html",
+  "wikidata": "Q347412",
+  "ndl": "00005076",
+  "viaf": "76350116"
+ },
+ "a001476": {
+  "name": "大鹿卓",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1476.html",
+  "wikidata": "Q11442016",
+  "ndl": "00062515",
+  "viaf": "261025645"
+ },
+ "a001374": {
+  "name": "大下藤次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1374.html",
+  "wikidata": "Q11431835",
+  "ndl": null,
+  "viaf": "254684167"
+ },
+ "a000237": {
+  "name": "大町桂月",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person237.html",
+  "wikidata": "Q11437999",
+  "ndl": "00061092",
+  "viaf": "23464856"
+ },
+ "a000076": {
+  "name": "岡本かの子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person76.html",
+  "wikidata": "Q1396664",
+  "ndl": "00059675",
+  "viaf": "14793880"
+ },
+ "a000082": {
+  "name": "岡本綺堂",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person82.html",
+  "wikidata": "Q2743605",
+  "ndl": "00059699",
+  "viaf": "19734520"
+ },
+ "a001475": {
+  "name": "小川未明",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1475.html",
+  "wikidata": "Q343215",
+  "ndl": "00057938",
+  "viaf": "24756197"
+ },
+ "a001180": {
+  "name": "沖野岩三郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1180.html",
+  "wikidata": "Q11553042",
+  "ndl": "00060401",
+  "viaf": "23539547"
+ },
+ "a000125": {
+  "name": "小栗虫太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person125.html",
+  "wikidata": "Q6941274",
+  "ndl": "00058383",
+  "viaf": "57895758"
+ },
+ "a000091": {
+  "name": "尾崎紅葉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person91.html",
+  "wikidata": "Q975273",
+  "ndl": "00064081",
+  "viaf": "69165242"
+ },
+ "a000195": {
+  "name": "尾崎放哉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person195.html",
+  "wikidata": "Q1401212",
+  "ndl": "00064061",
+  "viaf": "17273119"
+ },
+ "a000479": {
+  "name": "小山内薫",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person479.html",
+  "wikidata": "Q975606",
+  "ndl": "00062375",
+  "viaf": "62349248"
+ },
+ "a000077": {
+  "name": "押川春浪",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person77.html",
+  "wikidata": "Q7505122",
+  "ndl": "00062523",
+  "viaf": "58942215"
+ },
+ "a000040": {
+  "name": "織田作之助",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person40.html",
+  "wikidata": "Q2856394",
+  "ndl": "00057386",
+  "viaf": "46932651"
+ },
+ "a000933": {
+  "name": "折口信夫",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person933.html",
+  "wikidata": "Q3482286",
+  "ndl": "00062213",
+  "viaf": "2622387"
+ },
+ "a001468": {
+  "name": "賀川豊彦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1468.html",
+  "wikidata": "Q731925",
+  "ndl": "00024762",
+  "viaf": "56926819"
+ },
+ "a001346": {
+  "name": "片山広子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1346.html",
+  "wikidata": "Q1262037",
+  "ndl": "00027461",
+  "viaf": "253152300"
+ },
+ "a000245": {
+  "name": "加藤文太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person245.html",
+  "wikidata": "Q11399241",
+  "ndl": "00027599",
+  "viaf": "254947582"
+ },
+ "a000246": {
+  "name": "金子ふみ子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person246.html",
+  "wikidata": "Q490421",
+  "ndl": "00026285",
+  "viaf": "108675651"
+ },
+ "a001404": {
+  "name": "河口慧海",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1404.html",
+  "wikidata": "Q2645886",
+  "ndl": "00028708",
+  "viaf": "14834593"
+ },
+ "a000083": {
+  "name": "菊池寛",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person83.html",
+  "wikidata": "Q647687",
+  "ndl": "00030594",
+  "viaf": "73970901"
+ },
+ "a001154": {
+  "name": "岸田国士",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1154.html",
+  "wikidata": "Q1700094",
+  "ndl": "00031752",
+  "viaf": "59883629"
+ },
+ "a000106": {
+  "name": "北原白秋",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person106.html",
+  "wikidata": "Q1066026",
+  "ndl": "00032140",
+  "viaf": "17342486"
+ },
+ "a000120": {
+  "name": "木下杢太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person120.html",
+  "wikidata": "Q1343550",
+  "ndl": "00031459",
+  "viaf": "259908479"
+ },
+ "a000252": {
+  "name": "金史良",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person252.html",
+  "wikidata": "Q4967613",
+  "ndl": "00333562",
+  "viaf": "8801051"
+ },
+ "a001866": {
+  "name": "楠田匡介",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1866.html",
+  "wikidata": "Q22126593",
+  "ndl": "00038743",
+  "viaf": "185149365995585600282"
+ },
+ "a000038": {
+  "name": "国木田独歩",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person38.html",
+  "wikidata": "Q374817",
+  "ndl": "00037399",
+  "viaf": "10000364"
+ },
+ "a001692": {
+  "name": "久保田万太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1692.html",
+  "wikidata": "Q461320",
+  "ndl": "00036778",
+  "viaf": "16100470"
+ },
+ "a000037": {
+  "name": "黒島伝治",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person37.html",
+  "wikidata": "Q376499",
+  "ndl": "00038467",
+  "viaf": "53105352"
+ },
+ "a000259": {
+  "name": "小出楢重",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person259.html",
+  "wikidata": "Q3336023",
+  "ndl": "00034141",
+  "viaf": "13641998"
+ },
+ "a000260": {
+  "name": "甲賀三郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person260.html",
+  "wikidata": "Q11577982",
+  "ndl": "00033960",
+  "viaf": "37719440"
+ },
+ "a001774": {
+  "name": "高祖保",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1774.html",
+  "wikidata": "Q11672657",
+  "ndl": "00183641",
+  "viaf": "7235852"
+ },
+ "a001373": {
+  "name": "木暮理太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1373.html",
+  "wikidata": "Q11518461",
+  "ndl": "00034053",
+  "viaf": "36022518"
+ },
+ "a000262": {
+  "name": "小酒井不木",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person262.html",
+  "wikidata": "Q10529097",
+  "ndl": "00035718",
+  "viaf": "39238383"
+ },
+ "a000027": {
+  "name": "小島烏水",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person27.html",
+  "wikidata": "Q6132378",
+  "ndl": "00036446",
+  "viaf": "75157464"
+ },
+ "a000156": {
+  "name": "小林多喜二",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person156.html",
+  "wikidata": "Q405234",
+  "ndl": "00033487",
+  "viaf": "51848570"
+ },
+ "a001471": {
+  "name": "今野大力",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1471.html",
+  "wikidata": "Q17228567",
+  "ndl": "00035348",
+  "viaf": "58985535"
+ },
+ "a001095": {
+  "name": "坂口安吾",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1095.html",
+  "wikidata": "Q132111",
+  "ndl": "00065587",
+  "viaf": "4970625"
+ },
+ "a001750": {
+  "name": "佐々木邦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1750.html",
+  "wikidata": "Q11382417",
+  "ndl": "00067388",
+  "viaf": "25935021"
+ },
+ "a001248": {
+  "name": "佐藤垢石",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1248.html",
+  "wikidata": "Q11383867",
+  "ndl": "00068176",
+  "viaf": "58169844"
+ },
+ "a000575": {
+  "name": "佐藤紅緑",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person575.html",
+  "wikidata": "Q11384332",
+  "ndl": "00068175",
+  "viaf": "6482687"
+ },
+ "a000989": {
+  "name": "三遊亭円朝",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person989.html",
+  "wikidata": "Q3494527",
+  "ndl": "00067111",
+  "viaf": "10084442"
+ },
+ "a001805": {
+  "name": "三遊亭金馬",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1805.html",
+  "wikidata": "Q11357585",
+  "ndl": "00067114",
+  "viaf": "256124682"
+ },
+ "a000008": {
+  "name": "島木健作",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person8.html",
+  "wikidata": "Q2278889",
+  "ndl": "00071191",
+  "viaf": "18292297"
+ },
+ "a000265": {
+  "name": "島木赤彦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person265.html",
+  "wikidata": "Q11476347",
+  "ndl": "00071172",
+  "viaf": "59883910"
+ },
+ "a000158": {
+  "name": "島崎藤村",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person158.html",
+  "wikidata": "Q1093783",
+  "ndl": "00071373",
+  "viaf": "2480937"
+ },
+ "a000595": {
+  "name": "島田清次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person595.html",
+  "wikidata": "Q11476948",
+  "ndl": "00071096",
+  "viaf": "76223859"
+ },
+ "a001120": {
+  "name": "須川邦彦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1120.html",
+  "wikidata": "Q85884522",
+  "ndl": "00074097",
+  "viaf": "65563331"
+ },
+ "a001310": {
+  "name": "高浜虚子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1310.html",
+  "wikidata": "Q743767",
+  "ndl": "00077492",
+  "viaf": "7506575"
+ },
+ "a000189": {
+  "name": "武田麟太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person189.html",
+  "wikidata": "Q11546264",
+  "ndl": "00079587",
+  "viaf": "30908452"
+ },
+ "a000035": {
+  "name": "太宰治",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person35.html",
+  "wikidata": "Q317685",
+  "ndl": "00004693",
+  "viaf": "4940744"
+ },
+ "a001397": {
+  "name": "橘外男",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1397.html",
+  "wikidata": "Q11544223",
+  "ndl": "00083082",
+  "viaf": "40946615"
+ },
+ "a000154": {
+  "name": "田中貢太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person154.html",
+  "wikidata": "Q11575975",
+  "ndl": "00081676",
+  "viaf": "3859415"
+ },
+ "a000126": {
+  "name": "田中英光",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person126.html",
+  "wikidata": "Q512638",
+  "ndl": "00081459",
+  "viaf": "73743634"
+ },
+ "a000272": {
+  "name": "谷譲次",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person272.html",
+  "wikidata": "Q142444",
+  "ndl": "00007907",
+  "viaf": "43280890"
+ },
+ "a001383": {
+  "name": "谷崎潤一郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1383.html",
+  "wikidata": "Q316213",
+  "ndl": "00082731",
+  "viaf": "95021658"
+ },
+ "a000146": {
+  "name": "種田山頭火",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person146.html",
+  "wikidata": "Q1029656",
+  "ndl": "00082307",
+  "viaf": "41951923"
+ },
+ "a000273": {
+  "name": "田畑修一郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person273.html",
+  "wikidata": "Q11577173",
+  "ndl": "00076599",
+  "viaf": "77637330"
+ },
+ "a000214": {
+  "name": "田山花袋",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person214.html",
+  "wikidata": "Q332975",
+  "ndl": "00083295",
+  "viaf": "66492915"
+ },
+ "a000275": {
+  "name": "近松秋江",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person275.html",
+  "wikidata": "Q1072604",
+  "ndl": "00084074",
+  "viaf": "77242205"
+ },
+ "a000276": {
+  "name": "知里幸恵",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person276.html",
+  "wikidata": "Q7315919",
+  "ndl": "00084156",
+  "viaf": "8799237"
+ },
+ "a000277": {
+  "name": "辻村伊助",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person277.html",
+  "wikidata": "Q11638256",
+  "ndl": "00087408",
+  "viaf": "256129784"
+ },
+ "a001875": {
+  "name": "壺井栄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1875.html",
+  "wikidata": "Q3469340",
+  "ndl": "00085995",
+  "viaf": "39371170"
+ },
+ "a000042": {
+  "name": "寺田寅彦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person42.html",
+  "wikidata": "Q895919",
+  "ndl": "00083550",
+  "viaf": "76485138"
+ },
+ "a001198": {
+  "name": "土井八枝",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1198.html",
+  "wikidata": "Q125299234",
+  "ndl": "00004883",
+  "viaf": "259828364"
+ },
+ "a000023": {
+  "name": "徳田秋声",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person23.html",
+  "wikidata": "Q2439027",
+  "ndl": "00084651",
+  "viaf": "34612386"
+ },
+ "a000279": {
+  "name": "徳冨健次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person279.html",
+  "wikidata": "Q1396764",
+  "ndl": "00084823",
+  "viaf": "29767717"
+ },
+ "a001658": {
+  "name": "渡久山水鳴",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1658.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000906": {
+  "name": "豊島与志雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person906.html",
+  "wikidata": "Q11633503",
+  "ndl": "00085894",
+  "viaf": "281174208"
+ },
+ "a001341": {
+  "name": "永井荷風",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1341.html",
+  "wikidata": "Q530588",
+  "ndl": "00049619",
+  "viaf": "68933376"
+ },
+ "a000924": {
+  "name": "永井隆",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person924.html",
+  "wikidata": "Q1337364",
+  "ndl": "00049716",
+  "viaf": "92017950"
+ },
+ "a000119": {
+  "name": "中島敦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person119.html",
+  "wikidata": "Q473538",
+  "ndl": "00053328",
+  "viaf": "44469853"
+ },
+ "a001954": {
+  "name": "中村清太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1954.html",
+  "wikidata": "Q126006801",
+  "ndl": "00051926",
+  "viaf": "251678293"
+ },
+ "a001569": {
+  "name": "中谷宇吉郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1569.html",
+  "wikidata": "Q218021",
+  "ndl": "00052941",
+  "viaf": "30921664"
+ },
+ "a000148": {
+  "name": "夏目漱石",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person148.html",
+  "wikidata": "Q180903",
+  "ndl": "00054222",
+  "viaf": "56614190"
+ },
+ "a000048": {
+  "name": "南部修太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person48.html",
+  "wikidata": "Q11408503",
+  "ndl": "00119801",
+  "viaf": "66393284"
+ },
+ "a000121": {
+  "name": "新美南吉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person121.html",
+  "wikidata": "Q1989968",
+  "ndl": "00054449",
+  "viaf": "75179012"
+ },
+ "a002032": {
+  "name": "沼井鉄太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person2032.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000963": {
+  "name": "野上豊一郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person963.html",
+  "wikidata": "Q11644976",
+  "ndl": "00056111",
+  "viaf": "8706339"
+ },
+ "a000291": {
+  "name": "林芙美子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person291.html",
+  "wikidata": "Q445839",
+  "ndl": "00009448",
+  "viaf": "49372649"
+ },
+ "a000031": {
+  "name": "葉山嘉樹",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person31.html",
+  "wikidata": "Q930489",
+  "ndl": "00009308",
+  "viaf": "37715786"
+ },
+ "a000293": {
+  "name": "原民喜",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person293.html",
+  "wikidata": "Q248244",
+  "ndl": "00007330",
+  "viaf": "34564290"
+ },
+ "a001620": {
+  "name": "波立一",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1620.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a001224": {
+  "name": "久生十蘭",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1224.html",
+  "wikidata": "Q460613",
+  "ndl": "00011852",
+  "viaf": "122012767"
+ },
+ "a001488": {
+  "name": "火野葦平",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1488.html",
+  "wikidata": "Q1440732",
+  "ndl": "00010493",
+  "viaf": "95188974"
+ },
+ "a000080": {
+  "name": "平出修",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person80.html",
+  "wikidata": "Q767226",
+  "ndl": "00010779",
+  "viaf": "35790309"
+ },
+ "a000221": {
+  "name": "平林初之輔",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person221.html",
+  "wikidata": "Q11483108",
+  "ndl": "00010585",
+  "viaf": "16250308"
+ },
+ "a001292": {
+  "name": "平山千代子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1292.html",
+  "wikidata": "Q130563236",
+  "ndl": "00011404",
+  "viaf": "260718714"
+ },
+ "a000295": {
+  "name": "広津柳浪",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person295.html",
+  "wikidata": "Q1620306",
+  "ndl": "00011751",
+  "viaf": "228779615"
+ },
+ "a001558": {
+  "name": "古川緑波",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1558.html",
+  "wikidata": "Q4204316",
+  "ndl": "00014749",
+  "viaf": "8652793"
+ },
+ "a000940": {
+  "name": "別所梅之助",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person940.html",
+  "wikidata": "Q11396783",
+  "ndl": "00004544",
+  "viaf": "72655783"
+ },
+ "a001030": {
+  "name": "堀辰雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1030.html",
+  "wikidata": "Q961645",
+  "ndl": "00012539",
+  "viaf": "76385995"
+ },
+ "a000183": {
+  "name": "牧野信一",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person183.html",
+  "wikidata": "Q597627",
+  "ndl": "00039835",
+  "viaf": "54947532"
+ },
+ "a001266": {
+  "name": "牧野富太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1266.html",
+  "wikidata": "Q729955",
+  "ndl": "00039859",
+  "viaf": "64939390"
+ },
+ "a001175": {
+  "name": "槙本楠郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1175.html",
+  "wikidata": "Q11541935",
+  "ndl": "00039772",
+  "viaf": "109375010"
+ },
+ "a001581": {
+  "name": "正宗白鳥",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1581.html",
+  "wikidata": "Q532541",
+  "ndl": "00040407",
+  "viaf": "56728492"
+ },
+ "a000307": {
+  "name": "松濤明",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person307.html",
+  "wikidata": "Q11531929",
+  "ndl": "00042174",
+  "viaf": "251381801"
+ },
+ "a000311": {
+  "name": "宮本百合子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person311.html",
+  "wikidata": "Q464756",
+  "ndl": "00045154",
+  "viaf": "17377088"
+ },
+ "a001311": {
+  "name": "三好十郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1311.html",
+  "wikidata": "Q11354863",
+  "ndl": "00045875",
+  "viaf": "225819142"
+ },
+ "a001579": {
+  "name": "室生犀星",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1579.html",
+  "wikidata": "Q331339",
+  "ndl": "00049300",
+  "viaf": "51808546"
+ },
+ "a000129": {
+  "name": "森鴎外",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person129.html",
+  "wikidata": "Q356960",
+  "ndl": "00046801",
+  "viaf": "15096"
+ },
+ "a001538": {
+  "name": "矢内原忠雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1538.html",
+  "wikidata": "Q7674337",
+  "ndl": "00095189",
+  "viaf": "37810095"
+ },
+ "a001801": {
+  "name": "山川方夫",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1801.html",
+  "wikidata": "Q11468286",
+  "ndl": "00092960",
+  "viaf": "46682780"
+ },
+ "a001869": {
+  "name": "山本周五郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1869.html",
+  "wikidata": "Q7506266",
+  "ndl": "00093563",
+  "viaf": "24758285"
+ },
+ "a001513": {
+  "name": "山本笑月",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1513.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000168": {
+  "name": "横光利一",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person168.html",
+  "wikidata": "Q908573",
+  "ndl": "00096093",
+  "viaf": "71520132"
+ },
+ "a000885": {
+  "name": "与謝野晶子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person885.html",
+  "wikidata": "Q464104",
+  "ndl": "00096690",
+  "viaf": "9966123"
+ },
+ "a000320": {
+  "name": "与謝野寛",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person320.html",
+  "wikidata": "Q1206405",
+  "ndl": "00200033",
+  "viaf": "262980380"
+ },
+ "a001562": {
+  "name": "吉川英治",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1562.html",
+  "wikidata": "Q221957",
+  "ndl": "00097414",
+  "viaf": "76324519"
+ },
+ "a001177": {
+  "name": "吉田絃二郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1177.html",
+  "wikidata": "Q3100750",
+  "ndl": "00096729",
+  "viaf": "222129055"
+ },
+ "a001659": {
+  "name": "吉本明光",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1659.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000043": {
+  "name": "吉行エイスケ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person43.html",
+  "wikidata": "Q3049514",
+  "ndl": "00098104",
+  "viaf": "51605990"
+ },
+ "a000162": {
+  "name": "若山牧水",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person162.html",
+  "wikidata": "Q532557",
+  "ndl": "00090279",
+  "viaf": "8701526"
+ },
+ "a001395": {
+  "name": "和辻哲郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1395.html",
+  "wikidata": "Q969266",
+  "ndl": "00091426",
+  "viaf": "253482"
+ },
+ "a001380": {
+  "name": "石川欣一",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1380.html",
+  "wikidata": "Q11585874",
+  "ndl": "00021200",
+  "viaf": "38483130"
+ },
+ "a001798": {
+  "name": "梅崎春生",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1798.html",
+  "wikidata": "Q11538465",
+  "ndl": "00088658",
+  "viaf": "44390532"
+ },
+ "a001059": {
+  "name": "斎藤茂吉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1059.html",
+  "wikidata": "Q3319377",
+  "ndl": "00065154",
+  "viaf": "49374303"
+ },
+ "a001823": {
+  "name": "高見順",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1823.html",
+  "wikidata": "Q2389134",
+  "ndl": "00078595",
+  "viaf": "46770283"
+ },
+ "a000280": {
+  "name": "徳冨蘆花",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person280.html",
+  "wikidata": "Q1396764",
+  "ndl": "00084823",
+  "viaf": "29767717"
+ },
+ "a001822": {
+  "name": "中村地平",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1822.html",
+  "wikidata": "Q10875683",
+  "ndl": "00052258",
+  "viaf": "58053444"
+ },
+ "a001670": {
+  "name": "野村胡堂",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1670.html",
+  "wikidata": "Q6425512",
+  "ndl": "00056461",
+  "viaf": "53229966"
+ },
+ "a000294": {
+  "name": "平野万里",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person294.html",
+  "wikidata": "Q11483604",
+  "ndl": "00010930",
+  "viaf": "256112223"
+ },
+ "a000052": {
+  "name": "紫式部",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person52.html",
+  "wikidata": "Q81731",
+  "ndl": "00270993",
+  "viaf": "95154208"
+ },
+ "a000025": {
+  "name": "有島武郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person25.html",
+  "wikidata": "Q577180",
+  "ndl": "00003269",
+  "viaf": "44423914"
+ },
+ "a000124": {
+  "name": "小熊秀雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person124.html",
+  "wikidata": "Q2311412",
+  "ndl": "00058263",
+  "viaf": "15070547"
+ },
+ "a001479": {
+  "name": "風巻景次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1479.html",
+  "wikidata": "Q11665473",
+  "ndl": "00030057",
+  "viaf": "67792492"
+ },
+ "a000051": {
+  "name": "幸田露伴",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person51.html",
+  "wikidata": "Q1038466",
+  "ndl": "00033734",
+  "viaf": "24772924"
+ },
+ "a001867": {
+  "name": "小山清",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1867.html",
+  "wikidata": "Q11459912",
+  "ndl": "00036059",
+  "viaf": "66076838"
+ },
+ "a000012": {
+  "name": "素木しづ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person12.html",
+  "wikidata": "Q7499469",
+  "ndl": "00073037",
+  "viaf": "44224652"
+ },
+ "a001639": {
+  "name": "広海大治",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1639.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000303": {
+  "name": "本庄陸男",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person303.html",
+  "wikidata": "Q11520326",
+  "ndl": "00012400",
+  "viaf": "13625686"
+ },
+ "a000984": {
+  "name": "葛西善蔵",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person984.html",
+  "wikidata": "Q532947",
+  "ndl": "00027013",
+  "viaf": "47561239"
+ },
+ "a001179": {
+  "name": "土田耕平",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1179.html",
+  "wikidata": "Q17215843",
+  "ndl": "00086861",
+  "viaf": "67898360"
+ },
+ "a001252": {
+  "name": "石井研堂",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1252.html",
+  "wikidata": "Q18233228",
+  "ndl": "00020902",
+  "viaf": "35793503"
+ },
+ "a001289": {
+  "name": "犬田卯",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1289.html",
+  "wikidata": "Q11571238",
+  "ndl": "00020021",
+  "viaf": "25933542"
+ },
+ "a001430": {
+  "name": "ウェルズハーバート・ジョージ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1430.html",
+  "wikidata": "Q42511",
+  "ndl": "00460562",
+  "viaf": "97006424"
+ },
+ "a000448": {
+  "name": "江見水蔭",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person448.html",
+  "wikidata": "Q3503156",
+  "ndl": "00005266",
+  "viaf": "35839031"
+ },
+ "a000874": {
+  "name": "尾形亀之助",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person874.html",
+  "wikidata": "Q11465324",
+  "ndl": "00057725",
+  "viaf": "27022982"
+ },
+ "a001379": {
+  "name": "小川登喜男",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1379.html",
+  "wikidata": "Q17227981",
+  "ndl": null,
+  "viaf": "300310602"
+ },
+ "a001753": {
+  "name": "尾崎士郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1753.html",
+  "wikidata": "Q11465191",
+  "ndl": "00064113",
+  "viaf": "41990100"
+ },
+ "a002177": {
+  "name": "折口春洋",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person2177.html",
+  "wikidata": "Q11497501",
+  "ndl": "00062214",
+  "viaf": "260438189"
+ },
+ "a000074": {
+  "name": "梶井基次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person74.html",
+  "wikidata": "Q519158",
+  "ndl": "00030127",
+  "viaf": "2505036"
+ },
+ "a001235": {
+  "name": "カフカフランツ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1235.html",
+  "wikidata": "Q905",
+  "ndl": "00445030",
+  "viaf": "56611857"
+ },
+ "a000514": {
+  "name": "菊池幽芳",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person514.html",
+  "wikidata": "Q11619768",
+  "ndl": "00030756",
+  "viaf": "26086704"
+ },
+ "a000526": {
+  "name": "木下利玄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person526.html",
+  "wikidata": "Q533193",
+  "ndl": "00206148",
+  "viaf": "228781308"
+ },
+ "a000254": {
+  "name": "九条武子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person254.html",
+  "wikidata": "Q3514295",
+  "ndl": "00039107",
+  "viaf": "45762556"
+ },
+ "a000255": {
+  "name": "国枝史郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person255.html",
+  "wikidata": "Q11420990",
+  "ndl": "00037367",
+  "viaf": "4788767"
+ },
+ "a001151": {
+  "name": "久米正雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1151.html",
+  "wikidata": "Q1791984",
+  "ndl": "00037315",
+  "viaf": "70522077"
+ },
+ "a000179": {
+  "name": "黒岩涙香",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person179.html",
+  "wikidata": "Q11179052",
+  "ndl": "00038263",
+  "viaf": "15575289"
+ },
+ "a001529": {
+  "name": "作者不詳",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1529.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a001604": {
+  "name": "桜間中庸",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1604.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000134": {
+  "name": "佐左木俊郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person134.html",
+  "wikidata": "Q339670",
+  "ndl": "00262176",
+  "viaf": "46700658"
+ },
+ "a001176": {
+  "name": "シェリーメアリー・ウォルストンクラフト",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1176.html",
+  "wikidata": "Q47152",
+  "ndl": "00456331",
+  "viaf": "6293"
+ },
+ "a001205": {
+  "name": "下村千秋",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1205.html",
+  "wikidata": "Q11360967",
+  "ndl": "00072009",
+  "viaf": "56274004"
+ },
+ "a000956": {
+  "name": "白柳秀湖",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person956.html",
+  "wikidata": "Q11579841",
+  "ndl": "00073130",
+  "viaf": "60503331"
+ },
+ "a001157": {
+  "name": "神西清",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1157.html",
+  "wikidata": "Q1689627",
+  "ndl": "00098617",
+  "viaf": "26093514"
+ },
+ "a000608": {
+  "name": "杉村楚人冠",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person608.html",
+  "wikidata": "Q11522159",
+  "ndl": "00074463",
+  "viaf": "305237512"
+ },
+ "a001350": {
+  "name": "鈴木鼓村",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1350.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000150": {
+  "name": "薄田泣菫",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person150.html",
+  "wikidata": "Q995219",
+  "ndl": "00075078",
+  "viaf": "18557447"
+ },
+ "a000617": {
+  "name": "千家元麿",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person617.html",
+  "wikidata": "Q3325265",
+  "ndl": "00069889",
+  "viaf": "25944005"
+ },
+ "a001147": {
+  "name": "相馬愛蔵",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1147.html",
+  "wikidata": "Q11582502",
+  "ndl": "00073448",
+  "viaf": "62879418"
+ },
+ "a001082": {
+  "name": "相馬泰三",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1082.html",
+  "wikidata": "Q11582514",
+  "ndl": "00389920",
+  "viaf": "260220074"
+ },
+ "a001209": {
+  "name": "ソローヘンリー・デイビッド",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1209.html",
+  "wikidata": "Q131149",
+  "ndl": "00458704",
+  "viaf": "68936476"
+ },
+ "a000914": {
+  "name": "ディケンズチャールズ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person914.html",
+  "wikidata": "Q5686",
+  "ndl": "00437850",
+  "viaf": "88666393"
+ },
+ "a001053": {
+  "name": "峠三吉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1053.html",
+  "wikidata": "Q11476055",
+  "ndl": "00084428",
+  "viaf": "33458412"
+ },
+ "a000363": {
+  "name": "ドストエフスキーフィヨードル・ミハイロヴィチ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person363.html",
+  "wikidata": "Q991",
+  "ndl": "00438157",
+  "viaf": "104023256"
+ },
+ "a001499": {
+  "name": "外村繁",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1499.html",
+  "wikidata": "Q2442233",
+  "ndl": "00085420",
+  "viaf": "34362405"
+ },
+ "a000677": {
+  "name": "富田木歩",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person677.html",
+  "wikidata": "Q11457190",
+  "ndl": "00085106",
+  "viaf": "253165853"
+ },
+ "a001900": {
+  "name": "ドロステ＝ヒュルスホフアネッテ・フォン",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1900.html",
+  "wikidata": "Q57307",
+  "ndl": "00521294",
+  "viaf": "56618775"
+ },
+ "a000283": {
+  "name": "中里介山",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person283.html",
+  "wikidata": "Q11367378",
+  "ndl": "00053190",
+  "viaf": "7546539"
+ },
+ "a000690": {
+  "name": "中沢臨川",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person690.html",
+  "wikidata": "Q11366381",
+  "ndl": "00385514",
+  "viaf": "55629177"
+ },
+ "a000118": {
+  "name": "長塚節",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person118.html",
+  "wikidata": "Q554810",
+  "ndl": "00050508",
+  "viaf": "40179017"
+ },
+ "a000702": {
+  "name": "中村憲吉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person702.html",
+  "wikidata": "Q371479",
+  "ndl": "00051648",
+  "viaf": "228453219"
+ },
+ "a001045": {
+  "name": "バーネットフランシス・ホジソン・エリザ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1045.html",
+  "wikidata": "Q276028",
+  "ndl": "00434878",
+  "viaf": "27061925"
+ },
+ "a000067": {
+  "name": "萩原朔太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person67.html",
+  "wikidata": "Q583527",
+  "ndl": "00006422",
+  "viaf": "29664195"
+ },
+ "a001049": {
+  "name": "ファーブルジャン・アンリ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1049.html",
+  "wikidata": "Q313348",
+  "ndl": "00439133",
+  "viaf": "51689251"
+ },
+ "a001088": {
+  "name": "プーシキンアレクサンドル・セルゲーヴィチ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1088.html",
+  "wikidata": "Q7200",
+  "ndl": "00453465",
+  "viaf": "66477450"
+ },
+ "a000006": {
+  "name": "二葉亭四迷",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person6.html",
+  "wikidata": "Q22665",
+  "ndl": "00015092",
+  "viaf": "24642515"
+ },
+ "a001111": {
+  "name": "ブロンテシャーロット",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1111.html",
+  "wikidata": "Q127332",
+  "ndl": "00434467",
+  "viaf": "71388025"
+ },
+ "a000304": {
+  "name": "牧逸馬",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person304.html",
+  "wikidata": "Q142444",
+  "ndl": "00007907",
+  "viaf": "43280890"
+ },
+ "a001117": {
+  "name": "マクドナルドジョージ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1117.html",
+  "wikidata": "Q368519",
+  "ndl": "00448339",
+  "viaf": "64008667"
+ },
+ "a001313": {
+  "name": "正岡容",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1313.html",
+  "wikidata": "Q11545433",
+  "ndl": "00040415",
+  "viaf": "73777658"
+ },
+ "a000305": {
+  "name": "正岡子規",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person305.html",
+  "wikidata": "Q315152",
+  "ndl": "00040417",
+  "viaf": "76319806"
+ },
+ "a001676": {
+  "name": "正木不如丘",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1676.html",
+  "wikidata": "Q11545493",
+  "ndl": "00040370",
+  "viaf": "6388383"
+ },
+ "a000308": {
+  "name": "松本泰",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person308.html",
+  "wikidata": "Q11531166",
+  "ndl": "00041953",
+  "viaf": "106903110"
+ },
+ "a001047": {
+  "name": "マロエクトール・アンリ",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1047.html",
+  "wikidata": "Q315003",
+  "ndl": "00448633",
+  "viaf": "49228546"
+ },
+ "a001758": {
+  "name": "マンパウル・トーマス",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1758.html",
+  "wikidata": "Q37030",
+  "ndl": "00448709",
+  "viaf": "54151065"
+ },
+ "a000310": {
+  "name": "三上於菟吉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person310.html",
+  "wikidata": "Q11354116",
+  "ndl": "00043167",
+  "viaf": "13680667"
+ },
+ "a000112": {
+  "name": "水野仙子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person112.html",
+  "wikidata": "Q11549344",
+  "ndl": "00155348",
+  "viaf": "63852011"
+ },
+ "a000800": {
+  "name": "水上滝太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person800.html",
+  "wikidata": "Q1740328",
+  "ndl": "00043489",
+  "viaf": "70358689"
+ },
+ "a000081": {
+  "name": "宮沢賢治",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person81.html",
+  "wikidata": "Q55993",
+  "ndl": "00045685",
+  "viaf": "68968087"
+ },
+ "a001764": {
+  "name": "モースエドワード・シルヴェスター",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1764.html",
+  "wikidata": "Q2519303",
+  "ndl": "00450610",
+  "viaf": "17334268"
+ },
+ "a001094": {
+  "name": "ユゴーヴィクトル",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1094.html",
+  "wikidata": "Q535",
+  "ndl": "00443985",
+  "viaf": "9847974"
+ },
+ "a000096": {
+  "name": "夢野久作",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person96.html",
+  "wikidata": "Q1005559",
+  "ndl": "00098393",
+  "viaf": "51857130"
+ },
+ "a000220": {
+  "name": "吉江喬松",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person220.html",
+  "wikidata": "Q11413410",
+  "ndl": "00097298",
+  "viaf": "75951144"
+ },
+ "a000325": {
+  "name": "蘭郁二郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person325.html",
+  "wikidata": "Q11625260",
+  "ndl": "00064375",
+  "viaf": "18789297"
+ },
+ "a001196": {
+  "name": "ランドハンス",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1196.html",
+  "wikidata": "Q1635378",
+  "ndl": null,
+  "viaf": "5688806"
+ },
+ "a000075": {
+  "name": "リルケライネル・マリア",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person75.html",
+  "wikidata": "Q76483",
+  "ndl": "00454239",
+  "viaf": "46897170"
+ },
+ "a000326": {
+  "name": "ルヴェルモーリス",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person326.html",
+  "wikidata": "Q3301073",
+  "ndl": "00447479",
+  "viaf": "16832138"
+ },
+ "a001156": {
+  "name": "ルナールジュール",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1156.html",
+  "wikidata": "Q314987",
+  "ndl": "00453979",
+  "viaf": "12314235"
+ },
+ "a001121": {
+  "name": "ルブランモーリス",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1121.html",
+  "wikidata": "Q314993",
+  "ndl": "00447140",
+  "viaf": "22144617"
+ },
+ "a001124": {
+  "name": "魯迅",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1124.html",
+  "wikidata": "Q23114",
+  "ndl": "00312767",
+  "viaf": "29537230"
+ },
+ "a001411": {
+  "name": "ロティピエール",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1411.html",
+  "wikidata": "Q311854",
+  "ndl": "00448058",
+  "viaf": "89440078"
+ },
+ "a001093": {
+  "name": "ロランロマン",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1093.html",
+  "wikidata": "Q47162",
+  "ndl": "00454557",
+  "viaf": "6211158915874750000008"
+ },
+ "a001770": {
+  "name": "ロンドンジャック",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1770.html",
+  "wikidata": "Q45765",
+  "ndl": "00447982",
+  "viaf": "1878155566455313380007"
+ },
+ "a000020": {
+  "name": "渡辺温",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person20.html",
+  "wikidata": "Q7091197",
+  "ndl": "00090954",
+  "viaf": "258362800"
+ },
+ "a000235": {
+  "name": "上田敏",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person235.html",
+  "wikidata": "Q640564",
+  "ndl": "00087676",
+  "viaf": "42637850"
+ },
+ "a001908": {
+  "name": "小穴隆一",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1908.html",
+  "wikidata": "Q11463305",
+  "ndl": "00057093",
+  "viaf": "254354860"
+ },
+ "a001669": {
+  "name": "大倉燁子",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1669.html",
+  "wikidata": "Q11432397",
+  "ndl": "00060976",
+  "viaf": "249529749"
+ },
+ "a000241": {
+  "name": "小栗風葉",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person241.html",
+  "wikidata": "Q11462045",
+  "ndl": "00370003",
+  "viaf": "70306291"
+ },
+ "a000248": {
+  "name": "上司小剣",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person248.html",
+  "wikidata": "Q11358655",
+  "ndl": "00025573",
+  "viaf": "225819721"
+ },
+ "a000250": {
+  "name": "河上肇",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person250.html",
+  "wikidata": "Q1135505",
+  "ndl": "00029050",
+  "viaf": "22933447"
+ },
+ "a000525": {
+  "name": "木下尚江",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person525.html",
+  "wikidata": "Q552583",
+  "ndl": "00031462",
+  "viaf": "56846003"
+ },
+ "a001168": {
+  "name": "高村光太郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1168.html",
+  "wikidata": "Q1646239",
+  "ndl": "00078663",
+  "viaf": "66545620"
+ },
+ "a001799": {
+  "name": "中勘助",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1799.html",
+  "wikidata": "Q279987",
+  "ndl": "00050750",
+  "viaf": "46932452"
+ },
+ "a000026": {
+  "name": "中原中也",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person26.html",
+  "wikidata": "Q278215",
+  "ndl": "00051241",
+  "viaf": "92452732"
+ },
+ "a000289": {
+  "name": "浜尾四郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person289.html",
+  "wikidata": "Q10532392",
+  "ndl": "00006778",
+  "viaf": "186978721"
+ },
+ "a000997": {
+  "name": "北条民雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person997.html",
+  "wikidata": "Q1259446",
+  "ndl": "00013479",
+  "viaf": "18541679"
+ },
+ "a001520": {
+  "name": "柳宗悦",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1520.html",
+  "wikidata": "Q904161",
+  "ndl": "00095009",
+  "viaf": "12371632"
+ },
+ "a002153": {
+  "name": "渡辺千吉郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person2153.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000900": {
+  "name": "橋本五郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person900.html",
+  "wikidata": "Q11543821",
+  "ndl": "00417634",
+  "viaf": "96832793"
+ },
+ "a001693": {
+  "name": "山之口貘",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1693.html",
+  "wikidata": "Q11466243",
+  "ndl": "00094052",
+  "viaf": "35917325"
+ },
+ "n1173740": {
+  "name": "秋守常太郎",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n949295": {
+  "name": "大谷繞石",
+  "aozora": null,
+  "wikidata": "Q51166631",
+  "ndl": "00063218",
+  "viaf": "51306231"
+ },
+ "n1905213": {
+  "name": "札幌逓信局",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n962902": {
+  "name": "佐藤春夫",
+  "aozora": null,
+  "wikidata": "Q2226953",
+  "ndl": "00067911",
+  "viaf": "2515972"
+ },
+ "n982580": {
+  "name": "安倍季雄",
+  "aozora": null,
+  "wikidata": "Q20038501",
+  "ndl": "00000241",
+  "viaf": "1553074"
+ },
+ "n1133939": {
+  "name": "川端克二",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n1019836": {
+  "name": "三浦藤作",
+  "aozora": null,
+  "wikidata": "Q15304320",
+  "ndl": null,
+  "viaf": null
+ },
+ "n1129876": {
+  "name": "林若樹",
+  "aozora": null,
+  "wikidata": "Q11533293",
+  "ndl": "00136936",
+  "viaf": "75237725"
+ },
+ "n1130128": {
+  "name": "益田甫",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n1143662": {
+  "name": "嘉村礒多",
+  "aozora": null,
+  "wikidata": "Q1723404",
+  "ndl": "00201456",
+  "viaf": "10645393"
+ },
+ "n886240": {
+  "name": "巌谷小波",
+  "aozora": null,
+  "wikidata": "Q19366455",
+  "ndl": null,
+  "viaf": "87475984"
+ },
+ "n921198": {
+  "name": "藤井伯民",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n915496": {
+  "name": "吉田常夏",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "n885988": {
+  "name": "大平規",
+  "aozora": null,
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ }
+}

@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00440 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000156/card49181.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "Ｈ町へ、朝暗いうちに、表をゴトゴトいわせて出掛けて行った。自分達は荷馬車の上に乗った。提灯を車の側にさした。声のいい女は流行歌をうたった。Ｈ町へつくと丁度夜が明けかける。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:placeText "石狩平野（Ｓ村からＨ町への道）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "収穫が終ると・秋" ;
+  sora:note "収穫後から冬の前までの習慣。H00441と同じ場面なのでまとめた" ;
+  geo:lat "43.17"^^xsd:decimal ;
+  geo:long "141.32"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000156/card49181.html> a schema:Book ; schema:name "不在地主"@ja ; schema:author p:a000156 ; sora:translated false ; sora:baseText "日本プロレタリア文学集・26　小林多喜二集（一）（新日本出版社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "富田倫生"@ja .
+p:a000156 a schema:Person ; schema:name "小林多喜二"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person156.html> ; schema:sameAs <http://www.wikidata.org/entity/Q405234>, <http://id.ndl.go.jp/auth/ndlna/00033487>, <http://viaf.org/viaf/51848570> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

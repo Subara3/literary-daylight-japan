@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00463 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000082/card1306.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "もう八時頃であろうかと思われましたが、英国の夏の日はなかなか暮れ切りません。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "20:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "1919-05" ;
+  sora:date "1919-05"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "ストラットフォード・アポン・エイヴォン" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:seasonWord "夏" ;
+  sora:note "A00470の再録" ;
+  geo:lat "52.19"^^xsd:decimal ;
+  geo:long "-1.71"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q189288> .
+<https://www.aozora.gr.jp/cards/000082/card1306.html> a schema:Book ; schema:name "綺堂むかし語り"@ja ; schema:author p:a000082 ; sora:translated false ; sora:baseText "綺堂むかし語り（光文社時代小説文庫、光文社）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000082 a schema:Person ; schema:name "岡本綺堂"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person82.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2743605>, <http://id.ndl.go.jp/auth/ndlna/00059699>, <http://viaf.org/viaf/19734520> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

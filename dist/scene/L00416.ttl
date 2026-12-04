@@ -1,0 +1,32 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00416 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000195/card43777.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "この頃になると電気が消えてしまひまして、東の小窓を通して見える島の連山が、朝日の昇る準備を始めて居ります。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "06:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "小豆島・南郷庵" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:seasonWord "晩秋" ;
+  sora:note "電燈は前の文に「毎朝六時頃迄は灯つて居ります」とある。A00626 の五時頃の続き" ;
+  geo:lat "34.48"^^xsd:decimal ;
+  geo:long "134.2"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q2166413> .
+<https://www.aozora.gr.jp/cards/000195/card43777.html> a schema:Book ; schema:name "入庵雑記"@ja ; schema:author p:a000195 ; sora:translated false ; sora:baseText "尾崎放哉全集　増補改訂版（彌生書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "高柳典子"@ja .
+p:a000195 a schema:Person ; schema:name "尾崎放哉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person195.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1401212>, <http://id.ndl.go.jp/auth/ndlna/00064061>, <http://viaf.org/viaf/17273119> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

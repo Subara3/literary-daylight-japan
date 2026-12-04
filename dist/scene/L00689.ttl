@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00689 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000106/card49617.html> ;
+  sora:kind "月と空" ;
+  sora:quote "日が暮れた、淡い銀と紫――蒸し暑い六月の空に暮れのこる棕梠の花の悩ましさ。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "06" ;
+  sora:date "--06"^^xsd:gMonth ;
+  sora:placeText "東京物理学校裏（東京）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "04:25:00"^^xsd:time ;
+  sora:monthSunriseMax "04:28:00"^^xsd:time ;
+  sora:monthSunsetMin "18:51:00"^^xsd:time ;
+  sora:monthSunsetMax "19:01:00"^^xsd:time ;
+  sora:seasonWord "六月" ;
+  sora:note "詩「物理学校裏」" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000106/card49617.html> a schema:Book ; schema:name "東京景物詩及其他"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "白秋全集　3（岩波書店）"@ja ; sora:inputBy "飛鷹美緒"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a000106 a schema:Person ; schema:name "北原白秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person106.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1066026>, <http://id.ndl.go.jp/auth/ndlna/00032140>, <http://viaf.org/viaf/17342486> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

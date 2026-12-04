@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A02136 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001620/card54014.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "午前四時半東の空　白む発電所の煙突"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "04:30:00"^^xsd:time ;
+  sora:placeText "炭山" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "場所なし" ;
+  sora:note "詩。同じ詩の午前三時は「未だ夜は明けぬ」" .
+<https://www.aozora.gr.jp/cards/001620/card54014.html> a schema:Book ; schema:name "夜明の集会"@ja ; schema:author p:a001620 ; sora:translated false ; sora:baseText "日本プロレタリア文学集・38　プロレタリア詩集（一）（新日本出版社）"@ja ; sora:inputBy "坂本真一"@ja ; sora:proofBy "雪森"@ja .
+p:a001620 a schema:Person ; schema:name "波立一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1620.html> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

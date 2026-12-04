@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01591 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000277/card59445.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "カンデルシュテークに戻ったのは五時過ぎで、帰りは一時間しかかからなかった。●アルペン・グリューン（エッシネンゼー）ヴェランダに出る。夕闇はもう渓を包んで"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:dateInText "1914-01" ;
+  sora:date "1914-01"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "カンデルシュテーク" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "07:56:00"^^xsd:time ;
+  sora:monthSunriseMax "08:13:00"^^xsd:time ;
+  sora:monthSunsetMin "16:52:00"^^xsd:time ;
+  sora:monthSunsetMax "17:30:00"^^xsd:time ;
+  sora:note "谷は夕闇、頂は薔薇色に輝く（アルペングリューン）。●の部分は図版の題" ;
+  geo:lat "46.49"^^xsd:decimal ;
+  geo:long "7.67"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q66218> .
+<https://www.aozora.gr.jp/cards/000277/card59445.html> a schema:Book ; schema:name "スウィス日記"@ja ; schema:author p:a000277 ; sora:translated false ; sora:baseText "スウィス日記（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a000277 a schema:Person ; schema:name "辻村伊助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person277.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11638256>, <http://id.ndl.go.jp/auth/ndlna/00087408>, <http://viaf.org/viaf/256129784> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

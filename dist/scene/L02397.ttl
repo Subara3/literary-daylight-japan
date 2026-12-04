@@ -1,0 +1,25 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02397 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000075/card4250.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "十一月頃の薄暗い天気の日に、十一時頃になっても光線が足りない時なんぞは、どんなにか気を揉んだものだ。悪くすると一日明るくならずにしまうのだからな。"@ja ;
+  sora:dateInText "11" ;
+  sora:date "--11"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "翻訳。画家のせりふ。十一時頃でも光線が足りないという。春の朝の光とくらべている" .
+<https://www.aozora.gr.jp/cards/000075/card4250.html> a schema:Book ; schema:name "家常茶飯　附・現代思想"@ja ; schema:author p:a000075 ; sora:translated true ; schema:translator "森鴎外・森林太郎"@ja ; sora:baseText "森鴎外全集12（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "鈴木修一"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000075 a schema:Person ; schema:name "リルケライネル・マリア"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person75.html> ; schema:sameAs <http://www.wikidata.org/entity/Q76483>, <http://id.ndl.go.jp/auth/ndlna/00454239>, <http://viaf.org/viaf/46897170> .

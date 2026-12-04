@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02343 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001341/card54370.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "薄暮所用の途次車にて土手三番町を過ぐ。市ヶ谷の高台を望み見たる夕陽の景甚佳なり。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "1919-12-19" ;
+  sora:date "1919-12-19"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "東京・土手三番町から市ヶ谷の高台" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:46:00"^^xsd:time ;
+  sora:sunset "16:31:00"^^xsd:time ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1919-12-19> .
+<https://www.aozora.gr.jp/cards/001341/card54370.html> a schema:Book ; schema:name "断腸亭日乗 04 断腸亭日記巻之三大正八年歳次己未"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "荷風全集　第二十一巻（岩波書店）"@ja ; sora:inputBy "米田"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a001341 a schema:Person ; schema:name "永井荷風"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1341.html> ; schema:sameAs <http://www.wikidata.org/entity/Q530588>, <http://id.ndl.go.jp/auth/ndlna/00049619>, <http://viaf.org/viaf/68933376> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01364 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000272/card4366.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "この頃のロンドンは午後の九時十時がまだ夕ぐれの色なのだ。そのうえ三時にはもうぼうっとした朝の気が雨といっしょに青っぽく漂いわたって"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "22:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "05" ;
+  sora:date "--05"^^xsd:gMonth ;
+  sora:placeText "ロンドン" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:seasonWord "五月" ;
+  sora:note "「九時十時」と幅がある。同じ引用に三時の薄明もある" ;
+  geo:lat "51.51"^^xsd:decimal ;
+  geo:long "-0.13"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q84> .
+<https://www.aozora.gr.jp/cards/000272/card4366.html> a schema:Book ; schema:name "踊る地平線 02　テムズに聴く"@ja ; schema:author p:a000272 ; sora:translated false ; sora:baseText "踊る地平線（上）（岩波文庫、岩波書店）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "米田進"@ja .
+p:a000272 a schema:Person ; schema:name "谷譲次"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person272.html> ; schema:sameAs <http://www.wikidata.org/entity/Q142444>, <http://id.ndl.go.jp/auth/ndlna/00007907>, <http://viaf.org/viaf/43280890> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

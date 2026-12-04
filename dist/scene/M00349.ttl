@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00349 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001779/card57107.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "まだうすぐらい木のしげみの中ですから、幽霊のように、青く光っているのが、よくわかるのです。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:note "少し前に「わたしは毎朝、五時におきて、庭を散歩する」とある" .
+<https://www.aozora.gr.jp/cards/001779/card57107.html> a schema:Book ; schema:name "超人ニコラ"@ja ; schema:author p:a001779 ; sora:translated false ; sora:baseText "超人ニコラ／大金塊（江戸川乱歩推理文庫、講談社）"@ja ; sora:inputBy "sogo"@ja ; sora:proofBy "茅宮君子"@ja .
+p:a001779 a schema:Person ; schema:name "江戸川乱歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1779.html> ; schema:sameAs <http://www.wikidata.org/entity/Q347412>, <http://id.ndl.go.jp/auth/ndlna/00005076>, <http://viaf.org/viaf/76350116> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

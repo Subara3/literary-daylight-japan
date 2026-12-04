@@ -1,0 +1,36 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02207 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000885/card2557.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "今、一千九百十九年の最初の太陽が昇る。美くしいパステルの粉絵具に似た、浅緑と淡黄と菫いろとの透きとほりつつ降り注ぐ静かなる暁の光の中"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "1919-01-01" ;
+  sora:date "1919-01-01"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "富士山" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:54:00"^^xsd:time ;
+  sora:sunset "16:43:00"^^xsd:time ;
+  sora:weakReason "想像の景色の可能性" ;
+  sora:seasonWord "元朝" ;
+  sora:note "詩「元朝の富士」。富士をどこから見ているかは書かれていない。前年に書いた想像の可能性もある" ;
+  geo:lat "35.361"^^xsd:decimal ;
+  geo:long "138.727"^^xsd:decimal ;
+  sora:radiusKm "1"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q39231> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1919-01-01> .
+<https://www.aozora.gr.jp/cards/000885/card2557.html> a schema:Book ; schema:name "晶子詩篇全集"@ja ; schema:author p:a000885 ; sora:translated false ; sora:baseText "晶子詩篇全集（実業之日本社）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "kazuishi"@ja .
+p:a000885 a schema:Person ; schema:name "与謝野晶子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person885.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464104>, <http://id.ndl.go.jp/auth/ndlna/00096690>, <http://viaf.org/viaf/9966123> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

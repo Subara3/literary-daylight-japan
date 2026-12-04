@@ -1,0 +1,5 @@
+SELECT ?name ?p ?ndl ?viaf ?b ?d ?desc WHERE {
+ VALUES ?name {"渡久山水鳴"@ja "沼井鉄太郎"@ja "波立一"@ja "山本笑月"@ja "吉本明光"@ja "広海大治"@ja "桜間中庸"@ja "鈴木鼓村"@ja "渡辺千吉郎"@ja "秋守常太郎"@ja "大谷繞石"@ja "久保田万太郎"@ja "佐藤春夫"@ja "佐藤紅緑"@ja "安倍季雄"@ja "島木健作"@ja "川端克二"@ja "三浦藤作"@ja "室生犀星"@ja "林若樹"@ja "益田甫"@ja "永井荷風"@ja "嘉村礒多"@ja "大谷正信"@ja "巌谷小波"@ja "泉鏡花"@ja "藤井伯民"@ja "吉田常夏"@ja "大平規"@ja "吉田絃二郎"@ja}
+ ?p rdfs:label ?name ; wdt:P31 wd:Q5 .
+ OPTIONAL{?p wdt:P349 ?ndl} OPTIONAL{?p wdt:P214 ?viaf} OPTIONAL{?p wdt:P569 ?b} OPTIONAL{?p wdt:P570 ?d}
+ OPTIONAL{?p schema:description ?desc FILTER(LANG(?desc)="ja")} }

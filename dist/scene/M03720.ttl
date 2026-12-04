@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03720 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000320/card2168.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "汽船に乗つたのは翌日の午前一時であつた。英国の海峡は珍らしい凪の中に渡つたが、海の夜風が寒いので三等客の僕等は甲板の上で慄へて居た。一時間の後ドオヷアに着いて海峡の夜明の雲の赤く染つた下で"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "01:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:dateInText "06-24" ;
+  sora:date "1912-06-24"^^xsd:date ;
+  sora:yearBasis "作品の離れた所に同じ年の語がある" ;
+  sora:placeText "英仏海峡（カレーからドーバー）" ;
+  sora:placeBasis "明記" ;
+  sora:note "日付は文末の記入。晶子の文では乗船が六月の二十三日" ;
+  geo:lat "51.05"^^xsd:decimal ;
+  geo:long "1.5"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1912-06-24> .
+<https://www.aozora.gr.jp/cards/000320/card2168.html> a schema:Book ; schema:name "巴里より"@ja ; schema:author p:a000320 ; sora:translated false ; sora:baseText "巴里より（金尾文淵堂）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000320 a schema:Person ; schema:name "与謝野寛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person320.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1206405>, <http://id.ndl.go.jp/auth/ndlna/00200033>, <http://viaf.org/viaf/262980380> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

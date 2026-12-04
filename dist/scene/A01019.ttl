@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01019 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001095/card43178.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "今日の火事は夕方五時、まだ明るい時だ。海に面した埋立地で、交通至便の繁華街に接している。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:dateInText "04-13" ;
+  sora:date "--04-13"^^xsd:gMonthDay ;
+  sora:placeText "熱海" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:17:00"^^xsd:time ;
+  sora:sunset "18:14:00"^^xsd:time ;
+  sora:sunAltitude "14.1"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "熱海大火（史実では1950年）。A01018と同じ日" ;
+  geo:lat "35.1"^^xsd:decimal ;
+  geo:long "139.07"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q653364> .
+<https://www.aozora.gr.jp/cards/001095/card43178.html> a schema:Book ; schema:name "安吾巷談 07 熱海復興"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　08（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "宮元淳一"@ja .
+p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

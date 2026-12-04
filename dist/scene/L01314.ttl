@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01314 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card46610.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "狭き谷の麦圃に沿ひ、北行良久しく、西日まばしく馬影斜に落つる頃、路の左に聳え起る一千尺ばかりの山を見る。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "06-04" ;
+  sora:date "1906-06-04"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "ゲリジム山（ナブルス）" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "パレスタイン六月の日" ;
+  sora:note "年は蘆花の明治39年の巡礼旅行による" ;
+  geo:lat "32.2"^^xsd:decimal ;
+  geo:long "35.27"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q214178> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1906-06-04> .
+<https://www.aozora.gr.jp/cards/000280/card46610.html> a schema:Book ; schema:name "馬上三日の記 エルサレムよりナザレへ"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "日本の名随筆　別巻21　巡礼（作品社）"@ja ; sora:inputBy "斎藤由布子"@ja ; sora:proofBy "noriko saito"@ja .
+p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

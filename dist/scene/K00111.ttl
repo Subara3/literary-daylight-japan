@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:K00111 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001179/card52018.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "夜あけ前の四時ごろ、空にはお星さまが、きらきらと氷のようにかがやいています。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "03" ;
+  sora:date "--03"^^xsd:gMonth ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "春三月" ;
+  sora:note "峠の道。場所の名はない" .
+<https://www.aozora.gr.jp/cards/001179/card52018.html> a schema:Book ; schema:name "峠"@ja ; schema:author p:a001179 ; sora:translated false ; sora:baseText "信州・こども文学館　第5巻　語り残したおくり物　あしたへの橋（郷土出版社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "sogo"@ja .
+p:a001179 a schema:Person ; schema:name "土田耕平"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1179.html> ; schema:sameAs <http://www.wikidata.org/entity/Q17215843>, <http://id.ndl.go.jp/auth/ndlna/00086861>, <http://viaf.org/viaf/67898360> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

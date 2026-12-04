@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01093 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001082/card42289.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "まだ暮れきらない薄明りの空に明るくなりまた暗くなりしていた。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:placeText "東京・銀座、新橋" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "初夏" ;
+  sora:note "広告燈がつき始める頃。題名は「六月」" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001082/card42289.html> a schema:Book ; schema:name "六月"@ja ; schema:author p:a001082 ; sora:translated false ; sora:baseText "日本の文学　78　名作集（二）（中央公論社）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "林幸雄"@ja .
+p:a001082 a schema:Person ; schema:name "相馬泰三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1082.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11582514>, <http://id.ndl.go.jp/auth/ndlna/00389920>, <http://viaf.org/viaf/260220074> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

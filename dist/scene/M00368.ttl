@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00368 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001908/card58142.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "夕日があたつてゐる芥川の家に立寄ると、先客に下島がゐた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "07-22" ;
+  sora:date "1927-07-22"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
+  sora:placeText "田端（東京）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:41:00"^^xsd:time ;
+  sora:sunset "18:55:00"^^xsd:time ;
+  sora:note "芥川龍之介の死の二日前。年は昭和二年の話とあることから" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-07-22> .
+<https://www.aozora.gr.jp/cards/001908/card58142.html> a schema:Book ; schema:name "二つの絵 芥川竜之介の回想"@ja ; schema:author p:a001908 ; sora:translated false ; sora:baseText "二つの絵　芥川龍之介の囘想（中央公論社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a001908 a schema:Person ; schema:name "小穴隆一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1908.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11463305>, <http://id.ndl.go.jp/auth/ndlna/00057093>, <http://viaf.org/viaf/254354860> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

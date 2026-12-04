@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00786 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001404/card49966.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "その翌朝早く眼が覚めて窓の辺から外を眺めると、雪山の間から登りました旭日の光が大塔の金輪に映じて居る様は実に美しいです。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:date "1903-01-22"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "カトマンズ（迦葉波仏陀の塔）" ;
+  sora:placeBasis "前後の文" ;
+  sora:note "二十一日にマルクーを出てその日カトマンズ着、その翌朝なので22日。一月十日にカルカッタを発っており明治36年1月と推定" ;
+  geo:lat "27.71"^^xsd:decimal ;
+  geo:long "85.31"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q3037> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1903-01-22> .
+<https://www.aozora.gr.jp/cards/001404/card49966.html> a schema:Book ; schema:name "チベット旅行記"@ja ; schema:author p:a001404 ; sora:translated false ; sora:baseText "チベット旅行記（一）（講談社学術文庫、講談社）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "仙酔ゑびす"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q60996671> .
+p:a001404 a schema:Person ; schema:name "河口慧海"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1404.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2645886>, <http://id.ndl.go.jp/auth/ndlna/00028708>, <http://viaf.org/viaf/14834593> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

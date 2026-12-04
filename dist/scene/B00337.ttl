@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00337 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001310/card55509.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "夏は事実においてもっとも日が永いことは前条にのべましたが同時に夜はもっとも短くって、朝の四時頃にはもう白みかけます。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "夏" ;
+  sora:note "一般論。S00205と同文" .
+<https://www.aozora.gr.jp/cards/001310/card55509.html> a schema:Book ; schema:name "俳句とはどんなものか"@ja ; schema:author p:a001310 ; sora:translated false ; sora:baseText "俳句とはどんなものか（角川文庫、角川学芸出版）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001310 a schema:Person ; schema:name "高浜虚子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1310.html> ; schema:sameAs <http://www.wikidata.org/entity/Q743767>, <http://id.ndl.go.jp/auth/ndlna/00077492>, <http://viaf.org/viaf/7506575> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

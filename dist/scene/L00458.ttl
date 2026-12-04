@@ -1,0 +1,22 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00458 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000933/card58286.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "つまりこの季節に当っては、日が正東から出て正西に入る。"@ja ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "春分・秋分" ;
+  sora:note "彼岸の太陽の方角の説明" .
+<https://www.aozora.gr.jp/cards/000933/card58286.html> a schema:Book ; schema:name "雛祭りとお彼岸"@ja ; schema:author p:a000933 ; sora:translated false ; sora:baseText "仏教の名随筆　2（国書刊行会）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "noriko saito"@ja .
+p:a000933 a schema:Person ; schema:name "折口信夫"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person933.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3482286>, <http://id.ndl.go.jp/auth/ndlna/00062213>, <http://viaf.org/viaf/2622387> .

@@ -1,0 +1,36 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03725 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000320/card43481.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "折抦夕日が城壁の一方を照してゐたので城に近づいたことを知つたが"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "15:30:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:dateInText "05-25" ;
+  sora:date "1928-05-25"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "洮南" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "標準時不明" ;
+  sora:seasonWord "五月の末" ;
+  sora:note "「三時三十分に今日の目的地の洮南へ著いた」の直前の車窓。五月の三時半なのに夕日と呼ぶ。同じ旅の別の場面では五時にまだ日が高い。1928年の旅" ;
+  geo:lat "45.33"^^xsd:decimal ;
+  geo:long "122.78"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1004248> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1928-05-25> .
+<https://www.aozora.gr.jp/cards/000320/card43481.html> a schema:Book ; schema:name "満蒙遊記 附　満蒙の歌"@ja ; schema:author p:a000320 ; sora:translated false ; sora:baseText "満蒙遊記（大阪屋號書店）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "大野裕"@ja .
+p:a000320 a schema:Person ; schema:name "与謝野寛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person320.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1206405>, <http://id.ndl.go.jp/auth/ndlna/00200033>, <http://viaf.org/viaf/262980380> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

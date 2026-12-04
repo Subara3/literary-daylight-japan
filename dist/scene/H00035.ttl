@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00035 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000025/card204.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "昆布岳の斜面に小さく集った雲の塊を眼がけて日は沈みかかっていた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "マッカリヌプリ（羊蹄山）麓の草原" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "八合目まで雪、晩秋" ;
+  sora:note "日の沈む方角に昆布岳" ;
+  geo:lat "42.83"^^xsd:decimal ;
+  geo:long "140.81"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q713619> .
+<https://www.aozora.gr.jp/cards/000025/card204.html> a schema:Book ; schema:name "カインの末裔"@ja ; schema:author p:a000025 ; sora:translated false ; sora:baseText "カインの末裔　クララの出家（岩波文庫、岩波書店）"@ja ; sora:inputBy "鈴木厚司"@ja ; sora:proofBy "地田尚"@ja .
+p:a000025 a schema:Person ; schema:name "有島武郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person25.html> ; schema:sameAs <http://www.wikidata.org/entity/Q577180>, <http://id.ndl.go.jp/auth/ndlna/00003269>, <http://viaf.org/viaf/44423914> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01974 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000146/card44914.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "東々北向だから、まともに太陽が昇る（この頃は右に偏っているが）"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "12-15" ;
+  sora:date "1939-12-15"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "松山（御幸寺境内の庵）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "07:06:00"^^xsd:time ;
+  sora:sunset "17:02:00"^^xsd:time ;
+  sora:note "年は巻の年代から1939年と補った。日の出の方角が冬は南へ寄ることを家の向きから書いている" ;
+  geo:lat "33.85"^^xsd:decimal ;
+  geo:long "132.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q200022> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-12-15> .
+<https://www.aozora.gr.jp/cards/000146/card44914.html> a schema:Book ; schema:name "四国遍路日記"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "人生遍路（日本図書センター）"@ja ; sora:inputBy "さくらんぼ"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

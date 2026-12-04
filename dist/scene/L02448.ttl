@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02448 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001395/card51364.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "当日にはインカを初め全民衆が未明から広場に集まって日の出を迎える。最初の光が差した瞬間に群集は感謝の叫びを挙げ、歓喜の歌を唱う。その合唱の間に太陽は静々と昇ってくる。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:placeText "クスコ（本文は「首府」）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "夏至祭" ;
+  sora:note "インカの祭の一般的な説明。南半球なので夏至がどちらの至かは本文で決まらない" ;
+  geo:lat "-13.52"^^xsd:decimal ;
+  geo:long "-71.97"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q5582862> .
+<https://www.aozora.gr.jp/cards/001395/card51364.html> a schema:Book ; schema:name "鎖国 日本の悲劇"@ja ; schema:author p:a001395 ; sora:translated false ; sora:baseText "鎖国（筑摩叢書、筑摩書房）"@ja ; sora:inputBy "冬木立"@ja ; sora:proofBy "小澤晃"@ja .
+p:a001395 a schema:Person ; schema:name "和辻哲郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1395.html> ; schema:sameAs <http://www.wikidata.org/entity/Q969266>, <http://id.ndl.go.jp/auth/ndlna/00091426>, <http://viaf.org/viaf/253482> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

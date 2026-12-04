@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01013 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000158/card1504.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "三人は互いに雀躍して、本所方面の初冬らしい空に登る太陽を迎えた。紅くはあるが、そうまぶしく輝かない。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:placeText "江戸・両国橋" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "旧暦十月・初冬" ;
+  sora:note "安政三年。木曾の谷の人が平地の日の出を初めて見る" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000158/card1504.html> a schema:Book ; schema:name "夜明け前 01 第一部上"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "夜明け前　第一部上（岩波文庫、岩波書店）"@ja ; sora:inputBy "菅野朋子、小林繁雄"@ja ; sora:proofBy "高橋真也"@ja .
+p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

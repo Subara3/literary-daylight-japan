@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01326 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000363/card42286.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "アリョーシャがカテリーナ・イワーノヴナの住まいへはいって行ったのはもう七時ごろで、薄暮の色がかなり濃くなっていた。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "スコトプリゴニエフスク（ロシア）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "場所なし" ;
+  sora:note "翻訳。架空の町" .
+<https://www.aozora.gr.jp/cards/000363/card42286.html> a schema:Book ; schema:name "カラマゾフの兄弟 01 上"@ja ; schema:author p:a000363 ; sora:translated true ; schema:translator "中山省三郎"@ja ; sora:baseText "カラマゾフの兄弟　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "高柳典子"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000363 a schema:Person ; schema:name "ドストエフスキーフィヨードル・ミハイロヴィチ"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person363.html> ; schema:sameAs <http://www.wikidata.org/entity/Q991>, <http://id.ndl.go.jp/auth/ndlna/00438157>, <http://viaf.org/viaf/104023256> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02111 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000042/card2442.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "絵の具箱を片付けるころには夕日が傾いて廃墟のみぎわの花すすきは黄金の色に染められた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "10-29" ;
+  sora:date "1921-10-29"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
+  sora:placeText "小台の渡し付近（東京）" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "05:59:00"^^xsd:time ;
+  sora:sunset "16:51:00"^^xsd:time ;
+  sora:seasonWord "秋" ;
+  sora:note "初出1922年1月と土曜の記述から1921年。旧字版M02105は見出しが十月十八日と拾われているが、この日の話" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1921-10-29> .
+<https://www.aozora.gr.jp/cards/000042/card2442.html> a schema:Book ; schema:name "写生紀行"@ja ; schema:author p:a000042 ; sora:translated false ; sora:baseText "寺田寅彦随筆集　第一巻（岩波文庫、岩波書店）"@ja ; sora:inputBy "（株）モモ"@ja ; sora:proofBy "かとうかおり"@ja .
+p:a000042 a schema:Person ; schema:name "寺田寅彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person42.html> ; schema:sameAs <http://www.wikidata.org/entity/Q895919>, <http://id.ndl.go.jp/auth/ndlna/00083550>, <http://viaf.org/viaf/76485138> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

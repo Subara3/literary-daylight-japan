@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01324 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000363/card46886.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "人氣のない往來はもう明るくなっていた。窓を開け放つと、彼は深々と息を吸いこみながら、ちょっとの間たたずんでいた。もう四時過ぎであった。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeText "ペテルブルグ" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "標準時不明" ;
+  sora:note "翻訳" ;
+  geo:lat "59.94"^^xsd:decimal ;
+  geo:long "30.31"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q656> .
+<https://www.aozora.gr.jp/cards/000363/card46886.html> a schema:Book ; schema:name "永遠の夫"@ja ; schema:author p:a000363 ; sora:translated true ; schema:translator "神西清"@ja ; sora:baseText "永遠の夫（岩波文庫、岩波書店）"@ja ; sora:inputBy "高柳典子"@ja ; sora:proofBy "Juki"@ja .
+p:a000363 a schema:Person ; schema:name "ドストエフスキーフィヨードル・ミハイロヴィチ"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person363.html> ; schema:sameAs <http://www.wikidata.org/entity/Q991>, <http://id.ndl.go.jp/auth/ndlna/00438157>, <http://viaf.org/viaf/104023256> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

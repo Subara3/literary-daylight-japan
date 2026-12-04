@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00762 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000248/card51231.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "日は西の山に沈んで、夕闇は早や南の森の中から湧き出しさうになつてゐる。鴉の群が山川を越えて啼き聲を立てながら、塒に歸つて行く。　先刻隱した懷中時計を取り出して見ると、六時を十分過ぎてゐる。"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:time "18:10:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "秋の夕風" ;
+  sora:note "関西の村。時計を見た時刻" .
+<https://www.aozora.gr.jp/cards/000248/card51231.html> a schema:Book ; schema:name "兵隊の宿"@ja ; schema:author p:a000248 ; sora:translated false ; sora:baseText "鱧の皮（岩波文庫、岩波書店）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "門田裕志"@ja .
+p:a000248 a schema:Person ; schema:name "上司小剣"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person248.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11358655>, <http://id.ndl.go.jp/auth/ndlna/00025573>, <http://viaf.org/viaf/225819721> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

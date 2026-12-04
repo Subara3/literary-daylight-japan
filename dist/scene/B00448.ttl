@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00448 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card1706.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "「おおもう五時じゃ、日が短いな。"@ja ;
+  sora:placeText "東京" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "秋" ;
+  sora:note "置き時計が五時を打つ。次の章が新嘗祭の頃。空そのものは書かれていない" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000280/card1706.html> a schema:Book ; schema:name "小説　不如帰"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "小説　不如帰（岩波文庫、岩波書店）"@ja ; sora:inputBy "鈴木伸吾"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .

@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00838 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001373/card57025.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "広河内の狭い上流の空は、薄紅から水浅黄に冴えて夜が明けた。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:dateInText "07-22" ;
+  sora:date "1922-07-22"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "広河内の谷（南アルプス）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:47:00"^^xsd:time ;
+  sora:sunset "19:01:00"^^xsd:time ;
+  sora:note "L00837の翌朝。年は文末の大正十一年七月" ;
+  geo:lat "35.63"^^xsd:decimal ;
+  geo:long "138.22"^^xsd:decimal ;
+  sora:radiusKm "8"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1922-07-22> .
+<https://www.aozora.gr.jp/cards/001373/card57025.html> a schema:Book ; schema:name "朝香宮殿下に侍して南アルプスの旅"@ja ; schema:author p:a001373 ; sora:translated false ; sora:baseText "山の憶い出　下 　（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "栗原晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a001373 a schema:Person ; schema:name "木暮理太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1373.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11518461>, <http://id.ndl.go.jp/auth/ndlna/00034053>, <http://viaf.org/viaf/36022518> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

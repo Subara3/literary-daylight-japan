@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A02536 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000183/card52755.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "一日晴　明方五時、時計は壊れてゐるが、空や影や光の具合で大概見当がつく"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "05-01" ;
+  sora:date "--05-01"^^xsd:gMonthDay ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "五月のはじめ（題）" ;
+  sora:note "壊れた時計の代わりに空で時刻を読む。このあと窓の明るみが仄か" .
+<https://www.aozora.gr.jp/cards/000183/card52755.html> a schema:Book ; schema:name "五月のはじめ"@ja ; schema:author p:a000183 ; sora:translated false ; sora:baseText "牧野信一全集第三巻（筑摩書房）"@ja ; sora:inputBy "宮元淳一"@ja ; sora:proofBy "門田裕志"@ja .
+p:a000183 a schema:Person ; schema:name "牧野信一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person183.html> ; schema:sameAs <http://www.wikidata.org/entity/Q597627>, <http://id.ndl.go.jp/auth/ndlna/00039835>, <http://viaf.org/viaf/54947532> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

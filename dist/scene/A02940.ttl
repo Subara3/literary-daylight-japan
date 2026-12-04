@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A02940 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001311/card47646.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "そろそろ五時半と言うとこかな。アンリ　だって、まだこんなに明るいぞ。ヴェルネ　天気が良いと、こうだ。これであと二十分として、おてんとさんが、ボタ山の向うに入ると、いきなりバタッと真暗になるやつだ。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "17:30:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "プチ・ワスム（ベルギーの炭坑地帯）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "標準時不明" ;
+  sora:note "日の入りは17:50頃という台詞。時計はなく見当の時刻。A02941も同じ場面" ;
+  geo:lat "50.4"^^xsd:decimal ;
+  geo:long "3.85"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001311/card47646.html> a schema:Book ; schema:name "炎の人――ゴッホ小伝――"@ja ; schema:author p:a001311 ; sora:translated false ; sora:baseText "炎の人――ゴッホ小伝――（而立書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "伊藤時也"@ja .
+p:a001311 a schema:Person ; schema:name "三好十郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11354863>, <http://id.ndl.go.jp/auth/ndlna/00045875>, <http://viaf.org/viaf/225819142> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

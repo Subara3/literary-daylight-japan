@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00912 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001774/card56172.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "午前四時の　うすら明りのなかで茅蜩が眼ざめる"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "茅蜩" ;
+  sora:note "詩" .
+<https://www.aozora.gr.jp/cards/001774/card56172.html> a schema:Book ; schema:name "独楽"@ja ; schema:author p:a001774 ; sora:translated false ; sora:baseText "高祖保詩集（現代詩文庫、思潮社）"@ja ; sora:inputBy "浜野智"@ja ; sora:proofBy "八巻美恵"@ja .
+p:a001774 a schema:Person ; schema:name "高祖保"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1774.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11672657>, <http://id.ndl.go.jp/auth/ndlna/00183641>, <http://viaf.org/viaf/7235852> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

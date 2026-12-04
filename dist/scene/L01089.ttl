@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01089 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000617/card48569.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "未だ暮れ無い光の中に燈が柔くついた長い夜の來る知らせを齎らして"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeBasis "不明" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬（同じ詩に「荒い冬の日」）" ;
+  sora:note "詩。走る電車の窓から。場所は次の詩が本郷通りだがこの詩では書かれない" .
+<https://www.aozora.gr.jp/cards/000617/card48569.html> a schema:Book ; schema:name "自分は見た"@ja ; schema:author p:a000617 ; sora:translated false ; sora:baseText "日本現代文學全集　54　千家元麿・山村暮鳥・佐藤惣之助・福士幸次郎・堀口大學集（講談社）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000617 a schema:Person ; schema:name "千家元麿"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person617.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3325265>, <http://id.ndl.go.jp/auth/ndlna/00069889>, <http://viaf.org/viaf/25944005> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

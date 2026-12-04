@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02802 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001488/card56224.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "すると、日が落ちて、すこし表が暗くなって来たころ、にわかに、美粧院の前が騒然として来た。"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:dateInText "06-18" ;
+  sora:date "1931-06-18"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "若松" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "05:06:00"^^xsd:time ;
+  sora:sunset "19:30:00"^^xsd:time ;
+  sora:note "午後五時からの座談会を中止したあと。昭和五年が暮れた後の章なので昭和6年と推定" ;
+  geo:lat "33.9"^^xsd:decimal ;
+  geo:long "130.81"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q858184> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1931-06-18> .
+<https://www.aozora.gr.jp/cards/001488/card56224.html> a schema:Book ; schema:name "花と龍"@ja ; schema:author p:a001488 ; sora:translated false ; sora:baseText "花と龍（下）（岩波現代文庫、岩波書店）"@ja ; sora:inputBy "Juki、kompass"@ja ; sora:proofBy "りゅうぞう"@ja .
+p:a001488 a schema:Person ; schema:name "火野葦平"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1488.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1440732>, <http://id.ndl.go.jp/auth/ndlna/00010493>, <http://viaf.org/viaf/95188974> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

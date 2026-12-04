@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00943 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000525/card43241.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "保福寺峠を下り行くに、日漸く暮れて、鳥の声寂し。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "02-05" ;
+  sora:date "1898-02-05"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "保福寺峠（長野）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:47:00"^^xsd:time ;
+  sora:sunset "17:17:00"^^xsd:time ;
+  sora:seasonWord "立春のすぐ後" ;
+  sora:note "年は前の「明治三十一年元旦」から" ;
+  geo:lat "36.27"^^xsd:decimal ;
+  geo:long "138.07"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11385877> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1898-02-05> .
+<https://www.aozora.gr.jp/cards/000525/card43241.html> a schema:Book ; schema:name "鉄窓の歌"@ja ; schema:author p:a000525 ; sora:translated false ; sora:baseText "近代日本思想大系10　木下尚江集（筑摩書房）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000525 a schema:Person ; schema:name "木下尚江"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person525.html> ; schema:sameAs <http://www.wikidata.org/entity/Q552583>, <http://id.ndl.go.jp/auth/ndlna/00031462>, <http://viaf.org/viaf/56846003> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

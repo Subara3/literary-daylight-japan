@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00410 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000237/card50026.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "午前四時、路と分れて、路なき甲子山を攀ぢむとす。『待て暫し、こゝにても旭日の上るを見るを得む』とて、火を焚いて休息す。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "甲子山" ;
+  sora:placeBasis "明記" ;
+  sora:note "このあと空が白む。A00411と対になる" ;
+  geo:lat "37.19"^^xsd:decimal ;
+  geo:long "139.97"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000237/card50026.html> a schema:Book ; schema:name "阿武隈川水源の仙境"@ja ; schema:author p:a000237 ; sora:translated false ; sora:baseText "桂月全集　第二卷　紀行一（興文社内桂月全集刊行會）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "雪森"@ja .
+p:a000237 a schema:Person ; schema:name "大町桂月"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person237.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11437999>, <http://id.ndl.go.jp/auth/ndlna/00061092>, <http://viaf.org/viaf/23464856> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00427 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000040/card46299.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "暮れにくい夏の日もいつか暮れて行き、落日の最後の明りが西の空に沈んでしまうと、夜がするすると落ちて来た。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "1945-08" ;
+  sora:date "1945-08"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "夏" ;
+  sora:note "舞台は○○県の○○海岸と伏せてある" .
+<https://www.aozora.gr.jp/cards/000040/card46299.html> a schema:Book ; schema:name "昨日・今日・明日"@ja ; schema:author p:a000040 ; sora:translated false ; sora:baseText "定本織田作之助全集　第五巻（文泉堂出版）"@ja ; sora:inputBy "桃沢まり"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a000040 a schema:Person ; schema:name "織田作之助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person40.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2856394>, <http://id.ndl.go.jp/auth/ndlna/00057386>, <http://viaf.org/viaf/46932651> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

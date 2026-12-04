@@ -4,8 +4,10 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from places import find
 R = pathlib.Path(__file__).resolve().parent.parent
-# 空の言葉→太陽中心の高さの幅（度）。この区切りは自分で決めた仮の値
-ALT = dict(sunrise=(-1.5, 1), sunset=(-1.5, 1.5), sun_low=(-.9, 15), sun_up=(-.9, 90), dawn_begin=(-18, -4), getting_light=(-12, 0), light=(-7, 90), getting_dark=(-8, 5), dusk=(-12, 1), dark=(-90, -4))
+# 空の言葉→太陽中心の高さの幅（度）。区切りは薄明の定義に合わせ、境目の前後に2度（時刻にして10分ほど）の余裕を足した
+#   -0.833 日の出・日の入り（太陽の上のふちが地平線、大気差こみ）／-6 市民薄明／-12 航海薄明／-18 天文薄明
+DEF = dict(sunrise=(-.833, -.833), sunset=(-.833, -.833), sun_low=(-.833, 15), sun_up=(-.833, 90), dawn_begin=(-18, -6), getting_light=(-12, 0), light=(-6, 90), getting_dark=(-12, 6), dusk=(-12, 0), dark=(-90, -6))
+ALT = {k: (max(-90, round(a-2, 1)), min(90, round(b+2, 1))) for k, (a, b) in DEF.items()}
 # 本文に無い年を、担当の読みや初出から補ったもの。dateには混ぜず year_inferred に出す
 YEAR = {'A02801': (1929, '翌日に時計を戻す記述'), 'A03164': (1912, '滞在年'), 'A01045': (1949, '名人戦の対局'), 'A01048': (1948, '後楽園の対局か興行。担当の推定')}
 HIGH = {'A00737': 3776}  # 見晴らしのよい高い場所（m）。地平線の下がりを足す
@@ -17,7 +19,7 @@ def alt(y, m, d, minute, lat, lon, off):
     return math.degrees(math.asin(math.sin(L)*math.sin(dc)+math.cos(L)*math.cos(dc)*math.cos(ha)))
 FZ = {'ちょうど': (5, 5), '頃': (20, 20), '過ぎ': (0, 30), '前': (30, 0), '以降': (0, 90), '以前': (90, 0)}
 def off(zone, y, m, d, lon=None):
-    if zone == 'Asia/Tokyo' and y < 1888 and lon is not None: return lon/15  # 標準時の前は地方平均時
+    if zone == 'LMT' or (zone == 'Asia/Tokyo' and y < 1888 and lon is not None): return lon/15  # 標準時の前は地方平均時
     return ZoneInfo(zone).utcoffset(D.datetime(y, m, d, 12)).total_seconds()/3600
 def fits(r, p, y, m, d):
     h, mi = map(int, r['time'].split(':')); t = h*60+mi; a, b = FZ.get(r['fuzz'], (15, 15)); lo, hi = ALT[r['sky']]; dip = .0321*math.sqrt(r.get('height', 0)); lo -= dip if lo > -90 else 0
@@ -27,6 +29,8 @@ S = json.loads((R/'data/scenes.json').read_text(encoding='utf-8')); C = collecti
 for r in [r for r in S if r['time2']]: S.append(dict(r, id=r['id']+'-2', type='clock', time2=None, **{'fuzz': None, **r['time2']}))
 for r in S:
     p = find(r['place']); r['geo'] = p
+    ky = re.match(r'(\d{4})-', r['date_fixed'] or '')
+    if p and not p['zone'] and ky and int(ky[1]) < 1888: p = dict(p, zone='LMT'); r['geo'] = p  # 標準時のない時代は、どこでも地方平均時
     if r['id'] in YEAR: r['year_inferred'], r['year_why'] = YEAR[r['id']]
     r['height'] = HIGH.get(r['id'], 0)
     if r['place'] and not p: miss[r['place']] += 1

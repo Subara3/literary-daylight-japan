@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00862 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001059/card5072.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "Riedlingen 駅に六時半に着いた。太陽は向うの丘に傾いて、美しく晴れた空にその太陽の光が銀粉をまいたようにさしていた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "18:30:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:dateInText "1924-04-18" ;
+  sora:date "1924-04-18"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "リートリンゲン（ドイツ）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:28:00"^^xsd:time ;
+  sora:sunset "19:17:00"^^xsd:time ;
+  sora:sunAltitude "6.7"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "このあと汽車の窓から落日、続いて満月が出る。朝に民顕を発った四月十八日（聖金曜日）の午後と読んだ" ;
+  geo:lat "48.15"^^xsd:decimal ;
+  geo:long "9.47"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1924-04-18> .
+<https://www.aozora.gr.jp/cards/001059/card5072.html> a schema:Book ; schema:name "ドナウ源流行"@ja ; schema:author p:a001059 ; sora:translated false ; sora:baseText "日本の名随筆15　旅（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001059 a schema:Person ; schema:name "斎藤茂吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1059.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3319377>, <http://id.ndl.go.jp/auth/ndlna/00065154>, <http://viaf.org/viaf/49374303> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

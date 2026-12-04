@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02246 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001341/card51302.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "五月二十日。晴。夕陽明媚。　五月廿一日。陰。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "1946-05-20" ;
+  sora:date "1946-05-20"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "千葉・市川" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "04:33:00"^^xsd:time ;
+  sora:sunset "18:41:00"^^xsd:time ;
+  geo:lat "35.72"^^xsd:decimal ;
+  geo:long "139.93"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q209785> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1946-05-20> .
+<https://www.aozora.gr.jp/cards/001341/card51302.html> a schema:Book ; schema:name "荷風戦後日歴　第一"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "葛飾こよみ（毎日新聞社）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "米田"@ja .
+p:a001341 a schema:Person ; schema:name "永井荷風"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1341.html> ; schema:sameAs <http://www.wikidata.org/entity/Q530588>, <http://id.ndl.go.jp/auth/ndlna/00049619>, <http://viaf.org/viaf/68933376> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

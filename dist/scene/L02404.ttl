@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02404 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001121/card42809.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "しかしこの規定は朝の五時から七時までは睡ってよかった。それは外にはもう日が昇って"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "フランス" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "標準時不明" ;
+  sora:note "翻訳。見張りが五時から七時まで眠ってよい理由" ;
+  geo:lat "46.5"^^xsd:decimal ;
+  geo:long "2.5"^^xsd:decimal ;
+  sora:radiusKm "500"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001121/card42809.html> a schema:Book ; schema:name "探偵小説アルセーヌ・ルパン"@ja ; schema:author p:a001121 ; sora:translated true ; schema:translator "婦人文化研究会"@ja ; sora:baseText "【婦人パンフレツト第八輯】アルセーヌ・ルパン（婦人文化研究會）"@ja ; sora:inputBy "京都大学電子テクスト研究会入力班"@ja ; sora:proofBy "京都大学電子テクスト研究会校正班"@ja .
+p:a001121 a schema:Person ; schema:name "ルブランモーリス"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1121.html> ; schema:sameAs <http://www.wikidata.org/entity/Q314993>, <http://id.ndl.go.jp/auth/ndlna/00447140>, <http://viaf.org/viaf/22144617> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

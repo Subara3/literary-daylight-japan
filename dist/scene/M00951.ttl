@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00951 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000120/card1392.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "朝から曇つて居た空の一面が破れて、夕日が其半面を現はした。白茶つぽい――砂の多い街道には日の反照がぎらぎらして"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "18:25:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:dateInText "08" ;
+  sora:date "--08"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "八月" ;
+  sora:note "直前に「六時二十五分の終列車が着いた」。海と大きな河のある町で、地名は書かれていない" .
+<https://www.aozora.gr.jp/cards/000120/card1392.html> a schema:Book ; schema:name "少年の死"@ja ; schema:author p:a000120 ; sora:translated false ; sora:baseText "現代日本文學全集　17　小山内薫　木下杢太郎　吉井勇集（筑摩書房）"@ja ; sora:inputBy "伊藤時也"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a000120 a schema:Person ; schema:name "木下杢太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person120.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1343550>, <http://id.ndl.go.jp/auth/ndlna/00031459>, <http://viaf.org/viaf/259908479> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

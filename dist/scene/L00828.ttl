@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00828 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000051/card43290.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "たゞ冬の日の暮れやすく彼方の峯に既没りて、梟の羽翥し初め、空やゝ暗くなりしばかりなり。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:placeText "讃岐・白峯" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬の日" ;
+  sora:note "西行が崇徳院の御陵を訪ねる話" ;
+  geo:lat "34.34"^^xsd:decimal ;
+  geo:long "133.93"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000051/card43290.html> a schema:Book ; schema:name "二日物語"@ja ; schema:author p:a000051 ; sora:translated false ; sora:baseText "日本現代文學全集　6　幸田露伴集（講談社）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a000051 a schema:Person ; schema:name "幸田露伴"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person51.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1038466>, <http://id.ndl.go.jp/auth/ndlna/00033734>, <http://viaf.org/viaf/24772924> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

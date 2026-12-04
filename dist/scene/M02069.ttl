@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02069 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000277/card59445.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "寂としてはや黄昏れる渓間に、棚びきそめた灰色の靄をゆるがせて、二千呎の深い底から瀬の音が響いて来た。ユンクフラウは斜めに、まだ入日を浴びて、シュネーホルン Schneehorn がカミソリのように光っている。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "1914-01" ;
+  sora:date "1914-01-23"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "ミュルレンからグリュッチへの道（スイス）" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "08:03:00"^^xsd:time ;
+  sora:sunset "17:17:00"^^xsd:time ;
+  sora:seasonWord "冬" ;
+  sora:note "谷が暮れても高い峰には入日が残る。ユンクフラウ登山の1914-01-25から、山小屋の前日、鉄道の日とたどって一月二十三日とした" ;
+  geo:lat "46.56"^^xsd:decimal ;
+  geo:long "7.89"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1914-01-23> .
+<https://www.aozora.gr.jp/cards/000277/card59445.html> a schema:Book ; schema:name "スウィス日記"@ja ; schema:author p:a000277 ; sora:translated false ; sora:baseText "スウィス日記（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a000277 a schema:Person ; schema:name "辻村伊助"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person277.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11638256>, <http://id.ndl.go.jp/auth/ndlna/00087408>, <http://viaf.org/viaf/256129784> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

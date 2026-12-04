@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00175 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000137/card51868.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "薄暗くなつては來るし、道路にはまた雨後の溢れ水が一杯だ。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:placeText "十勝・音調津の手前" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "樹木は半ば紅葉" ;
+  sora:note "H00174の続き。このあと暗夜を歩いて駅逓に着く" ;
+  geo:lat "42.2"^^xsd:decimal ;
+  geo:long "143.3"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1210489> .
+<https://www.aozora.gr.jp/cards/000137/card51868.html> a schema:Book ; schema:name "泡鳴五部作 04 断橋"@ja ; schema:author p:a000137 ; sora:translated false ; sora:baseText "泡鳴五部作　下巻（新潮文庫、新潮社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a000137 a schema:Person ; schema:name "岩野泡鳴"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person137.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1506319>, <http://id.ndl.go.jp/auth/ndlna/00023823>, <http://viaf.org/viaf/27301503> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

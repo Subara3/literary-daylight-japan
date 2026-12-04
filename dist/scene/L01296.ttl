@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01296 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000023/card4762.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "四時頃に、二人は一緒に海岸へ出て見た。日は大分傾いてゐたが、風が出たので、海には波が少し荒れてゐた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "07" ;
+  sora:date "--07"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "真夏の日" ;
+  sora:note "両国から汽車で三時間ほどの海岸の町。町の名は書かれていない" .
+<https://www.aozora.gr.jp/cards/000023/card4762.html> a schema:Book ; schema:name "或売笑婦の話"@ja ; schema:author p:a000023 ; sora:translated false ; sora:baseText "現代文学大系　11　徳田秋聲集（筑摩書房）"@ja ; sora:inputBy "高柳典子"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000023 a schema:Person ; schema:name "徳田秋声"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person23.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2439027>, <http://id.ndl.go.jp/auth/ndlna/00084651>, <http://viaf.org/viaf/34612386> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

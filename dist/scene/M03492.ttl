@@ -1,0 +1,25 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03492 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000311/card3882.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "北方の五月は黄昏がながい。もう太陽は河の彼方に沈んだ。燦めきのない残光が空中にあって"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:dateInText "05" ;
+  sora:date "--05"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:note "どの都市か書かれていない" .
+<https://www.aozora.gr.jp/cards/000311/card3882.html> a schema:Book ; schema:name "わが五月"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第十七巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "磐余彦"@ja .
+p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

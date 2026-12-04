@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01030 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000595/card46166.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "晩春の夕暮の戸外はまだ明るくて、空には夕映が深い美しさを現わしていた。"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:placeText "金沢" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "晩春" ;
+  sora:note "このあと「太陽はいつもより大きく、真っ紅に燃えていた」と続く。田植は終わっている" ;
+  geo:lat "36.56"^^xsd:decimal ;
+  geo:long "136.65"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q191130> .
+<https://www.aozora.gr.jp/cards/000595/card46166.html> a schema:Book ; schema:name "地上 地に潜むもの"@ja ; schema:author p:a000595 ; sora:translated false ; sora:baseText "地上（季節社）"@ja ; sora:inputBy "西村達人"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000595 a schema:Person ; schema:name "島田清次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person595.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11476948>, <http://id.ndl.go.jp/auth/ndlna/00071096>, <http://viaf.org/viaf/76223859> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

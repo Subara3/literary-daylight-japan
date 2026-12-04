@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01771 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000006/card1869.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "さてその日も漸く暮れるに間もない五時頃に成っても、叔母もお勢も更に帰宅する光景も見えず"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "10-28" ;
+  sora:date "--10-28"^^xsd:gMonthDay ;
+  sora:placeText "東京（伝通院の鐘が聞こえる所）" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "05:58:00"^^xsd:time ;
+  sora:sunset "16:52:00"^^xsd:time ;
+  sora:sunAltitude "-2.5"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:seasonWord "秋の夕暮" ;
+  sora:note "続けて「日は既に万家の棟に没しても」西の空が薄紅梅、東に宵の星、やがて暗くなるまでを順に書く。日付は第一回冒頭の「神無月ももはや跡二日の余波となッた二十八日」" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000006/card1869.html> a schema:Book ; schema:name "浮雲"@ja ; schema:author p:a000006 ; sora:translated false ; sora:baseText "浮雲（新潮文庫、新潮社）"@ja ; sora:inputBy "佐野暢之、任天堂株式会社"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q7731024> .
+p:a000006 a schema:Person ; schema:name "二葉亭四迷"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person6.html> ; schema:sameAs <http://www.wikidata.org/entity/Q22665>, <http://id.ndl.go.jp/auth/ndlna/00015092>, <http://viaf.org/viaf/24642515> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

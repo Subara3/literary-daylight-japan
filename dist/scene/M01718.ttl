@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01718 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000146/card48252.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "早く眼はさめたけれど、あたりが明るくなつてから起きた、燈火がないのだから、くらがりでは御飯の仕度も出来ないといふ訳で。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:dateInText "07-21" ;
+  sora:date "1933-07-21"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "小郡（其中庵）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "05:17:00"^^xsd:time ;
+  sora:sunset "19:25:00"^^xsd:time ;
+  sora:note "年は巻の年代から1933年と補った。" ;
+  geo:lat "34.1"^^xsd:decimal ;
+  geo:long "131.4"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11463855> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1933-07-21> .
+<https://www.aozora.gr.jp/cards/000146/card48252.html> a schema:Book ; schema:name "行乞記 08 大田"@ja ; schema:author p:a000146 ; sora:translated false ; sora:baseText "山頭火全集　第五巻（春陽堂書店）"@ja ; sora:inputBy "小林繁雄"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a000146 a schema:Person ; schema:name "種田山頭火"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person146.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1029656>, <http://id.ndl.go.jp/auth/ndlna/00082307>, <http://viaf.org/viaf/41951923> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

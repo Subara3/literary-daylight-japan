@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03144 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000168/card56934.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "七時、フロウレンス着。日の暮れぬ間にホテルの周囲を歩いてみる。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:dateInText "06-28" ;
+  sora:date "--06-28"^^xsd:gMonthDay ;
+  sora:placeText "フィレンツェ" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:35:00"^^xsd:time ;
+  sora:sunset "20:02:00"^^xsd:time ;
+  sora:sunAltitude "8.8"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "1936年の旅行" ;
+  geo:lat "43.77"^^xsd:decimal ;
+  geo:long "11.25"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q2044> .
+<https://www.aozora.gr.jp/cards/000168/card56934.html> a schema:Book ; schema:name "欧洲紀行"@ja ; schema:author p:a000168 ; sora:translated false ; sora:baseText "欧洲紀行（講談社文芸文庫、講談社）"@ja ; sora:inputBy "酒井裕二"@ja ; sora:proofBy "岡村和彦"@ja .
+p:a000168 a schema:Person ; schema:name "横光利一"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person168.html> ; schema:sameAs <http://www.wikidata.org/entity/Q908573>, <http://id.ndl.go.jp/auth/ndlna/00096093>, <http://viaf.org/viaf/71520132> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

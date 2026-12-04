@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00509 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000245/card1330.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "この日は早朝朝焼けがしていて、間もなく天候が崩れることはわかっていたが"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "1934-04-03" ;
+  sora:date "1934-04-03"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "前穂高北尾根（涸沢谷の近く）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:36:00"^^xsd:time ;
+  sora:sunset "18:12:00"^^xsd:time ;
+  sora:seasonWord "春" ;
+  sora:note "日付は節の題「前穂高北尾根（昭和九・四・三）」" ;
+  geo:lat "36.28"^^xsd:decimal ;
+  geo:long "137.66"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q31696565> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1934-04-03> .
+<https://www.aozora.gr.jp/cards/000245/card1330.html> a schema:Book ; schema:name "単独行"@ja ; schema:author p:a000245 ; sora:translated false ; sora:baseText "単独行（二見書房）"@ja ; sora:inputBy "田　一木"@ja ; sora:proofBy "ゼファー生"@ja .
+p:a000245 a schema:Person ; schema:name "加藤文太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person245.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11399241>, <http://id.ndl.go.jp/auth/ndlna/00027599>, <http://viaf.org/viaf/254947582> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

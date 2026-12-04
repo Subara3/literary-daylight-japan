@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPARQLで引く｜あの日の空はどう沈むか</title><link rel="stylesheet" href="page.css">
+<style>
+textarea{width:100%;height:230px;font:13px/1.6 ui-monospace,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:inherit}
+select,button{font:inherit;font-size:15px;padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--soft);color:inherit}button{cursor:pointer}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}.scroll{overflow-x:auto}td{word-break:break-word}
+</style></head><body><main>
+<p class="src"><a href="./">あの日の空はどう沈むか</a></p>
+<h1>SPARQLで引く</h1>
+<p>このページの中で <a href="scenes.ttl">scenes.ttl</a> を読みこんで、SPARQLを実行します。例を選ぶか、書きかえて「実行」を押してください。語彙の一覧は<a href="ns">こちら</a>です。</p>
+<div class="f"><select id="ex" aria-label="例"></select><button id="run">実行</button><span class="src" id="st"></span></div>
+<textarea id="q" spellcheck="false" aria-label="SPARQL"></textarea>
+<div class="scroll" id="out"></div>
+</main>
+<script src="https://rdf.js.org/comunica-browser/versions/v4/engines/query-sparql/comunica-browser.js"></script>
+<script>
+const P=`PREFIX sora: <https://subara3.github.io/literary-daylight-japan/ns#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX schema: <http://schema.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+`;
+const EX=[['17時に「暗い」と書かれた場面',`SELECT ?author ?title ?place ?date ?quote WHERE {
+  ?s sora:sky sora:sky-dark ; sora:time ?time ; sora:quote ?quote ; dcterms:isPartOf ?w .
+  FILTER(STR(?time) = "17:00:00")
+  ?w schema:name ?title ; schema:author/schema:name ?author .
+  OPTIONAL { ?s sora:placeText ?place } OPTIONAL { ?s sora:date ?date }
+} ORDER BY ?author`],
+['日の入りと書かれた時刻と、計算した日の入り',`SELECT ?author ?title ?date ?time ?sunset WHERE {
+  ?s sora:sky sora:sky-sunset ; sora:date ?date ; sora:time ?time ;
+     sora:sunset ?sunset ; dcterms:isPartOf ?w .
+  ?w schema:name ?title ; schema:author/schema:name ?author .
+} ORDER BY ?date`],
+['計算と合わなかった場面と、その理由',`SELECT ?reason ?author ?title ?time ?altitude ?quote WHERE {
+  ?s sora:mismatchReason ?reason ; sora:quote ?quote ; dcterms:isPartOf ?w .
+  ?w schema:name ?title ; schema:author/schema:name ?author .
+  OPTIONAL { ?s sora:time ?time } OPTIONAL { ?s sora:sunAltitude ?altitude }
+} ORDER BY ?reason ?author`],
+['冬の場面が多い作家と、国立国会図書館の典拠',`SELECT ?name ?ndl (COUNT(?s) AS ?n) WHERE {
+  ?s sora:winter true ; dcterms:isPartOf/schema:author ?p .
+  ?p schema:name ?name .
+  OPTIONAL { ?p schema:sameAs ?ndl FILTER(STRSTARTS(STR(?ndl), "http://id.ndl.go.jp/")) }
+} GROUP BY ?name ?ndl ORDER BY DESC(?n) LIMIT 20`],
+['場面の多い場所（Wikidata）',`SELECT ?wikidata (SAMPLE(?place) AS ?name) (COUNT(?s) AS ?n) WHERE {
+  ?s schema:contentLocation ?wikidata ; sora:placeText ?place .
+} GROUP BY ?wikidata ORDER BY DESC(?n) LIMIT 30`],
+['空の言葉と、照合に使う太陽の高さの幅',`SELECT ?label ?min ?max (COUNT(?s) AS ?scenes) WHERE {
+  ?k a sora:Sky ; rdfs:label ?label ; sora:altitudeMin ?min ; sora:altitudeMax ?max .
+  OPTIONAL { ?s sora:sky ?k }
+} GROUP BY ?label ?min ?max ORDER BY ?min`]];
+const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+EX.forEach((e,i)=>$('#ex').add(new Option(e[0],i)));const set=()=>$('#q').value=P+EX[$('#ex').value][1];$('#ex').oninput=set;set();
+const engine=new Comunica.QueryEngine(),src=new URL('scenes.ttl',location.href).href;let ttl=null;
+$('#run').onclick=async()=>{$('#st').textContent='実行しています';$('#out').innerHTML='';const t0=performance.now();
+ try{ttl=ttl||await(await fetch(src)).text();const bs=await(await engine.queryBindings($('#q').value,{sources:[{type:'serialized',value:ttl,mediaType:'text/turtle',baseIRI:src}]})).toArray();
+  if(!bs.length){$('#st').textContent='0件';return}
+  const vars=[...new Set(bs.flatMap(b=>[...b.keys()].map(v=>v.value)))];
+  const cell=t=>!t?'':t.termType=='NamedNode'?`<a href="${E(t.value)}">${E(t.value.replace('https://subara3.github.io/literary-daylight-japan/','').replace('http://www.wikidata.org/entity/','wd:'))}</a>`:E(t.value);
+  $('#out').innerHTML=`<table><tr>${vars.map(v=>`<th>${E(v)}</th>`).join('')}</tr>${bs.slice(0,500).map(b=>`<tr>${vars.map(v=>`<td>${cell(b.get(v))}</td>`).join('')}</tr>`).join('')}</table>`;
+  $('#st').textContent=`${bs.length}件（${((performance.now()-t0)/1000).toFixed(1)}秒）${bs.length>500?'　表には500件まで出しています':''}`}
+ catch(e){$('#st').textContent='エラー：'+e.message}};
+</script></body></html>

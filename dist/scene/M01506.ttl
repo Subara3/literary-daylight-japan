@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01506 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000035/card1577.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "僕は寝よう。午後六時。お念仏でも称えたい。キリストも、おしゃかさんも、ごちゃまぜになった。　ちょっと寝てから、また猛然とはね起きた。日が暮れてしまったら、少し心も落ちついて来た。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "18:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:dateInText "05-08" ;
+  sora:date "--05-08"^^xsd:gMonthDay ;
+  sora:placeText "東京" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "04:44:00"^^xsd:time ;
+  sora:sunset "18:32:00"^^xsd:time ;
+  sora:note "十八時に寝て、少し後に起きた時は日が暮れていた。月曜とある" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000035/card1577.html> a schema:Book ; schema:name "正義と微笑"@ja ; schema:author p:a000035 ; sora:translated false ; sora:baseText "パンドラの匣（新潮文庫、新潮社）"@ja ; sora:inputBy "SAME SIDE"@ja ; sora:proofBy "細渕紀子"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q20040911> .
+p:a000035 a schema:Person ; schema:name "太宰治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person35.html> ; schema:sameAs <http://www.wikidata.org/entity/Q317685>, <http://id.ndl.go.jp/auth/ndlna/00004693>, <http://viaf.org/viaf/4940744> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

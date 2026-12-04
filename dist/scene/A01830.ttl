@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01830 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001569/card56730.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "太陽はもう大分のぼって、雲が真赤に光っている。時計を出してみると、まだ夜中の一時半である"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "01:30:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:dateInText "07" ;
+  sora:date "--07"^^xsd:gMonth ;
+  sora:placeText "フェアバンクス" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:note "前夜は十一時半に床に入ったら少しうす暗くなってきた。七月六日羽田発の旅" ;
+  geo:lat "64.84"^^xsd:decimal ;
+  geo:long "-147.72"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q79638> .
+<https://www.aozora.gr.jp/cards/001569/card56730.html> a schema:Book ; schema:name "アラスカ通信"@ja ; schema:author p:a001569 ; sora:translated false ; sora:baseText "中谷宇吉郎紀行集　アラスカの氷河（岩波文庫、岩波書店）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "雪森"@ja .
+p:a001569 a schema:Person ; schema:name "中谷宇吉郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1569.html> ; schema:sameAs <http://www.wikidata.org/entity/Q218021>, <http://id.ndl.go.jp/auth/ndlna/00052941>, <http://viaf.org/viaf/30921664> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

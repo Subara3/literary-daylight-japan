@@ -1,0 +1,32 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00250 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000235/card51173.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "角のパレエの大時鐘、七時を打つた――都の上に、金無垢の湖水と見える西の空、雲重つてどことなく、雷のけしきの東の空。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeText "パリ、ポン・ヌウフ付近" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "夏水仙、蒸暑い夕。「あすはマリヤのお祭の宵宮」" ;
+  sora:note "ポオル・フォオルの訳詩。続きに「入日華やぐポン・ヌウフ」。マリヤの祭が8月15日なら8月半ば" ;
+  geo:lat "48.86"^^xsd:decimal ;
+  geo:long "2.35"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q90> .
+<https://www.aozora.gr.jp/cards/000235/card51173.html> a schema:Book ; schema:name "牧羊神"@ja ; schema:author p:a000235 ; sora:translated false ; sora:baseText "明治文學全集　31　上田敏集（筑摩書房）"@ja ; sora:inputBy "阿部哲也"@ja ; sora:proofBy "川山隆"@ja .
+p:a000235 a schema:Person ; schema:name "上田敏"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person235.html> ; schema:sameAs <http://www.wikidata.org/entity/Q640564>, <http://id.ndl.go.jp/auth/ndlna/00087676>, <http://viaf.org/viaf/42637850> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

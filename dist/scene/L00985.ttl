@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00985 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000265/card46174.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "冬に入ると、傾斜の全面が皆露はになつて、湖水から反射する夕日の光が、この村落を明く寒くする。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "諏訪湖畔" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "冬" ;
+  sora:note "湖に反射する冬の夕日" ;
+  geo:lat "36.05"^^xsd:decimal ;
+  geo:long "138.08"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1206692> .
+<https://www.aozora.gr.jp/cards/000265/card46174.html> a schema:Book ; schema:name "諏訪湖畔冬の生活"@ja ; schema:author p:a000265 ; sora:translated false ; sora:baseText "心にふるさとがある3　川に遊び　湖をめぐる（作品社）"@ja ; sora:inputBy "浦山敦子"@ja ; sora:proofBy "noriko saito"@ja .
+p:a000265 a schema:Person ; schema:name "島木赤彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person265.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11476347>, <http://id.ndl.go.jp/auth/ndlna/00071172>, <http://viaf.org/viaf/59883910> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

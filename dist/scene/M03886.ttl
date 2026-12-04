@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03886 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000162/card56933.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "更らに遠くを見ると、漸く朝の光のさしそめたおちこちの峰から峰が真白に輝いている。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "10-20" ;
+  sora:date "1922-10-20"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "花敷温泉（群馬県）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "05:56:00"^^xsd:time ;
+  sora:sunset "17:05:00"^^xsd:time ;
+  sora:note "足もとがうす暗いうちに宿を出て、遠い峰に先に光がさす。年は大正11年の旅として補った" ;
+  geo:lat "36.63"^^xsd:decimal ;
+  geo:long "138.6"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11615425> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1922-10-20> .
+<https://www.aozora.gr.jp/cards/000162/card56933.html> a schema:Book ; schema:name "みなかみ紀行"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "みなかみ紀行（中公文庫、中央公論社）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "岡村和彦"@ja .
+p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02033 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000214/card1668.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "秋雨やうやく晴れて、夕方の雲風に動くこと早く夕日金色の色弱し。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "10-09" ;
+  sora:date "1901-10-09"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "羽生（成願寺）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "05:42:00"^^xsd:time ;
+  sora:sunset "17:16:00"^^xsd:time ;
+  sora:seasonWord "秋雨" ;
+  sora:note "見出しは「九日」、月は十月一日からの日記の続き。明治34年と推定" ;
+  geo:lat "36.17"^^xsd:decimal ;
+  geo:long "139.55"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q847565> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1901-10-09> .
+<https://www.aozora.gr.jp/cards/000214/card1668.html> a schema:Book ; schema:name "田舎教師"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "田舎教師　他一編（旺文社文庫、旺文社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000214 a schema:Person ; schema:name "田山花袋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person214.html> ; schema:sameAs <http://www.wikidata.org/entity/Q332975>, <http://id.ndl.go.jp/auth/ndlna/00083295>, <http://viaf.org/viaf/66492915> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

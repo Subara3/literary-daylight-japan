@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00631 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000241/card46647.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "中洲を出た時には、外はまだ明るく、町には豆腐屋の喇叭、油屋の声、点燈夫の姿が忙しそうに見えたが、俥が永代橋を渡るころには、もう両岸の電気燈も鮮やかに輝いて、船にもチラチラ火が見えたのである。清住町へ着いたのはちょうど五時"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeText "深川・清住町（東京）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:note "五時は到着の時刻。季節は本文の近くでは確かめられない。発表は1905年3月" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000241/card46647.html> a schema:Book ; schema:name "深川女房"@ja ; schema:author p:a000241 ; sora:translated false ; sora:baseText "日本の文学　77　名作集（一）（中央公論社）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000241 a schema:Person ; schema:name "小栗風葉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person241.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11462045>, <http://id.ndl.go.jp/auth/ndlna/00370003>, <http://viaf.org/viaf/70306291> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

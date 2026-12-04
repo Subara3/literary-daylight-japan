@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01092 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001147/card43526.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "どんな寒い冬の朝でも道場は暗いうちから満堂立錐の余地なく、後れたものは廊下の板の上に坐っていた。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:placeText "東京・日暮里" ;
+  sora:placeBasis "明記" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "岡田式静坐会の朝。時刻は書かれていない" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001147/card43526.html> a schema:Book ; schema:name "一商人として  ――所信と体験――"@ja ; schema:author p:a001147 ; sora:translated false ; sora:baseText "相馬愛蔵・黒光著作集2（郷土出版社）"@ja ; sora:inputBy "小林繁雄、門田裕志"@ja ; sora:proofBy "花田泰治郎"@ja .
+p:a001147 a schema:Person ; schema:name "相馬愛蔵"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1147.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11582502>, <http://id.ndl.go.jp/auth/ndlna/00073448>, <http://viaf.org/viaf/62879418> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00325 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001779/card57182.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "十月十日午前四時、所は――町の町外れ、富田博士邸裏の鉄道線路、これが舞台面だ。冬の、（イヤ、秋かな、マアどっちでもいいや）まだ薄暗い暁の、静寂を破って、"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:dateInText "10-10" ;
+  sora:date "--10-10"^^xsd:gMonthDay ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "冬の、（イヤ、秋かな）" ;
+  sora:note "小説。町名は伏せ字。「大正――年」" .
+<https://www.aozora.gr.jp/cards/001779/card57182.html> a schema:Book ; schema:name "一枚の切符"@ja ; schema:author p:a001779 ; sora:translated false ; sora:baseText "江戸川乱歩全集　第1巻　屋根裏の散歩者（光文社文庫、光文社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "岡村和彦"@ja .
+p:a001779 a schema:Person ; schema:name "江戸川乱歩"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1779.html> ; schema:sameAs <http://www.wikidata.org/entity/Q347412>, <http://id.ndl.go.jp/auth/ndlna/00005076>, <http://viaf.org/viaf/76350116> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

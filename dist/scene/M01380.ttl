@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01380 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000956/card46645.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "このごろは日増しに土方の数を加えて、短い冬の日脚を、夕方から篝火を焚いて忙しそうに工事を急いでいる。"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:placeText "目黒長峰（山の手線）" ;
+  sora:placeBasis "前後の文" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "木枯しの寂しい冬" ;
+  geo:lat "35.63"^^xsd:decimal ;
+  geo:long "139.71"^^xsd:decimal ;
+  sora:radiusKm "3"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000956/card46645.html> a schema:Book ; schema:name "駅夫日記"@ja ; schema:author p:a000956 ; sora:translated false ; sora:baseText "日本の文学　77　名作集（一）（中央公論社）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000956 a schema:Person ; schema:name "白柳秀湖"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person956.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11579841>, <http://id.ndl.go.jp/auth/ndlna/00073130>, <http://viaf.org/viaf/60503331> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

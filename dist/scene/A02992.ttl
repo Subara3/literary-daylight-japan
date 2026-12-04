@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A02992 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001538/card60358.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "暦で計算すると、エルサレムのこのころの夜明けは午前五時ないし六時であったといいます。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "エルサレム" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "標準時不明" ;
+  sora:note "講話。五時から六時。イエスの裁判の時間を夜明けから数えるため" ;
+  geo:lat "31.78"^^xsd:decimal ;
+  geo:long "35.22"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1218> .
+<https://www.aozora.gr.jp/cards/001538/card60358.html> a schema:Book ; schema:name "イエス伝 マルコ伝による"@ja ; schema:author p:a001538 ; sora:translated false ; sora:baseText "イエス伝　マルコ伝による（角川文庫、角川書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "officeshema"@ja .
+p:a001538 a schema:Person ; schema:name "矢内原忠雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1538.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7674337>, <http://id.ndl.go.jp/auth/ndlna/00095189>, <http://viaf.org/viaf/37810095> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

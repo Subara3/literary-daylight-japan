@@ -1,0 +1,22 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A02226 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000080/card4070.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "日脚が短い。五時にはあかりがついた。"@ja ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "日脚が短い" ;
+  sora:note "五時に灯がつく。空の様子そのものは書かれていない" .
+<https://www.aozora.gr.jp/cards/000080/card4070.html> a schema:Book ; schema:name "二黒の巳"@ja ; schema:author p:a000080 ; sora:translated false ; sora:baseText "定本　平出修集（春秋社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000080 a schema:Person ; schema:name "平出修"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person80.html> ; schema:sameAs <http://www.wikidata.org/entity/Q767226>, <http://id.ndl.go.jp/auth/ndlna/00010779>, <http://viaf.org/viaf/35790309> .

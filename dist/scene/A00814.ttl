@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00814 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001154/card46993.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "三月中旬の午後四時頃。風が強く、左手の窓から西日が射し込んでゐる。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "03" ;
+  sora:date "--03"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "三月中旬" ;
+  sora:note "戯曲のト書き" .
+<https://www.aozora.gr.jp/cards/001154/card46993.html> a schema:Book ; schema:name "速水女塾 四幕と声のみの一場よりなる喜劇"@ja ; schema:author p:a001154 ; sora:translated false ; sora:baseText "岸田國士全集7（岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "門田裕志"@ja .
+p:a001154 a schema:Person ; schema:name "岸田国士"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1154.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1700094>, <http://id.ndl.go.jp/auth/ndlna/00031752>, <http://viaf.org/viaf/59883629> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

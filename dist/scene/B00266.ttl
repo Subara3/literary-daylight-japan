@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00266 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001059/card5077.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "「だいぶ日が短かくなったようだな。"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:dateInText "09" ;
+  sora:date "--09"^^xsd:gMonth ;
+  sora:placeText "リギ山（スイス）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:44:00"^^xsd:time ;
+  sora:monthSunriseMax "06:22:00"^^xsd:time ;
+  sora:monthSunsetMin "18:10:00"^^xsd:time ;
+  sora:monthSunsetMax "19:09:00"^^xsd:time ;
+  sora:seasonWord "九月下旬" ;
+  sora:note "このあと旅舎へ戻り、窓から日没を見る" ;
+  geo:lat "47.06"^^xsd:decimal ;
+  geo:long "8.49"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q15291> .
+<https://www.aozora.gr.jp/cards/001059/card5077.html> a schema:Book ; schema:name "リギ山上の一夜"@ja ; schema:author p:a001059 ; sora:translated false ; sora:baseText "日本の名随筆72　夜（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001059 a schema:Person ; schema:name "斎藤茂吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1059.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3319377>, <http://id.ndl.go.jp/auth/ndlna/00065154>, <http://viaf.org/viaf/49374303> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

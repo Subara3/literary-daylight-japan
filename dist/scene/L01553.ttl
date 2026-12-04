@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01553 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000148/card751.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "初秋の日脚は、うそ寒く、遠い国の方へ傾いて、淋しい山里の空気が、心細い夕暮れを促がすなかに"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "阿蘇の山里" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "初秋・二百十日のころ" ;
+  sora:note "日は決められないのでseasonにした" ;
+  geo:lat "32.9"^^xsd:decimal ;
+  geo:long "131.08"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q733710> .
+<https://www.aozora.gr.jp/cards/000148/card751.html> a schema:Book ; schema:name "二百十日"@ja ; schema:author p:a000148 ; sora:translated false ; sora:baseText "夏目漱石全集3（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "伊藤時也"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q11371738> .
+p:a000148 a schema:Person ; schema:name "夏目漱石"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person148.html> ; schema:sameAs <http://www.wikidata.org/entity/Q180903>, <http://id.ndl.go.jp/auth/ndlna/00054222>, <http://viaf.org/viaf/56614190> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

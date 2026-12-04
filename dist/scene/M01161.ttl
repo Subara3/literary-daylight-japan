@@ -1,0 +1,36 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01161 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001059/card43500.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "暁天に近い信濃の国は一めんの雪で蔽はれ、それを烈風が時々通過ぎて、吹雪の渦を起させてゐるのであつた。　　　　　六　三月二十六日午前五時四十分に、四人は急いで上諏訪の停車場で降りた。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "05:40:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:dateInText "03-26" ;
+  sora:date "1926-03-26"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "上諏訪の手前（信濃）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:46:00"^^xsd:time ;
+  sora:sunset "18:04:00"^^xsd:time ;
+  sora:note "五時四十分は上諏訪着の時刻で、暁天に近いのはその前の車中。年は発表の大正15年5月から" ;
+  geo:lat "36.04"^^xsd:decimal ;
+  geo:long "138.12"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q17176357> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1926-03-26> .
+<https://www.aozora.gr.jp/cards/001059/card43500.html> a schema:Book ; schema:name "島木赤彦臨終記"@ja ; schema:author p:a001059 ; sora:translated false ; sora:baseText "斎藤茂吉選集　第八巻（岩波書店）"@ja ; sora:inputBy "kamille"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a001059 a schema:Person ; schema:name "斎藤茂吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1059.html> ; schema:sameAs <http://www.wikidata.org/entity/Q3319377>, <http://id.ndl.go.jp/auth/ndlna/00065154>, <http://viaf.org/viaf/49374303> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

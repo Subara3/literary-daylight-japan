@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00682 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000052/card5027.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "日の長いころであったし、追い風でもあって午後四時ごろに源氏の一行は須磨に着いた。"@ja ;
+  sora:placeText "須磨" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "日の長いころ" ;
+  sora:note "午後四時は訳者による時刻" ;
+  geo:lat "34.65"^^xsd:decimal ;
+  geo:long "135.13"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1155010> .
+<https://www.aozora.gr.jp/cards/000052/card5027.html> a schema:Book ; schema:name "源氏物語 12 須磨"@ja ; schema:author p:a000052 ; sora:translated false ; sora:baseText "全訳源氏物語　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "上田英代"@ja ; sora:proofBy "砂場清隆"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q6577774> .
+p:a000052 a schema:Person ; schema:name "紫式部"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person52.html> ; schema:sameAs <http://www.wikidata.org/entity/Q81731>, <http://id.ndl.go.jp/auth/ndlna/00270993>, <http://viaf.org/viaf/95154208> .

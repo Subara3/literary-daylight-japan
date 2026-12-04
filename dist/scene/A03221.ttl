@@ -1,0 +1,40 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03221 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001562/card56756.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "設楽ヶ原いちめんに、赤い――実に赤い、夕陽は落ちかけていた。この日の大戦は、夜明け方の五時頃から開始されて、たそがれ近い四時すこし前に終った。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:date "1575-07-09"^^xsd:date ;
+  sora:yearBasis "史実の年" ;
+  sora:calendarNote "長篠の戦いは旧暦の天正三年五月二十一日。今の暦に直した" ;
+  sora:lunarDate "天正3年5月21日" ;
+  sora:placeText "設楽ヶ原" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "04:53:00"^^xsd:time ;
+  sora:sunset "19:17:00"^^xsd:time ;
+  sora:sunAltitude "37.7"^^xsd:decimal ;
+  sora:verdict "日付あり・合わない" ;
+  sora:mismatchReason "作者の想像" ;
+  sora:mismatchNote "時代小説。真夏の午後四時前に夕陽が落ちかける" ;
+  sora:note "長篠の戦い。史実の日付は旧暦の天正3年5月21日で真夏にあたり、四時前の落日は早すぎる。時刻は作者が現代の時計で書いている" ;
+  geo:lat "34.92"^^xsd:decimal ;
+  geo:long "137.56"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/2.1/date/1575-07-09>, <http://datetime.hutime.org/calendar/1001.1/date/%E5%A4%A9%E6%AD%A33%E5%B9%B45%E6%9C%8821%E6%97%A5> .
+<https://www.aozora.gr.jp/cards/001562/card56756.html> a schema:Book ; schema:name "新書太閤記 05 第五分冊"@ja ; schema:author p:a001562 ; sora:translated false ; sora:baseText "新書太閤記（五）（吉川英治歴史時代文庫、講談社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "トレンドイースト"@ja .
+p:a001562 a schema:Person ; schema:name "吉川英治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1562.html> ; schema:sameAs <http://www.wikidata.org/entity/Q221957>, <http://id.ndl.go.jp/auth/ndlna/00097414>, <http://viaf.org/viaf/76324519> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

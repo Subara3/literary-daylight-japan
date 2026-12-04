@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01085 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001095/card42626.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "まア、だいたい八時ごろでしょう。日がとっぷり暮れたとたんというところだから。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "20:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:note "山あいで日暮れが早いはずなのに八時という台詞" .
+<https://www.aozora.gr.jp/cards/001095/card42626.html> a schema:Book ; schema:name "不連続殺人事件"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集11（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "安里努"@ja .
+p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

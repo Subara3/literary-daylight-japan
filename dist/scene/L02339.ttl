@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02339 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001562/card56760.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "せまる暮色まで、彼をいらだてた。が、日の長いさかりである。鐘楼のあたりにはなお夕陽が残っていた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "狐塚（賤ヶ岳の陣所）" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "日の長いさかり・旧暦天正十一年四月二十日" ;
+  sora:note "歴史小説" ;
+  geo:lat "35.51"^^xsd:decimal ;
+  geo:long "136.2"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11635097> .
+<https://www.aozora.gr.jp/cards/001562/card56760.html> a schema:Book ; schema:name "新書太閤記 09 第九分冊"@ja ; schema:author p:a001562 ; sora:translated false ; sora:baseText "新書太閤記（九）（吉川英治歴史時代文庫、講談社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "トレンドイースト"@ja .
+p:a001562 a schema:Person ; schema:name "吉川英治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1562.html> ; schema:sameAs <http://www.wikidata.org/entity/Q221957>, <http://id.ndl.go.jp/auth/ndlna/00097414>, <http://viaf.org/viaf/76324519> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

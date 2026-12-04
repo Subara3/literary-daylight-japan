@@ -1,0 +1,32 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00802 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000083/card1361.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "夜も全く明けた七時頃、秀吉は総攻撃を命じたのである。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "07:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "賤ヶ岳" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:seasonWord "天正十一年四月（旧暦）" ;
+  sora:note "直前に千成瓢箪が朝日を受けて輝くとある。時刻は作者が今の言い方に直したもの" ;
+  geo:lat "35.51"^^xsd:decimal ;
+  geo:long "136.2"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11635097> .
+<https://www.aozora.gr.jp/cards/000083/card1361.html> a schema:Book ; schema:name "賤ヶ岳合戦"@ja ; schema:author p:a000083 ; sora:translated false ; sora:baseText "日本合戦譚（文春文庫、文芸春秋）"@ja ; sora:inputBy "大野晋、Juki、網迫"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000083 a schema:Person ; schema:name "菊池寛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person83.html> ; schema:sameAs <http://www.wikidata.org/entity/Q647687>, <http://id.ndl.go.jp/auth/ndlna/00030594>, <http://viaf.org/viaf/73970901> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

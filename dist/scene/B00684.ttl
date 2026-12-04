@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00684 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000052/card5036.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "短夜のころであったから、夜がすっかり明けてから詩は講ぜられた。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:placeText "京都" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "短夜のころ" ;
+  geo:lat "35.0"^^xsd:decimal ;
+  geo:long "135.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q34600> .
+<https://www.aozora.gr.jp/cards/000052/card5036.html> a schema:Book ; schema:name "源氏物語 21 乙女"@ja ; schema:author p:a000052 ; sora:translated false ; sora:baseText "全訳源氏物語　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "上田英代"@ja ; sora:proofBy "kompass"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q6675242> .
+p:a000052 a schema:Person ; schema:name "紫式部"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person52.html> ; schema:sameAs <http://www.wikidata.org/entity/Q81731>, <http://id.ndl.go.jp/auth/ndlna/00270993>, <http://viaf.org/viaf/95154208> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

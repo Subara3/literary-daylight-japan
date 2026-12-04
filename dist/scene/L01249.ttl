@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01249 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000275/card4715.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "小谷川も朝靄の中に朝日を浴びてゐる。長濱に着いた時はまだ七時で"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "07:00:00"^^xsd:time ;
+  sora:placeText "長浜（琵琶湖）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:seasonWord "梅雨明けの夏" ;
+  geo:lat "35.38"^^xsd:decimal ;
+  geo:long "136.27"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q844130> .
+<https://www.aozora.gr.jp/cards/000275/card4715.html> a schema:Book ; schema:name "湖光島影 琵琶湖めぐり"@ja ; schema:author p:a000275 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　西日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a000275 a schema:Person ; schema:name "近松秋江"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person275.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1072604>, <http://id.ndl.go.jp/auth/ndlna/00084074>, <http://viaf.org/viaf/77242205> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

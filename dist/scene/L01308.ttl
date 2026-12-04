@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01308 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000279/card1704.html> ;
+  sora:kind "月と空" ;
+  sora:quote "日は入りかけて、樺色に曛じた雲が一つ湖天に浮いて居る。湖畔の村々には夕けぶりが立ち出した。"@ja ;
+  sora:sky sora:sky-sunset ;
+  sora:dateInText "1910-11" ;
+  sora:date "1910-11"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "石山から大津へ向かう瀬田川の岸" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "06:16:00"^^xsd:time ;
+  sora:monthSunriseMax "06:45:00"^^xsd:time ;
+  sora:monthSunsetMin "16:46:00"^^xsd:time ;
+  sora:monthSunsetMax "17:04:00"^^xsd:time ;
+  sora:seasonWord "秋の日は用捨なく傾いた" ;
+  sora:note "明治四十三年の十一月中旬の旅。三井寺で「最早二時過ぎ」、そのあと石山寺を見てからの日没" ;
+  geo:lat "34.98"^^xsd:decimal ;
+  geo:long "135.9"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000279/card1704.html> a schema:Book ; schema:name "みみずのたはこと"@ja ; schema:author p:a000279 ; sora:translated false ; sora:baseText "みみずのたはこと（下）（岩波文庫、岩波書店）"@ja ; sora:inputBy "小林繁雄、奥村正明"@ja ; sora:proofBy "小林繁雄"@ja .
+p:a000279 a schema:Person ; schema:name "徳冨健次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person279.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

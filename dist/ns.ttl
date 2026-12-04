@@ -1,0 +1,60 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://subara3.github.io/literary-daylight-japan/ns> a owl:Ontology ; rdfs:label "「あの日の空はどう沈むか」の語彙"@ja ; dcterms:license <https://creativecommons.org/licenses/by/4.0/> .
+sora:Scene a rdfs:Class ; rdfs:label "場面"@ja ; rdfs:comment "本文の引用ひとつと、その時刻・空の言葉・場所・日付、太陽の計算をまとめたもの"@ja ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:Sky a rdfs:Class ; rdfs:label "空の言葉"@ja ; rdfs:comment "空の明るさを10に分けたもの。それぞれに太陽の高さの幅を持つ"@ja ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:kind a rdf:Property ; rdfs:label "種類"@ja ; rdfs:comment "場面の種類。時刻と空、日付と空、月と空、季節と空、前後関係のどれか"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:quote a rdf:Property ; rdfs:label "引用"@ja ; rdfs:comment "本文からの引用"@ja ; rdfs:domain sora:Scene ; rdfs:range rdf:langString ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky a rdf:Property ; rdfs:label "空の言葉"@ja ; rdfs:comment "引用に書かれた空の明るさ"@ja ; rdfs:domain sora:Scene ; rdfs:range sora:Sky ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:time a rdf:Property ; rdfs:label "時刻"@ja ; rdfs:comment "本文に書かれた時刻。その土地の時計の時刻"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:timeWord a rdf:Property ; rdfs:label "時刻の語"@ja ; rdfs:comment "「頃」「過ぎ」「前」など、時刻に付いた語"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:dateInText a rdf:Property ; rdfs:label "本文の日付"@ja ; rdfs:comment "本文から読める月日"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:date a rdf:Property ; rdfs:label "日付"@ja ; rdfs:comment "年を補った日付。補えない場面は本文の日付のまま。年月日、年月、月日、月のどれか。旧暦の日付は今の暦に直してある"@ja ; rdfs:domain sora:Scene ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:yearBasis a rdf:Property ; rdfs:label "年の根拠"@ja ; rdfs:comment "年が本文にあるか、推定か"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:calendarNote a rdf:Property ; rdfs:label "暦の注"@ja ; rdfs:comment "本文が旧暦の日付のとき、もとの日付と直し方"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:lunarDate a rdf:Property ; rdfs:label "旧暦の日付"@ja ; rdfs:comment "本文のもとの日付（旧暦）"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:placeText a rdf:Property ; rdfs:label "場所"@ja ; rdfs:comment "場所の名前"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:placeBasis a rdf:Property ; rdfs:label "場所の根拠"@ja ; rdfs:comment "場所が本文に明記されているか、前後の文から読んだか"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sunrise a rdf:Property ; rdfs:label "計算した日の出"@ja ; rdfs:comment "その日その場所で、太陽の上のふちが地平線に出る時刻"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sunset a rdf:Property ; rdfs:label "計算した日の入り"@ja ; rdfs:comment "その日その場所で、太陽の上のふちが地平線に沈む時刻"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:monthSunriseMin a rdf:Property ; rdfs:label "その月の日の出（早い）"@ja ; rdfs:comment "月だけわかる場面に付ける、その月の日の出の幅の早いほう"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:monthSunriseMax a rdf:Property ; rdfs:label "その月の日の出（遅い）"@ja ; rdfs:comment "その月の日の出の幅の遅いほう"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:monthSunsetMin a rdf:Property ; rdfs:label "その月の日の入り（早い）"@ja ; rdfs:comment "その月の日の入りの幅の早いほう"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:monthSunsetMax a rdf:Property ; rdfs:label "その月の日の入り（遅い）"@ja ; rdfs:comment "その月の日の入りの幅の遅いほう"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:time ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sunAltitude a rdf:Property ; rdfs:label "太陽の高さ"@ja ; rdfs:comment "書かれた時刻の太陽の中心の高さ（度）。地平線が0で、沈んでいるときは負の数"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:verdict a rdf:Property ; rdfs:label "計算との照合"@ja ; rdfs:comment "空の言葉の高さの幅と、計算した太陽の高さを比べた結果"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:mismatchReason a rdf:Property ; rdfs:label "合わない理由"@ja ; rdfs:comment "計算と合わない場面を読んで分けた理由。地形、天気、言葉の幅、時刻のまるめ、時間がたっている、作者の想像、わからない のどれか。読んだ者の判断"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:mismatchNote a rdf:Property ; rdfs:label "合わない理由の注"@ja ; rdfs:comment "理由の補足"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:winter a rdf:Property ; rdfs:label "冬"@ja ; rdfs:comment "冬の場面"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:boolean ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:shortDay a rdf:Property ; rdfs:label "日の短さ"@ja ; rdfs:comment "日の短さを書いた場面"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:boolean ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:weakReason a rdf:Property ; rdfs:label "弱い点"@ja ; rdfs:comment "照合に使いにくい理由"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:seasonWord a rdf:Property ; rdfs:label "季節の語"@ja ; rdfs:comment "本文の季節の語"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:note a rdf:Property ; rdfs:label "注"@ja ; rdfs:comment "読んだときの注"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:string ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:radiusKm a rdf:Property ; rdfs:label "場所の広さ"@ja ; rdfs:comment "緯度経度のまわりの、場所の広がり（km）"@ja ; rdfs:domain sora:Scene ; rdfs:range xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:translated a rdf:Property ; rdfs:label "翻訳"@ja ; rdfs:comment "翻訳作品かどうか"@ja ; rdfs:domain schema:Book ; rdfs:range xsd:boolean ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:baseText a rdf:Property ; rdfs:label "底本"@ja ; rdfs:comment "青空文庫の底本"@ja ; rdfs:domain schema:Book ; rdfs:range rdf:langString ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:inputBy a rdf:Property ; rdfs:label "入力"@ja ; rdfs:comment "青空文庫の入力者"@ja ; rdfs:domain schema:Book ; rdfs:range rdf:langString ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:proofBy a rdf:Property ; rdfs:label "校正"@ja ; rdfs:comment "青空文庫の校正者"@ja ; rdfs:domain schema:Book ; rdfs:range rdf:langString ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:altitudeMin a rdf:Property ; rdfs:label "高さの幅（下）"@ja ; rdfs:comment "照合に使う太陽の高さの幅の下の端（度）。定義の区切りに2度の余裕を足した値"@ja ; rdfs:domain sora:Sky ; rdfs:range xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:altitudeMax a rdf:Property ; rdfs:label "高さの幅（上）"@ja ; rdfs:comment "照合に使う太陽の高さの幅の上の端（度）"@ja ; rdfs:domain sora:Sky ; rdfs:range xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

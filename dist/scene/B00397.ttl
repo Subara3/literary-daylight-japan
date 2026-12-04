@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00397 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001383/card58093.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "まだ日の長い暑い時分のことだったので、すっかり障子を明け放してある西側の窓から、夕日がぎらぎらとさし込んでいる"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "東京・三田" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "暑い時分" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001383/card58093.html> a schema:Book ; schema:name "痴人の愛"@ja ; schema:author p:a001383 ; sora:translated false ; sora:baseText "痴人の愛（新潮文庫、新潮社）"@ja ; sora:inputBy "daikichi"@ja ; sora:proofBy "悠悠自炊"@ja .
+p:a001383 a schema:Person ; schema:name "谷崎潤一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1383.html> ; schema:sameAs <http://www.wikidata.org/entity/Q316213>, <http://id.ndl.go.jp/auth/ndlna/00082731>, <http://viaf.org/viaf/95021658> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00719 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card18326.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "白糠の宿に歸ると、秋の日が暮れて、ランプの蔭に妻兒が淋しく待つて居た。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:placeText "白糠" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "秋の日" ;
+  sora:note "午後二時過ぎに白糠を出て茶路（三里）まで往復した帰り。このあと夕飯を食べ八時過ぎの終列車に乗る。九月二十三日釧路着の翌日らしいが、㓐別着を二十四日とする本文と合わず日付は入れない。H00708と同文の旧字版" ;
+  geo:lat "42.96"^^xsd:decimal ;
+  geo:long "144.07"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1186129> .
+<https://www.aozora.gr.jp/cards/000280/card18326.html> a schema:Book ; schema:name "熊の足跡"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "現代紀行文学全集　北日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

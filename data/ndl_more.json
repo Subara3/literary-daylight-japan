@@ -148,5 +148,75 @@
   "publisher": "創元社",
   "ndc": "913",
   "page": 232
+ },
+ {
+  "id": "886240",
+  "title": "恋の画葉書 : 伯林土産",
+  "volume": "",
+  "responsibility": "巌谷小波 著",
+  "publishyear": 1905,
+  "publisher": "博文館",
+  "ndc": "913",
+  "page": 265
+ },
+ {
+  "id": "886050",
+  "title": "鏡花集",
+  "volume": "第2巻",
+  "responsibility": "泉鏡花 著",
+  "publishyear": 1910,
+  "publisher": "春陽堂",
+  "ndc": "913",
+  "page": 435
+ },
+ {
+  "id": "921198",
+  "title": "快青年",
+  "volume": "",
+  "responsibility": "藤井伯民 著",
+  "publishyear": 1912,
+  "publisher": "教友社",
+  "ndc": "913",
+  "page": 103
+ },
+ {
+  "id": "915496",
+  "title": "千代菊清二 : 阪町心中",
+  "volume": "",
+  "responsibility": "吉田常夏 著",
+  "publishyear": 1918,
+  "publisher": "三陽堂",
+  "ndc": "913",
+  "page": 142
+ },
+ {
+  "id": "885988",
+  "title": "黄菊白菊 : 家庭小説",
+  "volume": "",
+  "responsibility": "大平規 (たゞし生) 著",
+  "publishyear": 1912,
+  "publisher": "春江堂",
+  "ndc": "913",
+  "page": 129
+ },
+ {
+  "id": "977846",
+  "title": "雑草の中",
+  "volume": "",
+  "responsibility": "吉田絃二郎 著",
+  "publishyear": 1922,
+  "publisher": "聚英閣",
+  "ndc": "914",
+  "page": 132
+ },
+ {
+  "id": "1116362",
+  "title": "林芙美子短篇集",
+  "volume": "下巻",
+  "responsibility": "林芙美子 著",
+  "publishyear": 1940,
+  "publisher": "実業之日本社",
+  "ndc": "913",
+  "page": 148
  }
 ]

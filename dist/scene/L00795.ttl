@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00795 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000179/card943.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "此の時既に七時を過ぎ、暮色蒼茫と云う時刻だ"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeText "イギリスの田舎（幽霊塔）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "夏の末" ;
+  sora:note "翻案小説" .
+<https://www.aozora.gr.jp/cards/000179/card943.html> a schema:Book ; schema:name "幽霊塔"@ja ; schema:author p:a000179 ; sora:translated false ; sora:baseText "別冊・幻影城　黒岩涙香　幽霊塔・無惨・紳士のゆくえ（幻影城　　）"@ja ; sora:inputBy "地田尚"@ja ; sora:proofBy "かとうかおり"@ja .
+p:a000179 a schema:Person ; schema:name "黒岩涙香"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person179.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11179052>, <http://id.ndl.go.jp/auth/ndlna/00038263>, <http://viaf.org/viaf/15575289> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

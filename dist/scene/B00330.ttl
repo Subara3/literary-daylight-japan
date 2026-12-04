@@ -1,0 +1,22 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00330 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001310/card55509.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "一番日の永い頂上は申すまでもなく夏至でありますが、前申した秋の日の釣瓶落しというようにそのにわかに日の短くなった心持が冬の頂上よりもかえって秋において強いように"@ja ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "夏至・秋・冬" ;
+  sora:note "日の長さと感じ方のずれの説明" .
+<https://www.aozora.gr.jp/cards/001310/card55509.html> a schema:Book ; schema:name "俳句とはどんなものか"@ja ; schema:author p:a001310 ; sora:translated false ; sora:baseText "俳句とはどんなものか（角川文庫、角川学芸出版）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001310 a schema:Person ; schema:name "高浜虚子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1310.html> ; schema:sameAs <http://www.wikidata.org/entity/Q743767>, <http://id.ndl.go.jp/auth/ndlna/00077492>, <http://viaf.org/viaf/7506575> .

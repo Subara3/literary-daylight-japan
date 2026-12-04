@@ -1,0 +1,32 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00577 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000294/card1858.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "夏の日の長い巴里では夕食後に行つても尚明るく"@ja ;
+  sora:sky sora:sky-light ;
+  sora:dateInText "1912" ;
+  sora:date "1912"^^xsd:gYear ;
+  sora:yearBasis "本文" ;
+  sora:placeText "パリ" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "夏" ;
+  sora:note "与謝野晶子のパリ滞在（大正元年）についての鑑賞文" ;
+  geo:lat "48.86"^^xsd:decimal ;
+  geo:long "2.35"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q90> .
+<https://www.aozora.gr.jp/cards/000294/card1858.html> a schema:Book ; schema:name "晶子鑑賞"@ja ; schema:author p:a000294 ; sora:translated false ; sora:baseText "晶子鑑賞（三省堂）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "福地博文"@ja .
+p:a000294 a schema:Person ; schema:name "平野万里"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person294.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11483604>, <http://id.ndl.go.jp/auth/ndlna/00010930>, <http://viaf.org/viaf/256112223> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

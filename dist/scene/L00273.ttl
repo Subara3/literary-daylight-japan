@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00273 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000082/card45482.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "雨が降っているものの、夏の日はまだなかなか暮れない。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:placeText "箕輪（江戸）" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "旧暦五月十五日・夏の日" ;
+  sora:note "慶応四年五月十五日（1868年7月4日）、上野の戦いの午後。落武者が暗くなるのを待つ" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000082/card45482.html> a schema:Book ; schema:name "兜"@ja ; schema:author p:a000082 ; sora:translated false ; sora:baseText "鷲（光文社文庫、光文社）"@ja ; sora:inputBy "小林繁雄、門田裕志"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000082 a schema:Person ; schema:name "岡本綺堂"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person82.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2743605>, <http://id.ndl.go.jp/auth/ndlna/00059699>, <http://viaf.org/viaf/19734520> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02234 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000320/card2168.html> ;
+  sora:kind "月と空" ;
+  sora:quote "前の夫人に死別れたモリエエルが常に此処へ来て楽まぬ心を慰めたと云ふ話をし乍ら、少時柔かい春の初めの入日に照されて居た。（三月十一日）"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "03" ;
+  sora:date "--03"^^xsd:gMonth ;
+  sora:placeText "ヴェルサイユ（トリアノン）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:34:00"^^xsd:time ;
+  sora:monthSunriseMax "06:37:00"^^xsd:time ;
+  sora:monthSunsetMin "17:34:00"^^xsd:time ;
+  sora:monthSunsetMax "18:20:00"^^xsd:time ;
+  sora:seasonWord "春の初め" ;
+  sora:note "末尾の三月十一日は書いた日。訪れたのは「此前の日曜」とあり、日は決められない。1912年" ;
+  geo:lat "48.8"^^xsd:decimal ;
+  geo:long "2.13"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q621> .
+<https://www.aozora.gr.jp/cards/000320/card2168.html> a schema:Book ; schema:name "巴里より"@ja ; schema:author p:a000320 ; sora:translated false ; sora:baseText "巴里より（金尾文淵堂）"@ja ; sora:inputBy "武田秀男"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000320 a schema:Person ; schema:name "与謝野寛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person320.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1206405>, <http://id.ndl.go.jp/auth/ndlna/00200033>, <http://viaf.org/viaf/262980380> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

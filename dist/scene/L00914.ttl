@@ -1,0 +1,23 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00914 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000134/card46182.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "ほう、かれこれ正午だ。どうも日が短けくて。"@ja ;
+  sora:placeBasis "不明" ;
+  sora:shortDay true ;
+  sora:seasonWord "秋（柿の葉が落ち、稲鳰が並ぶ）" ;
+  sora:note "東北の言葉。行商の爺が帰りぎわに言う" .
+<https://www.aozora.gr.jp/cards/000134/card46182.html> a schema:Book ; schema:name "蜜柑"@ja ; schema:author p:a000134 ; sora:translated false ; sora:baseText "佐左木俊郎選集（英宝社）"@ja ; sora:inputBy "田中敬三"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000134 a schema:Person ; schema:name "佐左木俊郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person134.html> ; schema:sameAs <http://www.wikidata.org/entity/Q339670>, <http://id.ndl.go.jp/auth/ndlna/00262176>, <http://viaf.org/viaf/46700658> .

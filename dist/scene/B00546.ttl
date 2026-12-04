@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00546 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001670/card56706.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "六月二十二日の夏至の日は、太陽は北の子午線へ直射するから、太陽の動く道即ち黄道が、一年中で一番私等の頭の上へ近くなる。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "12:00:00"^^xsd:time ;
+  sora:dateInText "06-22" ;
+  sora:date "--06-22"^^xsd:gMonthDay ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "夏至" ;
+  sora:note "夏至の正午に井戸の底へ日光が届く仕掛け。時刻は直後の「丁度十二時」による。天文の説明には誤りがある" .
+<https://www.aozora.gr.jp/cards/001670/card56706.html> a schema:Book ; schema:name "古城の真昼"@ja ; schema:author p:a001670 ; sora:translated false ; sora:baseText "野村胡堂探偵小説全集（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "阿部哲也"@ja .
+p:a001670 a schema:Person ; schema:name "野村胡堂"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1670.html> ; schema:sameAs <http://www.wikidata.org/entity/Q6425512>, <http://id.ndl.go.jp/auth/ndlna/00056461>, <http://viaf.org/viaf/53229966> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

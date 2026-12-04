@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00141 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000125/card43653.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "それは、白夜がはじまろうとする白っぽい光の中で、島の頂きを覆う金色の輪が、暈のように広がり縮んでいて"@ja ;
+  sora:placeText "千島・ラショワ島" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "白夜" ;
+  sora:note "今朝の望見として語る。千島の緯度では白夜にならない" ;
+  geo:lat "47.8"^^xsd:decimal ;
+  geo:long "153.0"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q606198> .
+<https://www.aozora.gr.jp/cards/000125/card43653.html> a schema:Book ; schema:name "紅毛傾城"@ja ; schema:author p:a000125 ; sora:translated false ; sora:baseText "ひとりで夜読むな（角川ホラー文庫、角川書店）"@ja ; sora:inputBy "網迫、土屋隆"@ja ; sora:proofBy "ロクス・ソルス"@ja .
+p:a000125 a schema:Person ; schema:name "小栗虫太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person125.html> ; schema:sameAs <http://www.wikidata.org/entity/Q6941274>, <http://id.ndl.go.jp/auth/ndlna/00058383>, <http://viaf.org/viaf/57895758> .

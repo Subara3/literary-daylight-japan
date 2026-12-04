@@ -1,0 +1,2 @@
+SELECT ?name ?p ?l ?ndl ?viaf ?b WHERE { VALUES ?name {"巌谷小波"@ja "巖谷小波"@ja "藤井伯民"@ja "吉田常夏"@ja "大平規"@ja "秋守常太郎"@ja "川端克二"@ja "益田甫"@ja}
+ ?p rdfs:label|skos:altLabel ?name ; wdt:P31 wd:Q5 ; rdfs:label ?l . FILTER(LANG(?l)="ja") OPTIONAL{?p wdt:P349 ?ndl} OPTIONAL{?p wdt:P214 ?viaf} OPTIONAL{?p wdt:P569 ?b} }

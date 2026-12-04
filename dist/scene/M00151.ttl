@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00151 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001021/card50118.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "ときに午前六時ごろなり。この山は直立およそ九千フィートくらいにして、その遠望最も佳なり。これに達する途上、夜まさに明けんとして、日いまだ昇らず。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "06:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:dateInText "12" ;
+  sora:date "1902-12-21"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "ダージリン、タイガーヒル" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "標準時不明" ;
+  sora:note "前日が十二月二十日なので二十一日。続きに「東天一帯ようやく紅色を呈し、四面なお暗黒の間にありて、ひとり旭光の遠く雪峰に映じて」" ;
+  geo:lat "27.0"^^xsd:decimal ;
+  geo:long "88.28"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q169997> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1902-12-21> .
+<https://www.aozora.gr.jp/cards/001021/card50118.html> a schema:Book ; schema:name "西航日録"@ja ; schema:author p:a001021 ; sora:translated false ; sora:baseText "井上円了・世界旅行記（柏書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001021 a schema:Person ; schema:name "井上円了"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1021.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1414939>, <http://id.ndl.go.jp/auth/ndlna/00019450>, <http://viaf.org/viaf/8190908> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

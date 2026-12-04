@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00918 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000106/card52958.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "我が見るは入日まともにさしあたる駐在所脇の二挺堰の渦"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "07-19" ;
+  sora:date "1928-07-19"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "柳河の沖端" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:23:00"^^xsd:time ;
+  sora:sunset "19:27:00"^^xsd:time ;
+  sora:seasonWord "夏西日" ;
+  sora:note "昭和三年七月の帰郷。詞書に「すでに夕に近し」" ;
+  geo:lat "33.15"^^xsd:decimal ;
+  geo:long "130.4"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q585630> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1928-07-19> .
+<https://www.aozora.gr.jp/cards/000106/card52958.html> a schema:Book ; schema:name "夢殿"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "白秋全集　10（岩波書店）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "光森裕樹"@ja .
+p:a000106 a schema:Person ; schema:name "北原白秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person106.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1066026>, <http://id.ndl.go.jp/auth/ndlna/00032140>, <http://viaf.org/viaf/17342486> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

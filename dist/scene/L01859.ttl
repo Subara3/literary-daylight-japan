@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01859 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001676/card54833.html> ;
+  sora:kind "月と空" ;
+  sora:quote "黎明と共に見え初める紫水晶の富士の峯が先づ紅をさして、その紅が一分々々と裾迄流れて、スラツと純白な巨嶺となる迄の釣れ盛りの一時"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "02" ;
+  sora:date "--02"^^xsd:gMonth ;
+  sora:placeText "山中湖" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "06:18:00"^^xsd:time ;
+  sora:monthSunriseMax "06:46:00"^^xsd:time ;
+  sora:monthSunsetMin "17:11:00"^^xsd:time ;
+  sora:monthSunsetMax "17:38:00"^^xsd:time ;
+  sora:seasonWord "氷上の穴釣り" ;
+  sora:note "朝日が峰から裾へ下りてくる順序。「二月」の章の一般論" ;
+  geo:lat "35.42"^^xsd:decimal ;
+  geo:long "138.87"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1203756> .
+<https://www.aozora.gr.jp/cards/001676/card54833.html> a schema:Book ; schema:name "釣十二ヶ月"@ja ; schema:author p:a001676 ; sora:translated false ; sora:baseText "集成　日本の釣り文学　第四巻　釣りと旅と（作品社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001676 a schema:Person ; schema:name "正木不如丘"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1676.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11545493>, <http://id.ndl.go.jp/auth/ndlna/00040370>, <http://viaf.org/viaf/6388383> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01795 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001030/card47928.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "今朝も七時ごろに目が覺める。　それから一時間ばかり、私は寢床の上で、新聞を讀みながら、日光浴をやる。この頃は、丁度おあつらへ向きに、その時分になるともう朝日が一ぱい寢床の上にあたりだす。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "07:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:note "場所と日付は書かれていない。初出は1932年5月2日" .
+<https://www.aozora.gr.jp/cards/001030/card47928.html> a schema:Book ; schema:name "日付のない日記"@ja ; schema:author p:a001030 ; sora:translated false ; sora:baseText "堀辰雄作品集第四卷（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "石井一成"@ja .
+p:a001030 a schema:Person ; schema:name "堀辰雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1030.html> ; schema:sameAs <http://www.wikidata.org/entity/Q961645>, <http://id.ndl.go.jp/auth/ndlna/00012539>, <http://viaf.org/viaf/76385995> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

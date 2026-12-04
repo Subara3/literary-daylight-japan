@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00767 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000250/card43796.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "身をちぢめふせゐる我を憐みて秋の夕日の枕べにさす"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "10-12" ;
+  sora:date "1945-10-12"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "京都" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "05:59:00"^^xsd:time ;
+  sora:sunset "17:28:00"^^xsd:time ;
+  sora:seasonWord "秋、はや寒さを感ず" ;
+  sora:note "短歌。治安維持法撤廃の直後で昭和20年" ;
+  geo:lat "35.0"^^xsd:decimal ;
+  geo:long "135.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q34600> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-10-12> .
+<https://www.aozora.gr.jp/cards/000250/card43796.html> a schema:Book ; schema:name "枕上浮雲"@ja ; schema:author p:a000250 ; sora:translated false ; sora:baseText "河上肇全集　21（岩波書店）"@ja ; sora:inputBy "はまなかひとし"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000250 a schema:Person ; schema:name "河上肇"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person250.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1135505>, <http://id.ndl.go.jp/auth/ndlna/00029050>, <http://viaf.org/viaf/22933447> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

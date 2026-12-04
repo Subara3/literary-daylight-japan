@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00993 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000158/card4710.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "暮れさうで暮れない夏の日も、自動車で驅け𢌞つて見る旅の私達には短かつた。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:dateInText "07-19" ;
+  sora:date "1927-07-19"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "津和野" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:14:00"^^xsd:time ;
+  sora:sunset "19:25:00"^^xsd:time ;
+  sora:seasonWord "夏の日" ;
+  sora:note "七月十九日の朝に益田を見てから汽車で津和野へ。このあと養老館を訪ねるころは「そろ〳〵薄暗かつた」" ;
+  geo:lat "34.47"^^xsd:decimal ;
+  geo:long "131.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q640586> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1927-07-19> .
+<https://www.aozora.gr.jp/cards/000158/card4710.html> a schema:Book ; schema:name "山陰土産"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　西日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "小林繁雄、門田裕志"@ja .
+p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

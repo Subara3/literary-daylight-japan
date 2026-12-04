@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M01197 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001095/card43173.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "朝五時十五分脱出、墓参の記というあたり、読んでごらんなさい。「月明りの中にポカリと黒い人影が二つ……ザクザクザクと霜柱をふみしめながら寂しい松林をすすんで……東天かすかに白み"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "05:15:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "霜柱" ;
+  sora:note "安吾が引いた新聞記事の文章。五時十五分に家を出て、墓に着くころ東が白む" .
+<https://www.aozora.gr.jp/cards/001095/card43173.html> a schema:Book ; schema:name "安吾巷談 02 天光光女史の場合"@ja ; schema:author p:a001095 ; sora:translated false ; sora:baseText "坂口安吾全集　08（筑摩書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "宮元淳一"@ja .
+p:a001095 a schema:Person ; schema:name "坂口安吾"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1095.html> ; schema:sameAs <http://www.wikidata.org/entity/Q132111>, <http://id.ndl.go.jp/auth/ndlna/00065587>, <http://viaf.org/viaf/4970625> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

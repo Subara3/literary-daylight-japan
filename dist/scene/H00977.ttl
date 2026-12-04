@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00977 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001639/card54095.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "朝は四時から　晩は八時十六時間の土掘りだ樺太の夏の日は長過ぎる"@ja ;
+  sora:placeText "南樺太" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "夏の日" ;
+  sora:note "詩。四時から八時は鉄道工事の労働時間で、空の様子は書かれていない。引用は行分けを詰めた形" ;
+  geo:lat "47.0"^^xsd:decimal ;
+  geo:long "142.7"^^xsd:decimal ;
+  sora:radiusKm "150"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001639/card54095.html> a schema:Book ; schema:name "章魚人夫"@ja ; schema:author p:a001639 ; sora:translated false ; sora:baseText "日本プロレタリア文学集・39　プロレタリア詩集（二）（新日本出版社）"@ja ; sora:inputBy "坂本真一"@ja ; sora:proofBy "雪森"@ja .
+p:a001639 a schema:Person ; schema:name "広海大治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1639.html> .

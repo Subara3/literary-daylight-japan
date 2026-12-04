@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03896 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/002153/card60467.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "燧岳の中腹は一帯の雲烟に鎖され夕陽之に反照す"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "09-26" ;
+  sora:date "1894-09-26"^^xsd:date ;
+  sora:yearBasis "初出が同じ年か翌年" ;
+  sora:placeText "尾瀬沼" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:33:00"^^xsd:time ;
+  sora:sunset "17:36:00"^^xsd:time ;
+  sora:note "午後三時に昼飯、山をいくつか越えて沼岸に着いた時の景色。明治27年" ;
+  geo:lat "36.93"^^xsd:decimal ;
+  geo:long "139.3"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11465382> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1894-09-26> .
+<https://www.aozora.gr.jp/cards/002153/card60467.html> a schema:Book ; schema:name "利根水源探検紀行"@ja ; schema:author p:a002153 ; sora:translated false ; sora:baseText "臺灣生蕃探檢記（博文館）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a002153 a schema:Person ; schema:name "渡辺千吉郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person2153.html> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

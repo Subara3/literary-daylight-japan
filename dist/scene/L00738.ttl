@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00738 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000255/card1403.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "永い夏の日も暮れたと見えて夕陽が名残りなく消えてしまった。林は闇に包まれた。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:placeText "富士の裾野の林" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "夏" ;
+  sora:note "戦国の話" ;
+  geo:lat "35.3"^^xsd:decimal ;
+  geo:long "138.8"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000255/card1403.html> a schema:Book ; schema:name "神州纐纈城"@ja ; schema:author p:a000255 ; sora:translated false ; sora:baseText "神州纐纈城（大衆文学館、講談社）"@ja ; sora:inputBy "小林繁雄、門田裕志"@ja ; sora:proofBy "六郷梧三郎"@ja .
+p:a000255 a schema:Person ; schema:name "国枝史郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person255.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11420990>, <http://id.ndl.go.jp/auth/ndlna/00037367>, <http://viaf.org/viaf/4788767> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

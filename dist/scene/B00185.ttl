@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:B00185 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000106/card53242.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "函根の山は短か日のことに短かく、み冬さり霜下り来れば、午過ぎて日の目も知らず"@ja ;
+  sora:placeText "箱根" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "冬" ;
+  sora:note "詞書に大正十年冬、小田原近郊とある" ;
+  geo:lat "35.23"^^xsd:decimal ;
+  geo:long "139.05"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q671040> .
+<https://www.aozora.gr.jp/cards/000106/card53242.html> a schema:Book ; schema:name "観相の秋"@ja ; schema:author p:a000106 ; sora:translated false ; sora:baseText "白秋全集　8（岩波書店）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "フクポー"@ja .
+p:a000106 a schema:Person ; schema:name "北原白秋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person106.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1066026>, <http://id.ndl.go.jp/auth/ndlna/00032140>, <http://viaf.org/viaf/17342486> .

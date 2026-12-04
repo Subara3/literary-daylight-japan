@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00454 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000156/card18368.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "それは日暮れに近い時で、そのだゞツ廣い野原に、そのくひだけが、たつた一本しよんぼり立つてゐた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "石狩平野" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "雪の野ツ原" ;
+  sora:note "移住した日の回想。雪の野原を歩いている。skyは「日暮れに近い」から" ;
+  geo:lat "43.17"^^xsd:decimal ;
+  geo:long "141.32"^^xsd:decimal ;
+  sora:radiusKm "20"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000156/card18368.html> a schema:Book ; schema:name "防雪林"@ja ; schema:author p:a000156 ; sora:translated false ; sora:baseText "防雪林・不在地主（岩波文庫、岩波書店）"@ja ; sora:inputBy "山本洋一"@ja ; sora:proofBy "小林繁雄、林幸雄"@ja .
+p:a000156 a schema:Person ; schema:name "小林多喜二"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person156.html> ; schema:sameAs <http://www.wikidata.org/entity/Q405234>, <http://id.ndl.go.jp/auth/ndlna/00033487>, <http://viaf.org/viaf/51848570> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

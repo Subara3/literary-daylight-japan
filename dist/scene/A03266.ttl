@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03266 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000162/card2632.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "夕方の四時近く、いつとなく夕涼が動き出して西日を受けた入江の海の小波が白々と輝き出した頃"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:dateInText "1923-08" ;
+  sora:date "1923-08"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "古宇（西伊豆）" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:seasonWord "八月" ;
+  sora:note "末尾の九月一日の大地震で1923年とわかる。一か月の滞在中の習慣" ;
+  geo:lat "35.02"^^xsd:decimal ;
+  geo:long "138.83"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000162/card2632.html> a schema:Book ; schema:name "樹木とその葉 33 海辺八月"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "若山牧水全集　第七卷（雄鷄社）"@ja ; sora:inputBy "柴武志"@ja ; sora:proofBy "浅原庸子"@ja .
+p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

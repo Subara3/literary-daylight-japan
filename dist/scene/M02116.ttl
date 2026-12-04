@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02116 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000042/card1682.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "時計を見ると四時であるのに周囲が騒がしい。甲板へ出て見るともうポートセイドに着いていた。夜明け前の市街は暑そうなかわいた霧を浴びている。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:dateInText "04-29" ;
+  sora:date "1909-04-29"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
+  sora:placeText "ポートサイド" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "05:09:00"^^xsd:time ;
+  sora:sunset "18:28:00"^^xsd:time ;
+  sora:sunAltitude "-14.5"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "1909年のヨーロッパ行きの日記。年は留学の年から補った。街や樹木は見えている" ;
+  geo:lat "31.26"^^xsd:decimal ;
+  geo:long "32.3"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q134509> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1909-04-29> .
+<https://www.aozora.gr.jp/cards/000042/card1682.html> a schema:Book ; schema:name "旅日記から"@ja ; schema:author p:a000042 ; sora:translated false ; sora:baseText "寺田寅彦随筆集　第一巻（岩波文庫、岩波書店）"@ja ; sora:inputBy "田辺浩昭"@ja ; sora:proofBy "かとうかおり、田中敬三"@ja .
+p:a000042 a schema:Person ; schema:name "寺田寅彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person42.html> ; schema:sameAs <http://www.wikidata.org/entity/Q895919>, <http://id.ndl.go.jp/auth/ndlna/00083550>, <http://viaf.org/viaf/76485138> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

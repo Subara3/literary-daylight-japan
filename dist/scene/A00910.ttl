@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00910 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000260/card1430.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "日ざしの様子ではもう四時近いと思われた。寒は二、三日前に明けたけれども、朝から底冷えのするような寒さだった。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "16:00:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:dateInText "1917-02" ;
+  sora:date "1917-02"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "東京・飯倉一丁目" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
+  sora:seasonWord "寒明けの二、三日後" ;
+  sora:note "日ざしから時刻を読む" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000260/card1430.html> a schema:Book ; schema:name "支倉事件"@ja ; schema:author p:a000260 ; sora:translated false ; sora:baseText "日本探偵小説全集1　黒岩涙香・小酒井不木・甲賀三郎集（創元推理文庫、東京創元社）"@ja ; sora:inputBy "網迫、土屋隆"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000260 a schema:Person ; schema:name "甲賀三郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person260.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11577982>, <http://id.ndl.go.jp/auth/ndlna/00033960>, <http://viaf.org/viaf/37719440> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

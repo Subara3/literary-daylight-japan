@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00997 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000158/card1503.html> ;
+  sora:kind "月と空" ;
+  sora:quote "朝日は谷々へ射して来た。　田圃道の草露は足を濡らして、かゆい。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "09" ;
+  sora:date "--09"^^xsd:gMonth ;
+  sora:placeText "小諸" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:monthSunriseMin "05:17:00"^^xsd:time ;
+  sora:monthSunriseMax "05:39:00"^^xsd:time ;
+  sora:monthSunsetMin "17:34:00"^^xsd:time ;
+  sora:monthSunsetMax "18:17:00"^^xsd:time ;
+  sora:seasonWord "九月も半ば過ぎ" ;
+  sora:note "谷に日が届く時刻の話" ;
+  geo:lat "36.33"^^xsd:decimal ;
+  geo:long "138.43"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q838657> .
+<https://www.aozora.gr.jp/cards/000158/card1503.html> a schema:Book ; schema:name "千曲川のスケッチ"@ja ; schema:author p:a000158 ; sora:translated false ; sora:baseText "千曲川のスケッチ（新潮文庫、新潮社）"@ja ; sora:inputBy "割子田数哉"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000158 a schema:Person ; schema:name "島崎藤村"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person158.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1093783>, <http://id.ndl.go.jp/auth/ndlna/00071373>, <http://viaf.org/viaf/2480937> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

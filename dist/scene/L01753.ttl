@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01753 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001049/card4920.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "『十二月の二十一日には、六月に起つた事の正反対な事が起る。太陽は朝八時に上つて、午後四時にはもう沈んで了ふ。八時間が昼で十六時間が夜なのだ。"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:time "08:00:00"^^xsd:time ;
+  sora:dateInText "12-21" ;
+  sora:date "--12-21"^^xsd:gMonthDay ;
+  sora:placeText "フランス" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "標準時不明" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬至" ;
+  sora:note "翻訳。一般論" ;
+  geo:lat "46.5"^^xsd:decimal ;
+  geo:long "2.5"^^xsd:decimal ;
+  sora:radiusKm "500"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001049/card4920.html> a schema:Book ; schema:name "科学の不思議"@ja ; schema:author p:a001049 ; sora:translated true ; schema:translator "大杉栄・伊藤野枝"@ja ; sora:baseText "定本　伊藤野枝全集　第四巻　翻訳（學藝書林）"@ja ; sora:inputBy "小林繁雄、門田裕志"@ja ; sora:proofBy "トレンドイースト"@ja .
+p:a001049 a schema:Person ; schema:name "ファーブルジャン・アンリ"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1049.html> ; schema:sameAs <http://www.wikidata.org/entity/Q313348>, <http://id.ndl.go.jp/auth/ndlna/00439133>, <http://viaf.org/viaf/51689251> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

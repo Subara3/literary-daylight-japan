@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M02208 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000906/card45068.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "朝日の光は一面の白雪をてらしてゐます。東南東の微風です。「引き綱を放て。」とアムンセンの命令が下りました。　そして今、千九百二十六年五月十一日午前八時五十分、ノルゲ号は静かに上空へと昇つてゆきました。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "08:50:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:dateInText "1926-05-11" ;
+  sora:date "1926-05-11"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "キングス・ベイ（スピッツベルゲン）" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "標準時不明" ;
+  sora:note "この緯度の五月は白夜だが「朝日の光」と書く" ;
+  geo:lat "78.92"^^xsd:decimal ;
+  geo:long "11.93"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q55669> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1926-05-11> .
+<https://www.aozora.gr.jp/cards/000906/card45068.html> a schema:Book ; schema:name "北極のアムンセン"@ja ; schema:author p:a000906 ; sora:translated false ; sora:baseText "日本児童文学大系　第十六巻（ほるぷ出版）"@ja ; sora:inputBy "菅野朋子"@ja ; sora:proofBy "門田裕志"@ja .
+p:a000906 a schema:Person ; schema:name "豊島与志雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person906.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11633503>, <http://id.ndl.go.jp/auth/ndlna/00085894>, <http://viaf.org/viaf/281174208> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

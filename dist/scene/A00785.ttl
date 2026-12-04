@@ -1,0 +1,25 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A00785 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000083/card47565.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "だが、京子のいった六時が来ても、京子達は帰って来る容子がなかった。室内の電灯がともり、海上がいつとなくたそがれ、最後までほのかに見えていた天城の連山も、夕雲にとざされ"@ja ;
+  sora:sky sora:sky-getting_dark ;
+  sora:time "18:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeBasis "不明" ;
+  sora:note "海の向こうに天城が見える別荘。このあと闇が海を覆い、その後の時計が六時四十五分" .
+<https://www.aozora.gr.jp/cards/000083/card47565.html> a schema:Book ; schema:name "第二の接吻"@ja ; schema:author p:a000083 ; sora:translated false ; sora:baseText "第二の接吻（文春ネスコ）"@ja ; sora:inputBy "岡山勝美"@ja ; sora:proofBy "岡村和彦"@ja .
+p:a000083 a schema:Person ; schema:name "菊池寛"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person83.html> ; schema:sameAs <http://www.wikidata.org/entity/Q647687>, <http://id.ndl.go.jp/auth/ndlna/00030594>, <http://viaf.org/viaf/73970901> .
+sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

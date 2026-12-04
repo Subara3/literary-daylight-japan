@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02391 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000325/card2195.html> ;
+  sora:kind "月と空" ;
+  sora:quote "六月の爽やかな暁風が、私の微動もしない頬を撫た。私はサッキから眼を覚ましているのである。　この湘南の「海浜サナトリウム」の全景は、しずしずと今、初夏の光芒の中に、露出されようとしている。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:dateInText "06" ;
+  sora:date "--06"^^xsd:gMonth ;
+  sora:placeText "湘南" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "初夏" ;
+  sora:note "まどろんで再び眼をあけると六時半" .
+<https://www.aozora.gr.jp/cards/000325/card2195.html> a schema:Book ; schema:name "蝱の囁き ――肺病の唄――"@ja ; schema:author p:a000325 ; sora:translated false ; sora:baseText "火星の魔術師（国書刊行会）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "川山隆"@ja .
+p:a000325 a schema:Person ; schema:name "蘭郁二郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person325.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11625260>, <http://id.ndl.go.jp/auth/ndlna/00064375>, <http://viaf.org/viaf/18789297> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

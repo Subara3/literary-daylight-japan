@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00915 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000134/card721.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "東京は靄の濃い晩秋だった。街は靄から明けて靄の中に暮れていった。"@ja ;
+  sora:placeText "東京" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "晩秋" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000134/card721.html> a schema:Book ; schema:name "猟奇の街"@ja ; schema:author p:a000134 ; sora:translated false ; sora:baseText "恐怖城　他5編（春陽文庫、春陽堂書店）"@ja ; sora:inputBy "大野晋"@ja ; sora:proofBy "吉田亜津美"@ja .
+p:a000134 a schema:Person ; schema:name "佐左木俊郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person134.html> ; schema:sameAs <http://www.wikidata.org/entity/Q339670>, <http://id.ndl.go.jp/auth/ndlna/00262176>, <http://viaf.org/viaf/46700658> .

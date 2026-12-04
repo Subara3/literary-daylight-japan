@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00492 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001468/card50749.html> ;
+  sora:kind "月と空" ;
+  sora:quote "浅間の山がセピア色に旭日をうけて、白い煙が悠然噴き出て居る光景もよいが"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "08" ;
+  sora:date "--08"^^xsd:gMonth ;
+  sora:placeText "軽井沢" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "04:51:00"^^xsd:time ;
+  sora:monthSunriseMax "05:16:00"^^xsd:time ;
+  sora:monthSunsetMin "18:18:00"^^xsd:time ;
+  sora:monthSunsetMax "18:53:00"^^xsd:time ;
+  sora:seasonWord "八月の末" ;
+  sora:note "朝日を受けた浅間山" ;
+  geo:lat "36.35"^^xsd:decimal ;
+  geo:long "138.6"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1012064> .
+<https://www.aozora.gr.jp/cards/001468/card50749.html> a schema:Book ; schema:name "死線を越えて 02 太陽を射るもの"@ja ; schema:author p:a001468 ; sora:translated false ; sora:baseText "死線を越えて（三部作全一巻）（キリスト新聞社）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
+p:a001468 a schema:Person ; schema:name "賀川豊彦"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1468.html> ; schema:sameAs <http://www.wikidata.org/entity/Q731925>, <http://id.ndl.go.jp/auth/ndlna/00024762>, <http://viaf.org/viaf/56926819> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

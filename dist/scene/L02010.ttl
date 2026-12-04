@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02010 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000052/card5025.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "ようやく白んできた空がそこにあるということもわざとこしらえた背景のようである。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:placeText "京都・嵯峨の野宮" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "九月・晩秋（旧暦）" ;
+  sora:note "与謝野晶子訳。月が落ちたあとの夜明け" ;
+  geo:lat "35.0"^^xsd:decimal ;
+  geo:long "135.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q34600> .
+<https://www.aozora.gr.jp/cards/000052/card5025.html> a schema:Book ; schema:name "源氏物語 10 榊"@ja ; schema:author p:a000052 ; sora:translated false ; sora:baseText "全訳源氏物語　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "上田英代"@ja ; sora:proofBy "小林繁雄"@ja ; schema:sameAs <http://www.wikidata.org/entity/Q11635088> .
+p:a000052 a schema:Person ; schema:name "紫式部"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person52.html> ; schema:sameAs <http://www.wikidata.org/entity/Q81731>, <http://id.ndl.go.jp/auth/ndlna/00270993>, <http://viaf.org/viaf/95154208> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

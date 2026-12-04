@@ -1,0 +1,36 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00479 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/002177/card60663.html> ;
+  sora:kind "月と空" ;
+  sora:quote "をちこちの幕舎はおきて点呼の声ひと時聞え明り来むとす"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:dateInText "1944-10" ;
+  sora:date "1944-10"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "硫黄島" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:monthSunriseMin "05:27:00"^^xsd:time ;
+  sora:monthSunriseMax "05:41:00"^^xsd:time ;
+  sora:monthSunsetMin "16:56:00"^^xsd:time ;
+  sora:monthSunsetMax "17:22:00"^^xsd:time ;
+  sora:seasonWord "霜月近く" ;
+  sora:note "短歌。昭和十九年十月下旬の手紙、文中に「今日二十四日」。島の名は手紙に書かれていない" ;
+  geo:lat "24.78"^^xsd:decimal ;
+  geo:long "141.32"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q201633> .
+<https://www.aozora.gr.jp/cards/002177/card60663.html> a schema:Book ; schema:name "島の便り"@ja ; schema:author p:a002177 ; sora:translated false ; sora:baseText "鵠が音（中公文庫、中央公論社）"@ja ; sora:inputBy "和田幸子"@ja ; sora:proofBy "ミツボシ"@ja .
+p:a002177 a schema:Person ; schema:name "折口春洋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person2177.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11497501>, <http://id.ndl.go.jp/auth/ndlna/00062214>, <http://viaf.org/viaf/260438189> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

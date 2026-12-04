@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:H00007 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000025/card60286.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "殊更らにその輪廓の大きさと重々しさとを増した蝦夷富士は、鋼鐵のやうな空を立ち割つて日の出る方の空間にそゝり立つてゐる。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:placeText "蝦夷富士（羊蹄山）の見える農地" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "霜、秋の寒く更けた" ;
+  sora:note "日の出る方角に蝦夷富士" ;
+  geo:lat "42.83"^^xsd:decimal ;
+  geo:long "140.81"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q713619> .
+<https://www.aozora.gr.jp/cards/000025/card60286.html> a schema:Book ; schema:name "秋"@ja ; schema:author p:a000025 ; sora:translated false ; sora:baseText "有島武郎全集第八卷（筑摩書房）"@ja ; sora:inputBy "きりんの手紙"@ja ; sora:proofBy "木村杏実"@ja .
+p:a000025 a schema:Person ; schema:name "有島武郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person25.html> ; schema:sameAs <http://www.wikidata.org/entity/Q577180>, <http://id.ndl.go.jp/auth/ndlna/00003269>, <http://viaf.org/viaf/44423914> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

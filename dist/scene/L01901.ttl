@@ -1,0 +1,37 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01901 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000081/card47029.html> ;
+  sora:kind "月と空" ;
+  sora:quote "この七月のなかばのうちに十二の赤い朝焼けと湿度九〇の六日を数へ"@ja ;
+  sora:sky sora:sky-sunrise ;
+  sora:dateInText "1927-07" ;
+  sora:date "1927-07"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "花巻" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:monthSunriseMin "04:12:00"^^xsd:time ;
+  sora:monthSunriseMax "04:34:00"^^xsd:time ;
+  sora:monthSunsetMin "18:51:00"^^xsd:time ;
+  sora:monthSunsetMax "19:07:00"^^xsd:time ;
+  sora:weakReason "同じ言葉が別の月にも出る" ;
+  sora:seasonWord "七月のなかば" ;
+  sora:note "詩。日付は一九二七、七、一四。朝焼けの数を数えている" ;
+  geo:lat "39.39"^^xsd:decimal ;
+  geo:long "141.11"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q317827> .
+<https://www.aozora.gr.jp/cards/000081/card47029.html> a schema:Book ; schema:name "詩ノート"@ja ; schema:author p:a000081 ; sora:translated false ; sora:baseText "宮沢賢治集全集2（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "伊藤雄介"@ja ; sora:proofBy "米田"@ja .
+p:a000081 a schema:Person ; schema:name "宮沢賢治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person81.html> ; schema:sameAs <http://www.wikidata.org/entity/Q55993>, <http://id.ndl.go.jp/auth/ndlna/00045685>, <http://viaf.org/viaf/68968087> .
+sora:sky-sunrise a sora:Sky, skos:Concept ; rdfs:label "日の出"@ja ; skos:prefLabel "日の出"@ja ; skos:definition "太陽の上のふちが地平線に出るとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

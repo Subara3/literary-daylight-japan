@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00092 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000050/card3653.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "（……四時半頃にもなりましょうか。）（時計が止ったよ――気をつけておいで。）　と大な懐中時計と、旗竿の影を、すっくり立って、片頬夕日を浴びながら、熟と落着いて視めていなさる。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "16:30:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "唄立山" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "秋の日は釣瓶落しだ、もうやがて初冬" ;
+  sora:note "時計が止まっているので人の見当の時刻。山の影はもう薄暗い。少し後に日暮" .
+<https://www.aozora.gr.jp/cards/000050/card3653.html> a schema:Book ; schema:name "唄立山心中一曲"@ja ; schema:author p:a000050 ; sora:translated false ; sora:baseText "泉鏡花集成6（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "高柳典子"@ja .
+p:a000050 a schema:Person ; schema:name "泉鏡花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person50.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1064272>, <http://id.ndl.go.jp/auth/ndlna/00024402>, <http://viaf.org/viaf/27207488> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

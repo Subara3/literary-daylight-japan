@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A01912 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000121/card45212.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "時計を見ると三時四十分でした。さっきは、入口のガラス戸の下までさしていた日ざしが、いまは、上の方に"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "15:40:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "冬" ;
+  sora:note "戸の上の方にほんの少し残る日ざし。季節は前の段の「冬の午後」" .
+<https://www.aozora.gr.jp/cards/000121/card45212.html> a schema:Book ; schema:name "いぼ"@ja ; schema:author p:a000121 ; sora:translated false ; sora:baseText "童話集　ごんぎつね｜最後の胡弓ひき　ほか十四編（講談社文庫、講談社）"@ja ; sora:inputBy "土屋隆"@ja ; sora:proofBy "noriko saito"@ja .
+p:a000121 a schema:Person ; schema:name "新美南吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person121.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1989968>, <http://id.ndl.go.jp/auth/ndlna/00054449>, <http://viaf.org/viaf/75179012> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

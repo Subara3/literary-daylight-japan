@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01193 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001383/card56866.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "夏の夜の明け易くあたりが白み初めて来て師匠もいつかくたびれたのであろう寝入ってしまったようである"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:placeText "大阪" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:seasonWord "夏の夜の明け易く" ;
+  geo:lat "34.68"^^xsd:decimal ;
+  geo:long "135.51"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q35765> .
+<https://www.aozora.gr.jp/cards/001383/card56866.html> a schema:Book ; schema:name "春琴抄"@ja ; schema:author p:a001383 ; sora:translated false ; sora:baseText "ちくま日本文学014　谷崎潤一郎（筑摩書房）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "酒井裕二"@ja .
+p:a001383 a schema:Person ; schema:name "谷崎潤一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1383.html> ; schema:sameAs <http://www.wikidata.org/entity/Q316213>, <http://id.ndl.go.jp/auth/ndlna/00082731>, <http://viaf.org/viaf/95021658> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

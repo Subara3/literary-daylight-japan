@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L00071 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000153/card4697.html> ;
+  sora:kind "月と空" ;
+  sora:quote "十月下旬の短かい日が、何時しかトップリと暮れて了つて、霜も降るべく鋼鐵色に冴えた空には白々と天の河が横はつた。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:dateInText "10" ;
+  sora:date "--10"^^xsd:gMonth ;
+  sora:placeText "岩手の山間の村" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:shortDay true ;
+  sora:seasonWord "秋も既う末" .
+<https://www.aozora.gr.jp/cards/000153/card4697.html> a schema:Book ; schema:name "赤痢"@ja ; schema:author p:a000153 ; sora:translated false ; sora:baseText "石川啄木作品集　第三巻（昭和出版社）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000153 a schema:Person ; schema:name "石川啄木"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person153.html> ; schema:sameAs <http://www.wikidata.org/entity/Q467747>, <http://id.ndl.go.jp/auth/ndlna/00021358>, <http://viaf.org/viaf/51691113> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

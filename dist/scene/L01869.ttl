@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01869 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001758/card55970.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "ホオフに来た時は、もう五時で、明るくなっていた。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:dateInText "10" ;
+  sora:date "--10"^^xsd:gMonth ;
+  sora:placeText "ホーフ（ドイツ）" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合わない" ;
+  sora:mismatchReason "わからない" ;
+  sora:mismatchNote "十月の五時にしては明るい" ;
+  sora:note "翻訳。冒頭のミュンヘン発車が十月の夜。十月の五時としては明るすぎる" ;
+  geo:lat "50.32"^^xsd:decimal ;
+  geo:long "11.92"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q6938> .
+<https://www.aozora.gr.jp/cards/001758/card55970.html> a schema:Book ; schema:name "鉄道事故"@ja ; schema:author p:a001758 ; sora:translated true ; schema:translator "実吉捷郎"@ja ; sora:baseText "トオマス・マン短篇集（岩波文庫、岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "酒井裕二"@ja .
+p:a001758 a schema:Person ; schema:name "マンパウル・トーマス"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1758.html> ; schema:sameAs <http://www.wikidata.org/entity/Q37030>, <http://id.ndl.go.jp/auth/ndlna/00448709>, <http://viaf.org/viaf/54151065> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

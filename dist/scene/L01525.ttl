@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01525 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000702/card57235.html> ;
+  sora:kind "月と空" ;
+  sora:quote "町の後から比熊山の古城址が頭上に迫つてもう大分暗い。峡の空には淡い星も見える。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "07" ;
+  sora:date "--07"^^xsd:gMonth ;
+  sora:placeText "広島県三次" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "04:58:00"^^xsd:time ;
+  sora:monthSunriseMax "05:17:00"^^xsd:time ;
+  sora:monthSunsetMin "19:14:00"^^xsd:time ;
+  sora:monthSunsetMax "19:26:00"^^xsd:time ;
+  sora:seasonWord "七月のはじめ" ;
+  sora:note "「鵜飼はいふまでもなく日没を待つて行はれる」のすぐ後" ;
+  geo:lat "34.8"^^xsd:decimal ;
+  geo:long "132.85"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q840591> .
+<https://www.aozora.gr.jp/cards/000702/card57235.html> a schema:Book ; schema:name "三次の鵜飼"@ja ; schema:author p:a000702 ; sora:translated false ; sora:baseText "ふるさと文学館　第四〇巻　【広島】（ぎょうせい）"@ja ; sora:inputBy "岡村和彦"@ja ; sora:proofBy "noriko saito"@ja .
+p:a000702 a schema:Person ; schema:name "中村憲吉"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person702.html> ; schema:sameAs <http://www.wikidata.org/entity/Q371479>, <http://id.ndl.go.jp/auth/ndlna/00051648>, <http://viaf.org/viaf/228453219> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

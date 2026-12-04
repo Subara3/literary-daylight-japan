@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02233 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000885/card51307.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "くれなゐの扇に惜しき涙なりき嵯峨のみじか夜暁寒かりし"@ja ;
+  sora:placeText "京都、嵯峨" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "みじか夜" ;
+  sora:note "短歌。夏の短い夜の明け方" ;
+  geo:lat "35.0"^^xsd:decimal ;
+  geo:long "135.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q34600> .
+<https://www.aozora.gr.jp/cards/000885/card51307.html> a schema:Book ; schema:name "みだれ髪"@ja ; schema:author p:a000885 ; sora:translated false ; sora:baseText "みだれ髪（新潮文庫、新潮社）"@ja ; sora:inputBy "田中哲郎"@ja ; sora:proofBy "富田倫生"@ja .
+p:a000885 a schema:Person ; schema:name "与謝野晶子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person885.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464104>, <http://id.ndl.go.jp/auth/ndlna/00096690>, <http://viaf.org/viaf/9966123> .

@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01313 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card1706.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "おりから五点をうつ床上の置き時計を顧みて、「おおもう五時じゃ、日が短いな。武はどうしつろ？」"@ja ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:dateInText "11-23" ;
+  sora:date "--11-23"^^xsd:gMonthDay ;
+  sora:placeText "東京" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "06:24:00"^^xsd:time ;
+  sora:sunset "16:32:00"^^xsd:time ;
+  sora:shortDay true ;
+  sora:seasonWord "新嘗祭" ;
+  sora:note "次の節が新嘗祭の午後の青山墓地で、同じ日と読める。空の描写はなく日の短さだけなので season" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000280/card1706.html> a schema:Book ; schema:name "小説　不如帰"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "小説　不如帰（岩波文庫、岩波書店）"@ja ; sora:inputBy "鈴木伸吾"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .

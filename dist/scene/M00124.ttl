@@ -1,0 +1,36 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M00124 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000864/card2651.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "福島で夜があけた。小池は長い足のやり場に困っている。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "07:00:00"^^xsd:time ;
+  sora:timeWord "以前" ;
+  sora:dateInText "12" ;
+  sora:date "1917-12-25"^^xsd:date ;
+  sora:yearBasis "推定" ;
+  sora:placeText "福島（奥羽線の汽車）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:52:00"^^xsd:time ;
+  sora:sunset "16:25:00"^^xsd:time ;
+  sora:seasonWord "雪" ;
+  sora:note "同じ汽車が七時に板谷着。坂を登る時間があるので夜明けはさらに前。十二月二十六日の前日で文末に（大正七年三月）" ;
+  geo:lat "37.8"^^xsd:decimal ;
+  geo:long "140.3"^^xsd:decimal ;
+  sora:radiusKm "30"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1917-12-25> .
+<https://www.aozora.gr.jp/cards/000864/card2651.html> a schema:Book ; schema:name "五色温泉スキー日記"@ja ; schema:author p:a000864 ; sora:translated false ; sora:baseText "山と雪の日記（中公文庫、中央公論社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "ちはる"@ja .
+p:a000864 a schema:Person ; schema:name "板倉勝宣"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person864.html> ; schema:sameAs <http://www.wikidata.org/entity/Q45830610> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

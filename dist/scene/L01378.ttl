@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L01378 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001900/card58088.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "それは一七五六年七月の、ある夜明けの三時であった。月は明るく空にかかっていたが、その光りはしだいに薄れかかっていた。東の空にはもう一條の細い黄いろい線が現われ"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "03:00:00"^^xsd:time ;
+  sora:dateInText "1756-07" ;
+  sora:date "1756-07"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "ヴェストファーレン（ドイツ）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "場所なし" ;
+  sora:note "翻訳" .
+<https://www.aozora.gr.jp/cards/001900/card58088.html> a schema:Book ; schema:name "ユダヤ人のブナの木 山深きヴェストファーレンの風俗画"@ja ; schema:author p:a001900 ; sora:translated true ; schema:translator "番匠谷英一"@ja ; sora:baseText "ユダヤ人のブナの木（岩波文庫、岩波書店）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "日野ととり"@ja .
+p:a001900 a schema:Person ; schema:name "ドロステ＝ヒュルスホフアネッテ・フォン"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1900.html> ; schema:sameAs <http://www.wikidata.org/entity/Q57307>, <http://id.ndl.go.jp/auth/ndlna/00521294>, <http://viaf.org/viaf/56618775> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

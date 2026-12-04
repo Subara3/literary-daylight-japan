@@ -1,0 +1,26 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:M03870 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000162/card4393.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "友人と共に夕食後の散歩から歸つて來たのは丁度七時前であつた。夏の初めにありがちのいやに蒸し暑い風の無い重々しい氣の耐へがたいまで身に迫つて來る日で、室に入つて洋燈を點けるのも懶いので、暫くは戲談口などきき合ひながら、黄昏の微光の漂つて居る室"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "前" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "夏の初め" .
+<https://www.aozora.gr.jp/cards/000162/card4393.html> a schema:Book ; schema:name "一家"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "若山牧水全集　第九卷（雄鶏社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "今井忠夫"@ja .
+p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

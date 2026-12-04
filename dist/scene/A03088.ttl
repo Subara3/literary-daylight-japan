@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03088 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001869/card57787.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "明くる朝の三時すぎ。甲斐と喜兵衛と又之助は、馬に乗って宿を出た。宿を出るときはまだ暗かったが、瑞巌寺のあたりで明けはじめ、高城川を渡るときには日が昇った。"@ja ;
+  sora:sky sora:sky-dark ;
+  sora:time "03:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeText "松島の手前の宿場" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:note "時代物。宿から瑞巌寺、高城川までの道のりで夜明けと日の出も絞れる" ;
+  geo:lat "38.37"^^xsd:decimal ;
+  geo:long "141.06"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1144855> .
+<https://www.aozora.gr.jp/cards/001869/card57787.html> a schema:Book ; schema:name "樅ノ木は残った 03 第三部"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第十巻　樅ノ木は残った（下）（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "富田晶子"@ja .
+p:a001869 a schema:Person ; schema:name "山本周五郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1869.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7506266>, <http://id.ndl.go.jp/auth/ndlna/00093563>, <http://viaf.org/viaf/24758285> .
+sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

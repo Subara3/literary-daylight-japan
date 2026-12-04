@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:L02067 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001764/card55990.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "止むを得ず午前二時半に出発して次の町まで人力車を走らせたが、目的地へ着いた時には鶏が鳴き始め、夜も白々と明けかけていた。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "02:30:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "四日市の次の町" ;
+  sora:placeBasis "前後の文" ;
+  sora:seasonWord "夏" ;
+  sora:note "翻訳。L02066の翌朝" .
+<https://www.aozora.gr.jp/cards/001764/card55990.html> a schema:Book ; schema:name "日本その日その日 03 日本その日その日"@ja ; schema:author p:a001764 ; sora:translated true ; schema:translator "石川欣一"@ja ; sora:baseText "日本その日その日1〔全3巻〕（東洋文庫、平凡社）"@ja ; sora:inputBy "荒木則子"@ja ; sora:proofBy "雪森、富田晶子"@ja .
+p:a001764 a schema:Person ; schema:name "モースエドワード・シルヴェスター"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1764.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2519303>, <http://id.ndl.go.jp/auth/ndlna/00450610>, <http://viaf.org/viaf/17334268> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

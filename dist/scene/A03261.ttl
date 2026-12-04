@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:A03261 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000162/card4633.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "両手で洋傘を持ち、前こゞみになつて、小走りに走りながら薄暗い野原の路を急いだ。午後七時、湖岸の中屋ホテルといふに草鞋をぬいだ。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "19:00:00"^^xsd:time ;
+  sora:timeWord "以前" ;
+  sora:dateInText "10-28" ;
+  sora:date "--10-28"^^xsd:gMonthDay ;
+  sora:placeText "吉田〜船津（河口湖）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:02:00"^^xsd:time ;
+  sora:sunset "16:56:00"^^xsd:time ;
+  sora:note "吉田で暮れかけ、船津着が七時。日付は次の日記が十月二十九日" ;
+  geo:lat "35.5"^^xsd:decimal ;
+  geo:long "138.77"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1004231> .
+<https://www.aozora.gr.jp/cards/000162/card4633.html> a schema:Book ; schema:name "木枯紀行"@ja ; schema:author p:a000162 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　中部日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "浅原庸子"@ja .
+p:a000162 a schema:Person ; schema:name "若山牧水"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person162.html> ; schema:sameAs <http://www.wikidata.org/entity/Q532557>, <http://id.ndl.go.jp/auth/ndlna/00090279>, <http://viaf.org/viaf/8701526> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

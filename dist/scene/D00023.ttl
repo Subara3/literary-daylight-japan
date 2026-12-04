@@ -1,0 +1,31 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:D00023 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://dl.ndl.go.jp/pid/915496> ;
+  sora:kind "時刻と空" ;
+  sora:quote "髪を結ひに行くと云つて席を出たのは、短い秋の日も稍傾き初めた午後の三時頃であつた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:time "15:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "大阪・阪町" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "日付なし・絞れる" ;
+  sora:note "コマ17。「その五」。前の文に「秋も今日が名残り」。阪町の電車道を上本町の方へ歩く" ;
+  geo:lat "34.68"^^xsd:decimal ;
+  geo:long "135.51"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q35765> .
+<https://dl.ndl.go.jp/pid/915496> a schema:Book ; schema:name "千代菊清二 : 阪町心中"@ja ; schema:author p:n915496 ; sora:translated false ; sora:baseText "三陽堂、1918年"@ja .
+p:n915496 a schema:Person ; schema:name "吉田常夏"@ja .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .
