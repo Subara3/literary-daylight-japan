@@ -17,15 +17,23 @@ s:A00841 a sora:Scene ;
   sora:quote "今朝六時半に起きた時も亦冬とは云ひながらあまり暗かつた。"@ja ;
   sora:sky sora:sky-dark ;
   sora:time "06:30:00"^^xsd:time ;
+  sora:date "1911-01-08"^^xsd:date ;
+  sora:yearBasis "初出が同じ年か翌年" ;
   sora:placeText "伊東" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "日付なし・絞れる" ;
+  sora:sunrise "06:52:00"^^xsd:time ;
+  sora:sunset "16:48:00"^^xsd:time ;
+  sora:sunAltitude "-4.9"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:winter true ;
+  sora:shortDay true ;
   sora:seasonWord "冬" ;
   sora:note "地名は抜粋の前後になく、作者の郷里として入れた。日の出る頃に曇り空が段々明るくなる" ;
   geo:lat "34.97"^^xsd:decimal ;
   geo:long "139.1"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q721163> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q721163> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-01-08> .
 <https://www.aozora.gr.jp/cards/000120/card4663.html> a schema:Book ; schema:name "海郷風物記"@ja ; schema:author p:a000120 ; sora:translated false ; sora:baseText "現代日本紀行文学全集　東日本編（ほるぷ出版）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000120 a schema:Person ; schema:name "木下杢太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person120.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1343550>, <http://id.ndl.go.jp/auth/ndlna/00031459>, <http://viaf.org/viaf/259908479> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

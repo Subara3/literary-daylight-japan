@@ -23,6 +23,9 @@ s:A02636 a sora:Scene ;
   sora:yearBasis "本文" ;
   sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "淡雪" ;
   sora:note "詩。日付は副題" .
 <https://www.aozora.gr.jp/cards/000311/card4183.html> a schema:Book ; schema:name "海辺小曲（一九二三年二月――）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第十八巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "磐余彦"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .

@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00707 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001054/card42150.html> ;
+  sora:kind "月と空" ;
+  sora:quote "秥蝉縣の古碑を横ぎりながら温井里に着いたのは、暮色蒼然たる頃であつた。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "04" ;
+  sora:date "--04"^^xsd:gMonth ;
+  sora:placeText "朝鮮・温井里温泉（龍岡）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:44:00"^^xsd:time ;
+  sora:monthSunriseMax "06:26:00"^^xsd:time ;
+  sora:monthSunsetMin "19:01:00"^^xsd:time ;
+  sora:monthSunsetMax "19:29:00"^^xsd:time ;
+  sora:seasonWord "四月" ;
+  sora:note "「今年の四月」（初出1924年1月なので1923年か）。一浴して出ると満月に近い月が東の山の上" ;
+  geo:lat "38.9"^^xsd:decimal ;
+  geo:long "125.4"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001054/card42150.html> a schema:Book ; schema:name "温泉雑記"@ja ; schema:author p:a001054 ; sora:translated false ; sora:baseText "青陵随筆（座右寶刊行會）"@ja ; sora:inputBy "鈴木厚司"@ja ; sora:proofBy "門田裕志"@ja .
+p:a001054 a schema:Person ; schema:name "浜田青陵"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1054.html> ; schema:sameAs <http://www.wikidata.org/entity/Q366007>, <http://id.ndl.go.jp/auth/ndlna/00006591>, <http://viaf.org/viaf/307173291> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

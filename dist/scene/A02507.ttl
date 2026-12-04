@@ -21,9 +21,17 @@ s:A02507 a sora:Scene ;
   sora:dateInText "1958-06-09" ;
   sora:date "1958-06-09"^^xsd:date ;
   sora:yearBasis "本文" ;
-  sora:placeBasis "不明" ;
-  sora:verdict "場所なし" ;
+  sora:placeText "名古屋" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "04:38:00"^^xsd:time ;
+  sora:sunset "19:05:00"^^xsd:time ;
+  sora:sunAltitude "26.5"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
   sora:note "香取旅館の所在地は抜粋では不明" ;
+  geo:lat "35.18"^^xsd:decimal ;
+  geo:long "136.91"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q11751> ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1958-06-09> .
 <https://www.aozora.gr.jp/cards/001558/card52711.html> a schema:Book ; schema:name "古川ロッパ昭和日記 24 昭和三十三年"@ja ; schema:author p:a001558 ; sora:translated false ; sora:baseText "古川ロッパ昭和日記〈晩年篇〉　新装版（晶文社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "きゅうり"@ja .
 p:a001558 a schema:Person ; schema:name "古川緑波"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1558.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4204316>, <http://id.ndl.go.jp/auth/ndlna/00014749>, <http://viaf.org/viaf/8652793> .

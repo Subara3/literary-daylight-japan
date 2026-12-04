@@ -1,0 +1,25 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00094 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000160/card3371.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "やがて午前三時をすこし廻って、月が出た。それから一時間半ほどたつと、東の天が白くなった。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "03:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeBasis "不明" ;
+  sora:note "三時過ぎの月の出から約一時間半後に東が白む。時刻は月の出のもの" .
+<https://www.aozora.gr.jp/cards/000160/card3371.html> a schema:Book ; schema:name "空中漂流一週間"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集　第6巻　太平洋魔城（三一書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "土屋隆"@ja .
+p:a000160 a schema:Person ; schema:name "海野十三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person160.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4346825>, <http://id.ndl.go.jp/auth/ndlna/00088753>, <http://viaf.org/viaf/291415368> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

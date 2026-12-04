@@ -17,8 +17,8 @@ s:A02136 a sora:Scene ;
   sora:quote "午前四時半東の空　白む発電所の煙突"@ja ;
   sora:sky sora:sky-dawn_begin ;
   sora:time "04:30:00"^^xsd:time ;
-  sora:placeText "炭山" ;
-  sora:placeBasis "明記" ;
+  sora:placeText "常磐炭田" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:note "詩。同じ詩の午前三時は「未だ夜は明けぬ」" .
 <https://www.aozora.gr.jp/cards/001620/card54014.html> a schema:Book ; schema:name "夜明の集会"@ja ; schema:author p:a001620 ; sora:translated false ; sora:baseText "日本プロレタリア文学集・38　プロレタリア詩集（一）（新日本出版社）"@ja ; sora:inputBy "坂本真一"@ja ; sora:proofBy "雪森"@ja .

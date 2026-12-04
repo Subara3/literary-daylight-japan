@@ -18,7 +18,8 @@ s:A01747 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "18:00:00"^^xsd:time ;
   sora:dateInText "01-16" ;
-  sora:date "--01-16"^^xsd:gMonthDay ;
+  sora:date "1946-01-16"^^xsd:date ;
+  sora:yearBasis "推定" ;
   sora:placeText "市川" ;
   sora:placeBasis "明記" ;
   sora:sunrise "06:50:00"^^xsd:time ;
@@ -29,7 +30,8 @@ s:A01747 a sora:Scene ;
   geo:lat "35.72"^^xsd:decimal ;
   geo:long "139.93"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q209785> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q209785> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1946-01-16> .
 <https://www.aozora.gr.jp/cards/001341/card51302.html> a schema:Book ; schema:name "荷風戦後日歴　第一"@ja ; schema:author p:a001341 ; sora:translated false ; sora:baseText "葛飾こよみ（毎日新聞社）"@ja ; sora:inputBy "Ｈ．ＹＡＭ"@ja ; sora:proofBy "米田"@ja .
 p:a001341 a schema:Person ; schema:name "永井荷風"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1341.html> ; schema:sameAs <http://www.wikidata.org/entity/Q530588>, <http://id.ndl.go.jp/auth/ndlna/00049619>, <http://viaf.org/viaf/68933376> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

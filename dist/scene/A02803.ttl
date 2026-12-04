@@ -21,7 +21,7 @@ s:A02803 a sora:Scene ;
   sora:placeText "ゴルロフカ（ドンバス）" ;
   sora:placeBasis "前後の文" ;
   sora:verdict "日付なし・絞れない" ;
-  sora:seasonWord "秋" ;
+  sora:seasonWord "一九二八年の初秋" ;
   geo:lat "48.3"^^xsd:decimal ;
   geo:long "38.05"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal .

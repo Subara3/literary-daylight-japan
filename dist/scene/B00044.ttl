@@ -17,7 +17,12 @@ s:B00044 a sora:Scene ;
   sora:quote "近頃は日が長くなったので晩飯を食うとすぐ七時半頃になってしまう"@ja ;
   sora:time "19:30:00"^^xsd:time ;
   sora:timeWord "頃" ;
-  sora:placeBasis "不明" ;
-  sora:note "手紙の文。空の様子そのものは書かれていない" .
+  sora:placeText "東京" ;
+  sora:placeBasis "前後の文" ;
+  sora:note "手紙の文。空の様子そのものは書かれていない" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
 <https://www.aozora.gr.jp/cards/000416/card3616.html> a schema:Book ; schema:name "出奔"@ja ; schema:author p:a000416 ; sora:translated false ; sora:baseText "伊藤野枝全集　上（學藝書林）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "UMEKI Yoshimi"@ja .
 p:a000416 a schema:Person ; schema:name "伊藤野枝"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person416.html> ; schema:sameAs <http://www.wikidata.org/entity/Q260984>, <http://id.ndl.go.jp/auth/ndlna/00022998>, <http://viaf.org/viaf/35400414> .

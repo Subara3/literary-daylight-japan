@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00877 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000311/card46254.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "夕暮、黄金い大きい月がのぼる櫟林の間をくらいまま走ってゆく。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "17:20:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:dateInText "1939-03-05" ;
+  sora:date "1939-03-05"^^xsd:date ;
+  sora:yearBasis "本文" ;
+  sora:placeText "武蔵嵐山から川越への電車" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:10:00"^^xsd:time ;
+  sora:sunset "17:41:00"^^xsd:time ;
+  sora:note "直前に「かえりの電車はもう五時二十分発だから六時すぎて川越につく迄電燈つけず」。月の出も同時" ;
+  geo:lat "36.0"^^xsd:decimal ;
+  geo:long "139.4"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-03-05> .
+<https://www.aozora.gr.jp/cards/000311/card46254.html> a schema:Book ; schema:name "日記 23 一九三九年（昭和十四年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十四巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "富田晶子"@ja .
+p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

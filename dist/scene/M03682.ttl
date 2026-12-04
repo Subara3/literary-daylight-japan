@@ -18,7 +18,7 @@ s:M03682 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "03:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
-  sora:dateInText "1936-08-19" ;
+  sora:dateInText "1936-08-20" ;
   sora:date "1936-08-20"^^xsd:date ;
   sora:yearBasis "本文" ;
   sora:placeText "満洲里" ;

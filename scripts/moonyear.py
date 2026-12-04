@@ -46,9 +46,10 @@ for l in gzip.open(R/'data/raw/aozora.jsonl.gz', 'rt', encoding='utf-8'):
             sco[Y] = (sum(q), len(q))
         s, n = sco[y]; o = max(v[0] for Y, v in sco.items() if Y != y)
         B[r['id']] = ['満月の日が合う', f'{n}日のうち{s}日。ほかの年は最大{o}日'] if n >= 5 and s/n >= .8 and s > o+1 else ['推定', f'満月 {s}/{n}、他の年最大{o}' if n else '']
+B.update({k: v for k, v in json.loads((R/'data/year_basis_fix.json').read_text(encoding='utf-8')).items() if k in B})  # 手で確かめた根拠（旧暦の換算など）は機械の結果より優先
 (R/'data/year_basis.json').write_text(json.dumps(B, ensure_ascii=False, indent=1), encoding='utf-8')
 print(len(B), collections.Counter(v[0] for v in B.values()))
 T = collections.defaultdict(collections.Counter)
-for r in X: T[(r['author'], r['title'][:12], r['sub'][:10], r['date_fixed'][:4])][' '.join(B[r['id']])] += 1
+for r in [r for r in X if r['id'] in B]: T[(r['author'], r['title'][:12], r['sub'][:10], r['date_fixed'][:4])][' '.join(B[r['id']])] += 1
 for k, v in sorted(T.items(), key=lambda x: -sum(x[1].values())):
     if any('推定' in a or '満月' in a for a in v): print(k, dict(v))

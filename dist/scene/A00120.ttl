@@ -18,6 +18,8 @@ s:A00120 a sora:Scene ;
   sora:sky sora:sky-getting_dark ;
   sora:time "16:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
+  sora:dateInText "03" ;
+  sora:date "--03"^^xsd:gMonth ;
   sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:note "監獄の面会人控所での会話" .

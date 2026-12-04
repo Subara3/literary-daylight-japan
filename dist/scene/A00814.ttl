@@ -18,12 +18,18 @@ s:A00814 a sora:Scene ;
   sora:sky sora:sky-sun_low ;
   sora:time "16:00:00"^^xsd:time ;
   sora:timeWord "頃" ;
-  sora:dateInText "03" ;
-  sora:date "--03"^^xsd:gMonth ;
-  sora:placeBasis "不明" ;
-  sora:verdict "場所なし" ;
+  sora:dateInText "1947-03" ;
+  sora:date "1947-03"^^xsd:gYearMonth ;
+  sora:yearBasis "本文" ;
+  sora:placeText "東京" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:seasonWord "三月中旬" ;
-  sora:note "戯曲のト書き" .
+  sora:note "戯曲のト書き" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
 <https://www.aozora.gr.jp/cards/001154/card46993.html> a schema:Book ; schema:name "速水女塾 四幕と声のみの一場よりなる喜劇"@ja ; schema:author p:a001154 ; sora:translated false ; sora:baseText "岸田國士全集7（岩波書店）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "門田裕志"@ja .
 p:a001154 a schema:Person ; schema:name "岸田国士"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1154.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1700094>, <http://id.ndl.go.jp/auth/ndlna/00031752>, <http://viaf.org/viaf/59883629> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

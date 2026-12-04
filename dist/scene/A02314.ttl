@@ -18,7 +18,7 @@ s:A02314 a sora:Scene ;
   sora:sky sora:sky-light ;
   sora:time "05:00:00"^^xsd:time ;
   sora:timeWord "過ぎ" ;
-  sora:dateInText "1936-10-01" ;
+  sora:dateInText "1936-09-30" ;
   sora:date "1936-10-01"^^xsd:date ;
   sora:yearBasis "本文" ;
   sora:placeText "東京（有楽座から四谷へ）" ;

@@ -21,8 +21,7 @@ s:N00076 a sora:Scene ;
   sora:dateInText "1922-05" ;
   sora:date "1922-05"^^xsd:gYearMonth ;
   sora:yearBasis "本文" ;
-  sora:placeText "上野へ向かう汽車の中" ;
-  sora:placeBasis "明記" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:note "上野着は五時と書いてある。五月十七日付の手紙" .
 <https://www.aozora.gr.jp/cards/000276/card46482.html> a schema:Book ; schema:name "手紙"@ja ; schema:author p:a000276 ; sora:translated false ; sora:baseText "銀のしずく　知里幸恵遺稿（草風館）"@ja ; sora:inputBy "川山隆"@ja ; sora:proofBy "松永正敏"@ja .

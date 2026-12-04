@@ -19,7 +19,8 @@ s:A02631 a sora:Scene ;
   sora:time "15:30:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:dateInText "10-28" ;
-  sora:date "--10-28"^^xsd:gMonthDay ;
+  sora:date "1930-10-28"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
   sora:placeText "オムスクから列車で二時間ばかりの先" ;
   sora:placeBasis "前後の文" ;
   sora:verdict "標準時不明" ;
@@ -28,7 +29,8 @@ s:A02631 a sora:Scene ;
   geo:lat "55.0"^^xsd:decimal ;
   geo:long "74.0"^^xsd:decimal ;
   sora:radiusKm "200"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q898> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q898> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1930-10-28> .
 <https://www.aozora.gr.jp/cards/000311/card2728.html> a schema:Book ; schema:name "新しきシベリアを横切る"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第九巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "米田進"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

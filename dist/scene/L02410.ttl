@@ -22,8 +22,11 @@ s:L02410 a sora:Scene ;
   sora:date "--08"^^xsd:gMonth ;
   sora:placeText "アイスランド沖" ;
   sora:placeBasis "作品の舞台" ;
-  sora:verdict "場所なし" ;
-  sora:note "翻訳。八月の青白い夕方のあとの見張り" .
+  sora:verdict "月のみ・合う日がある" ;
+  sora:note "翻訳。八月の青白い夕方のあとの見張り" ;
+  geo:lat "64.9"^^xsd:decimal ;
+  geo:long "-19.0"^^xsd:decimal ;
+  sora:radiusKm "250"^^xsd:decimal .
 <https://www.aozora.gr.jp/cards/001411/card59071.html> a schema:Book ; schema:name "氷島の漁夫 01 氷島の漁夫"@ja ; schema:author p:a001411 ; sora:translated true ; schema:translator "吉江喬松"@ja ; sora:baseText "氷島の漁夫（岩波文庫、岩波書店）"@ja ; sora:inputBy "富田晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001411 a schema:Person ; schema:name "ロティピエール"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1411.html> ; schema:sameAs <http://www.wikidata.org/entity/Q311854>, <http://id.ndl.go.jp/auth/ndlna/00448058>, <http://viaf.org/viaf/89440078> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

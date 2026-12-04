@@ -19,7 +19,7 @@ s:L00341 a sora:Scene ;
   sora:time "16:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:placeText "飛騨" ;
-  sora:placeBasis "明記" ;
+  sora:placeBasis "作品の舞台" ;
   sora:verdict "場所なし" ;
   sora:winter true ;
   sora:shortDay true ;

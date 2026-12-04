@@ -20,8 +20,7 @@ s:L01366 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:dateInText "03" ;
   sora:date "--03"^^xsd:gMonth ;
-  sora:placeText "都会の住宅" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "三月下旬" ;
   sora:note "日の出が六時より少し前と読める。町の名は書かれていない" .

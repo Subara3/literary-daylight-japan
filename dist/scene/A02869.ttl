@@ -18,9 +18,21 @@ s:A02869 a sora:Scene ;
   sora:sky sora:sky-sun_up ;
   sora:time "15:00:00"^^xsd:time ;
   sora:timeWord "過ぎ" ;
-  sora:placeBasis "不明" ;
-  sora:verdict "場所なし" ;
-  sora:note "1936年7月24日の項につづく欄外の書き込み" .
+  sora:dateInText "07-24" ;
+  sora:date "1936-07-24"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
+  sora:placeText "東京" ;
+  sora:placeBasis "前後の文" ;
+  sora:sunrise "04:43:00"^^xsd:time ;
+  sora:sunset "18:53:00"^^xsd:time ;
+  sora:sunAltitude "45.1"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
+  sora:note "1936年7月24日の項につづく欄外の書き込み" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1936-07-24> .
 <https://www.aozora.gr.jp/cards/000311/card46251.html> a schema:Book ; schema:name "日記 20 一九三六年（昭和十一年）"@ja ; schema:author p:a000311 ; sora:translated false ; sora:baseText "宮本百合子全集　第二十四巻（新日本出版社）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "青空文庫（校正支援）"@ja .
 p:a000311 a schema:Person ; schema:name "宮本百合子"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person311.html> ; schema:sameAs <http://www.wikidata.org/entity/Q464756>, <http://id.ndl.go.jp/auth/ndlna/00045154>, <http://viaf.org/viaf/17377088> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

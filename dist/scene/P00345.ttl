@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00345 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001248/card46799.html> ;
+  sora:kind "月と空" ;
+  sora:quote "神戸から夜の船に乗り、室戸岬の鼻を船がまわる頃は、もう太陽が太平洋の波の上へ昇っていた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "08" ;
+  sora:date "--08"^^xsd:gMonth ;
+  sora:placeText "室戸岬" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:16:00"^^xsd:time ;
+  sora:monthSunriseMax "05:36:00"^^xsd:time ;
+  sora:monthSunsetMin "18:32:00"^^xsd:time ;
+  sora:monthSunsetMax "19:05:00"^^xsd:time ;
+  sora:seasonWord "立秋後" ;
+  sora:note "八月二日に東京を出た旅の途中。神戸から土佐への夜の船" ;
+  geo:lat "33.28"^^xsd:decimal ;
+  geo:long "134.15"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q431889> .
+<https://www.aozora.gr.jp/cards/001248/card46799.html> a schema:Book ; schema:name "瀞"@ja ; schema:author p:a001248 ; sora:translated false ; sora:baseText "垢石釣り随筆（つり人ノベルズ、つり人社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001248 a schema:Person ; schema:name "佐藤垢石"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1248.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11383867>, <http://id.ndl.go.jp/auth/ndlna/00068176>, <http://viaf.org/viaf/58169844> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

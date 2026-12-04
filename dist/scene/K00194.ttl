@@ -19,6 +19,7 @@ s:K00194 a sora:Scene ;
   sora:time "16:30:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:placeText "東京 大森" ;
+  sora:placeBasis "不明" ;
   sora:verdict "日付なし・該当なし" ;
   sora:mismatchReason "言葉の幅" ;
   sora:mismatchNote "東京でいちばん早い日の入りは16時28分" ;

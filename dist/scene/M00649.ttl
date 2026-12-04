@@ -17,6 +17,7 @@ s:M00649 a sora:Scene ;
   sora:quote "午後四時半、宮廷を退出すると大隈は、ひと先ず霞ヶ関の官邸へ帰るつもりで、馬車を走らせて桜田門をぬけ、外務省正門にちかい坂にさしかかった。　濠の水面には夕陽のかげが落ちている。"@ja ;
   sora:sky sora:sky-sun_low ;
   sora:time "16:30:00"^^xsd:time ;
+  sora:dateInText "10-18" ;
   sora:date "1889-10-18"^^xsd:date ;
   sora:yearBasis "推定" ;
   sora:placeText "桜田門・霞ヶ関（東京）" ;

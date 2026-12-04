@@ -20,6 +20,7 @@ s:A00411 a sora:Scene ;
   sora:timeWord "以前" ;
   sora:placeText "甲子山" ;
   sora:placeBasis "明記" ;
+  sora:seasonWord "夏" ;
   sora:note "日の出は4:00と5:10の間" ;
   geo:lat "37.19"^^xsd:decimal ;
   geo:long "139.97"^^xsd:decimal ;

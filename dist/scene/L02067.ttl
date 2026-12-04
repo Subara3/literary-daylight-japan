@@ -18,10 +18,13 @@ s:L02067 a sora:Scene ;
   sora:sky sora:sky-getting_light ;
   sora:time "02:30:00"^^xsd:time ;
   sora:timeWord "以降" ;
-  sora:placeText "四日市の次の町" ;
+  sora:placeText "四日市" ;
   sora:placeBasis "前後の文" ;
   sora:seasonWord "夏" ;
-  sora:note "翻訳。L02066の翌朝" .
+  sora:note "翻訳。L02066の翌朝" ;
+  geo:lat "34.97"^^xsd:decimal ;
+  geo:long "136.62"^^xsd:decimal ;
+  sora:radiusKm "15"^^xsd:decimal .
 <https://www.aozora.gr.jp/cards/001764/card55990.html> a schema:Book ; schema:name "日本その日その日 03 日本その日その日"@ja ; schema:author p:a001764 ; sora:translated true ; schema:translator "石川欣一"@ja ; sora:baseText "日本その日その日1〔全3巻〕（東洋文庫、平凡社）"@ja ; sora:inputBy "荒木則子"@ja ; sora:proofBy "雪森、富田晶子"@ja .
 p:a001764 a schema:Person ; schema:name "モースエドワード・シルヴェスター"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1764.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2519303>, <http://id.ndl.go.jp/auth/ndlna/00450610>, <http://viaf.org/viaf/17334268> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

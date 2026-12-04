@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00578 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000023/card1698.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "三時ごろにやっと切りあげ、帰ってお茶漬を食べて話していると、すぐに五時が鳴り、やがて白々明けて来た。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "05:00:00"^^xsd:time ;
+  sora:timeWord "過ぎ" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "彼岸桜がようやく咲きかけた時分" ;
+  sora:note "芸者屋の披露目の晩。後文に「三月四月と時は流れて」" .
+<https://www.aozora.gr.jp/cards/000023/card1698.html> a schema:Book ; schema:name "縮図"@ja ; schema:author p:a000023 ; sora:translated false ; sora:baseText "現代日本文学館8　徳田秋声（文藝春秋）"@ja ; sora:inputBy "久保あきら"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000023 a schema:Person ; schema:name "徳田秋声"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person23.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2439027>, <http://id.ndl.go.jp/auth/ndlna/00084651>, <http://viaf.org/viaf/34612386> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

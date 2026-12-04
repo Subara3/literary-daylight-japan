@@ -19,7 +19,7 @@ s:L01825 a sora:Scene ;
   sora:time "18:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:placeText "プラハ" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "作品の舞台" ;
   sora:verdict "日付なし・絞れる" ;
   sora:note "翻訳。怪談。鏡に映ったたそがれの光" ;
   geo:lat "50.08"^^xsd:decimal ;

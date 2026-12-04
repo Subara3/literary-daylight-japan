@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00687 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000963/card45634.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "開戰第一日のパリの夜は靜かに明けはなれた。空襲の不安を人人に感じさせた昨夜の暗さがうそのやうに思はれた。それほどパリの昧爽の空は明るく、晴れがましく、なごやかだつた。"@ja ;
+  sora:sky sora:sky-light ;
+  sora:dateInText "09-02" ;
+  sora:date "1939-09-02"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
+  sora:placeText "パリ" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:08:00"^^xsd:time ;
+  sora:sunset "19:34:00"^^xsd:time ;
+  sora:note "年は第二次大戦開戦（1939）から補った" ;
+  geo:lat "48.86"^^xsd:decimal ;
+  geo:long "2.35"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q90> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1939-09-02> .
+<https://www.aozora.gr.jp/cards/000963/card45634.html> a schema:Book ; schema:name "大戦脱出記"@ja ; schema:author p:a000963 ; sora:translated false ; sora:baseText "西洋見學（日本評論社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "染川隆俊"@ja .
+p:a000963 a schema:Person ; schema:name "野上豊一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person963.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11644976>, <http://id.ndl.go.jp/auth/ndlna/00056111>, <http://viaf.org/viaf/8706339> .
+sora:sky-light a sora:Sky, skos:Concept ; rdfs:label "明るい"@ja ; skos:prefLabel "明るい"@ja ; skos:definition "市民薄明より明るい空（-6度より高い）"@ja ; sora:altitudeMin "-8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

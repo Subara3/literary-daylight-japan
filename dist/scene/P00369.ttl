@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00369 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000008/card47386.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "しかし冬の六時はまだやうやく明け初めたばかりだつた。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "06:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "葉煙草の収納日。霜柱・薄氷。「この頃は日が短かい」とも" .
+<https://www.aozora.gr.jp/cards/000008/card47386.html> a schema:Book ; schema:name "続生活の探求"@ja ; schema:author p:a000008 ; sora:translated false ; sora:baseText "島木健作作品集　第二卷（創元社）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "富田晶子"@ja .
+p:a000008 a schema:Person ; schema:name "島木健作"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person8.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2278889>, <http://id.ndl.go.jp/auth/ndlna/00071191>, <http://viaf.org/viaf/18292297> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

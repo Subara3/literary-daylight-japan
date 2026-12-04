@@ -19,19 +19,19 @@ s:A00159 a sora:Scene ;
   sora:time "21:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:dateInText "07-22" ;
-  sora:date "--07-22"^^xsd:gMonthDay ;
+  sora:date "1911-07-22"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
   sora:placeText "スコットランド東岸沖（エジンバラ出港後）" ;
   sora:placeBasis "前後の文" ;
-  sora:sunrise "04:54:00"^^xsd:time ;
-  sora:sunset "21:38:00"^^xsd:time ;
-  sora:sunAltitude "3.4"^^xsd:decimal ;
-  sora:verdict "日付あり・合わない" ;
-  sora:mismatchReason "時刻のまるめ" ;
-  sora:mismatchNote "計算の日の入りは21時38分。船の上で、位置にも幅がある" ;
+  sora:sunrise "03:54:00"^^xsd:time ;
+  sora:sunset "20:38:00"^^xsd:time ;
+  sora:sunAltitude "-3.1"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
   sora:note "23時過ぎまで余光。次の日の見出しは「八月二十三日（日曜）」だが、後に八月一日が来るので七月の誤り（1911年）" ;
   geo:lat "56.0"^^xsd:decimal ;
   geo:long "-2.5"^^xsd:decimal ;
-  sora:radiusKm "60"^^xsd:decimal .
+  sora:radiusKm "60"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-07-22> .
 <https://www.aozora.gr.jp/cards/001021/card50119.html> a schema:Book ; schema:name "南半球五万哩"@ja ; schema:author p:a001021 ; sora:translated false ; sora:baseText "井上円了・世界旅行記（柏書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001021 a schema:Person ; schema:name "井上円了"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1021.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1414939>, <http://id.ndl.go.jp/auth/ndlna/00019450>, <http://viaf.org/viaf/8190908> .
 sora:sky-sunset a sora:Sky, skos:Concept ; rdfs:label "日の入り"@ja ; skos:prefLabel "日の入り"@ja ; skos:definition "太陽の上のふちが地平線に沈むとき（太陽の中心が-0.833度）"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "1.2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -18,8 +18,7 @@ s:L00795 a sora:Scene ;
   sora:sky sora:sky-dusk ;
   sora:time "19:00:00"^^xsd:time ;
   sora:timeWord "過ぎ" ;
-  sora:placeText "イギリスの田舎（幽霊塔）" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "夏の末" ;
   sora:note "翻案小説" .

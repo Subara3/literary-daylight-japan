@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00923 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001869/card57651.html> ;
+  sora:kind "月と空" ;
+  sora:quote "天王寺の裏町の暗い汚れた、道の上に残っている薄明を十一月の寒い雨が濡らしていた。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "11" ;
+  sora:date "--11"^^xsd:gMonth ;
+  sora:placeText "大阪（天王寺）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "06:18:00"^^xsd:time ;
+  sora:monthSunriseMax "06:46:00"^^xsd:time ;
+  sora:monthSunsetMin "16:49:00"^^xsd:time ;
+  sora:monthSunsetMax "17:06:00"^^xsd:time ;
+  sora:seasonWord "十一月" ;
+  sora:note "夕方、印刷所を出たところ。年は不明" ;
+  geo:lat "34.68"^^xsd:decimal ;
+  geo:long "135.51"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q35765> .
+<https://www.aozora.gr.jp/cards/001869/card57651.html> a schema:Book ; schema:name "須磨寺附近"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第十八巻　須磨寺附近・城中の霜（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "noriko saito"@ja .
+p:a001869 a schema:Person ; schema:name "山本周五郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1869.html> ; schema:sameAs <http://www.wikidata.org/entity/Q7506266>, <http://id.ndl.go.jp/auth/ndlna/00093563>, <http://viaf.org/viaf/24758285> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

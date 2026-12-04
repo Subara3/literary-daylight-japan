@@ -20,6 +20,7 @@ s:A01278 a sora:Scene ;
   sora:timeWord "過ぎ" ;
   sora:placeText "別府・鉄輪" ;
   sora:placeBasis "明記" ;
+  sora:seasonWord "青田" ;
   sora:note "青田と夏草のころ。このあと顔が見分けられないほど薄暗くなる" ;
   geo:lat "33.31"^^xsd:decimal ;
   geo:long "131.48"^^xsd:decimal ;

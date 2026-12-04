@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00189 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000074/card416.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "溪の風景は朝遅くまでは日影のなかに澄んでいる。やっと十時頃溪向こうの山に堰きとめられていた日光が閃々と私の窓を射はじめる。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "10:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "湯ヶ島（伊豆）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "冬" ;
+  sora:note "溪間の温泉宿。山に遮られて十時頃にやっと日が射す" ;
+  geo:lat "34.89"^^xsd:decimal ;
+  geo:long "138.93"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000074/card416.html> a schema:Book ; schema:name "冬の蠅"@ja ; schema:author p:a000074 ; sora:translated false ; sora:baseText "檸檬・ある心の風景　他二十編（旺文社文庫、旺文社）"@ja ; sora:inputBy "j.utiyama"@ja ; sora:proofBy "横木雅子"@ja .
+p:a000074 a schema:Person ; schema:name "梶井基次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person74.html> ; schema:sameAs <http://www.wikidata.org/entity/Q519158>, <http://id.ndl.go.jp/auth/ndlna/00030127>, <http://viaf.org/viaf/2505036> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

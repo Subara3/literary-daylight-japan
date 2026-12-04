@@ -21,6 +21,7 @@ s:A02966 a sora:Scene ;
   sora:placeText "京都（本願寺）" ;
   sora:placeBasis "明記" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "雪" ;
   sora:note "係の人の断り文句でもある" ;
   geo:lat "35.0"^^xsd:decimal ;
   geo:long "135.77"^^xsd:decimal ;

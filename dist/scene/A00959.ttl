@@ -18,15 +18,22 @@ s:A00959 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "03:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
+  sora:dateInText "11-22" ;
+  sora:date "1918-11-22"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
   sora:placeText "初狩" ;
   sora:placeBasis "前後の文" ;
-  sora:verdict "日付なし・絞れない" ;
+  sora:sunrise "06:27:00"^^xsd:time ;
+  sora:sunset "16:36:00"^^xsd:time ;
+  sora:sunAltitude "-41.7"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
   sora:seasonWord "秋" ;
   sora:note "計画段階の話。実際の出発は1918年11月21日の夜行で、月明かりの22日に下車" ;
   geo:lat "35.6"^^xsd:decimal ;
   geo:long "138.86"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q5681866> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q5681866> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1918-11-22> .
 <https://www.aozora.gr.jp/cards/001373/card56554.html> a schema:Book ; schema:name "初旅の大菩薩連嶺"@ja ; schema:author p:a001373 ; sora:translated false ; sora:baseText "山の憶い出　下（平凡社ライブラリー、平凡社）"@ja ; sora:inputBy "栗原晶子"@ja ; sora:proofBy "雪森"@ja .
 p:a001373 a schema:Person ; schema:name "木暮理太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1373.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11518461>, <http://id.ndl.go.jp/auth/ndlna/00034053>, <http://viaf.org/viaf/36022518> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

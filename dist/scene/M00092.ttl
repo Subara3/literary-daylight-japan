@@ -18,8 +18,7 @@ s:M00092 a sora:Scene ;
   sora:sky sora:sky-sun_low ;
   sora:time "16:30:00"^^xsd:time ;
   sora:timeWord "頃" ;
-  sora:placeText "唄立山" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "秋の日は釣瓶落しだ、もうやがて初冬" ;
   sora:note "時計が止まっているので人の見当の時刻。山の影はもう薄暗い。少し後に日暮" .

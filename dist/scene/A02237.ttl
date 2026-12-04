@@ -21,6 +21,7 @@ s:A02237 a sora:Scene ;
   sora:placeText "上野動物園" ;
   sora:placeBasis "作品の舞台" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "真夏" ;
   geo:lat "35.68"^^xsd:decimal ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;

@@ -18,7 +18,7 @@ s:A00448 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "04:00:00"^^xsd:time ;
   sora:timeWord "頃" ;
-  sora:placeText "三崎町（東京・神田）" ;
+  sora:placeText "東京・神田三崎町" ;
   sora:placeBasis "明記" ;
   sora:verdict "日付なし・絞れない" ;
   sora:note "四時から五時の幅。明治十八年からの約四年、毎月通った習慣の話で季節は通年" ;

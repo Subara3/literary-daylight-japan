@@ -18,8 +18,7 @@ s:L01326 a sora:Scene ;
   sora:sky sora:sky-dusk ;
   sora:time "19:00:00"^^xsd:time ;
   sora:timeWord "頃" ;
-  sora:placeText "スコトプリゴニエフスク（ロシア）" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:note "翻訳。架空の町" .
 <https://www.aozora.gr.jp/cards/000363/card42286.html> a schema:Book ; schema:name "カラマゾフの兄弟 01 上"@ja ; schema:author p:a000363 ; sora:translated true ; schema:translator "中山省三郎"@ja ; sora:baseText "カラマゾフの兄弟　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "高柳典子"@ja ; sora:proofBy "土屋隆"@ja .

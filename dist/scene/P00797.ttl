@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00797 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001030/card4806.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "それから僕は、東の方、そこいら一帯の田圃ごしに、奈良の市のあたりにまだ日のあたっているのが、手にとるように見えるところまで歩いて往ってみた。"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:dateInText "10-14" ;
+  sora:date "--10-14"^^xsd:gMonthDay ;
+  sora:placeText "奈良（西の京）" ;
+  sora:placeBasis "明記" ;
+  sora:sunrise "06:00:00"^^xsd:time ;
+  sora:sunset "17:25:00"^^xsd:time ;
+  sora:seasonWord "秋日和" ;
+  sora:note "「夕方、西の京にて」の便り。前に「松林の上にその塔の相輪だけがいつまでも日に赫いていた」、後に唐招提寺は「すっかりもう陰って」夕暗。年は本文になし" ;
+  geo:lat "34.68"^^xsd:decimal ;
+  geo:long "135.83"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q169134> .
+<https://www.aozora.gr.jp/cards/001030/card4806.html> a schema:Book ; schema:name "大和路・信濃路"@ja ; schema:author p:a001030 ; sora:translated false ; sora:baseText "昭和文学全集　第6巻（小学館）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "松永正敏"@ja .
+p:a001030 a schema:Person ; schema:name "堀辰雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1030.html> ; schema:sameAs <http://www.wikidata.org/entity/Q961645>, <http://id.ndl.go.jp/auth/ndlna/00012539>, <http://viaf.org/viaf/76385995> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

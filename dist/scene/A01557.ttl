@@ -18,8 +18,7 @@ s:A01557 a sora:Scene ;
   sora:sky sora:sky-getting_dark ;
   sora:time "17:00:00"^^xsd:time ;
   sora:timeWord "過ぎ" ;
-  sora:placeText "河原町（作中の町）" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "葉の落ちた無花果" .
 <https://www.aozora.gr.jp/cards/000273/card3510.html> a schema:Book ; schema:name "医師高間房一氏"@ja ; schema:author p:a000273 ; sora:translated false ; sora:baseText "筑摩現代文学大系　60（筑摩書房）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "松永正敏"@ja .

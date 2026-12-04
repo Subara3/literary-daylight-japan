@@ -3,7 +3,7 @@
 日本の小説・随筆・日記に書かれた「時刻」と「空の明るさ」を、その日その場所の太陽の位置の計算と並べたデータです。
 
 - 画面：https://subara3.github.io/literary-daylight-japan/
-- 1,431場面（1,444行）、774作品、247作家
+- 1,555場面（1,571行）、827作品、255作家
 - 形式：CSV、Turtle、JSON-LD（`dist/`）
 - 語彙：https://subara3.github.io/literary-daylight-japan/ns
 - SPARQLで引く：https://subara3.github.io/literary-daylight-japan/sparql.html
@@ -16,6 +16,7 @@
 - 旧暦で書かれた日付は、年がわかるものを今の暦に直しています。換算は HuTime で確かめました（`sora:lunarDate` にもとの日付）。
 - 空の言葉ごとの太陽の高さの幅は、薄明の定義（日の出・日の入り -0.833度、市民薄明 -6度、航海薄明 -12度、天文薄明 -18度）に合わせ、境目の前後に2度の余裕を足したものです。
 - 計算と合わなかった場面は、1場面ずつ読んで理由（地形、天気、言葉の幅など）を付けています。理由は読んだ者の判断です。
+- 場所か日付が欠けている場面と、根拠が本文の明記でない場面（750場面）は、前後およそ1,000字を読み直しました。直した欄と、根拠にした本文の文字列は `data/review.json` にあります。根拠は作品の本文にそのままあることを機械で確かめています。
 
 ## URIとつながり
 - 場面：`https://subara3.github.io/literary-daylight-japan/scene/A00061`（開くと場面のページ。同じ場所に `.ttl`）
@@ -24,12 +25,12 @@
 
 | つなぎ先 | 何を | 数 |
 |---|---|---|
-| Wikidata | 作家（青空文庫の作家ID P7311 で照合） | 230人 |
-| 国立国会図書館の典拠（Web NDL Authorities） | 作家 | 224人 |
-| VIAF | 作家 | 228人 |
-| Wikidata | 作品（青空文庫の作品ID P7312 で照合） | 45作品 |
-| Wikidata | 場面の場所 | 1,038行 |
-| HuTime（暦のLOD） | 年月日のそろう場面の日付。旧暦の日付も | 479行 |
+| Wikidata | 作家（青空文庫の作家ID P7311 で照合） | 237人 |
+| 国立国会図書館の典拠（Web NDL Authorities） | 作家 | 231人 |
+| VIAF | 作家 | 235人 |
+| Wikidata | 作品（青空文庫の作品ID P7312 で照合） | 49作品 |
+| Wikidata | 場面の場所 | 1,111行 |
+| HuTime（暦のLOD） | 年月日のそろう場面の日付。旧暦の日付も | 519行 |
 | 青空文庫の図書カード、国立国会図書館デジタルコレクション | 作品 | すべて |
 
 ## 出典
@@ -42,6 +43,7 @@
 `scripts/` に取得・抽出・計算・出力のスクリプトがあります。全文（`data/raw/`）はリポジトリに入れていないので、取り直してから実行します。ふだんの順は次のとおりです。
 
 ```
+python scripts/review_apply.py   # 読み直しの結果（data/review/）があるとき
 python scripts/merge.py
 python scripts/ndl_add.py
 python scripts/compute.py
@@ -55,7 +57,8 @@ python scripts/check_rdf.py
 
 ## 場面を足す・直す
 - 国会図書館の本の場面は、原本の画像で文字を確かめてから `scripts/ndl_add.py` の表に1行足します。書誌は `data/ndl_more.json` です。
-- 日付や場所の直し、外す場面は `data/fix.json` に書きます。
+- 日付や場所の直し、外す場面は `data/fix.json` に書きます。読み直しの結果（`data/review.json`）より、こちらが優先されます。
+- 年を補った根拠を手で確かめたものは `data/year_basis_fix.json` に書きます。
 - 計算と合わない場面の理由は `data/mismatch.json` です。
 - 誤りの指摘や、足したい場面は Issues にどうぞ。
 

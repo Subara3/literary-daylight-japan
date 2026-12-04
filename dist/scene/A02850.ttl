@@ -22,7 +22,7 @@ s:A02850 a sora:Scene ;
   sora:date "1929-02-24"^^xsd:date ;
   sora:yearBasis "本文" ;
   sora:placeText "モスクワ" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "前後の文" ;
   sora:sunrise "06:37:00"^^xsd:time ;
   sora:sunset "16:52:00"^^xsd:time ;
   sora:sunAltitude "-2.0"^^xsd:decimal ;

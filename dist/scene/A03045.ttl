@@ -24,6 +24,7 @@ s:A03045 a sora:Scene ;
   sora:lunarDate "寛延2年3月9日" ;
   sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
+  sora:seasonWord "寛延二年三月八日の翌朝" ;
   sora:note "時代物。旧暦寛延二年三月八日の宴の翌朝" ;
   dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1749-04-25>, <http://datetime.hutime.org/calendar/1001.1/date/%E5%AF%9B%E5%BB%B62%E5%B9%B43%E6%9C%889%E6%97%A5> .
 <https://www.aozora.gr.jp/cards/001869/card57591.html> a schema:Book ; schema:name "古今集巻之五"@ja ; schema:author p:a001869 ; sora:translated false ; sora:baseText "山本周五郎全集第二十八巻　ちいさこべ・落葉の隣り（新潮社）"@ja ; sora:inputBy "特定非営利活動法人はるかぜ"@ja ; sora:proofBy "栗田美恵子"@ja .

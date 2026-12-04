@@ -1,0 +1,25 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00098 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000160/card2719.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "いつのまにか雷雲はさり、けろりかんと午後一時の陽がさしこんでいる。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "13:00:00"^^xsd:time ;
+  sora:timeWord "ちょうど" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" .
+<https://www.aozora.gr.jp/cards/000160/card2719.html> a schema:Book ; schema:name "超人間Ｘ号"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集　第12巻　超人間Ｘ号（三一書房）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "原田頌子"@ja .
+p:a000160 a schema:Person ; schema:name "海野十三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person160.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4346825>, <http://id.ndl.go.jp/auth/ndlna/00088753>, <http://viaf.org/viaf/291415368> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

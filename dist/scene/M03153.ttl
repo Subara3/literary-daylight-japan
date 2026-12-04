@@ -20,8 +20,7 @@ s:M03153 a sora:Scene ;
   sora:timeWord "ちょうど" ;
   sora:dateInText "05" ;
   sora:date "--05"^^xsd:gMonth ;
-  sora:placeText "イーハトーヴォ（モリーオ市の郊外）" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "五月のしまいの日曜" ;
   sora:note "架空の地名。モリーオは盛岡がもと" .

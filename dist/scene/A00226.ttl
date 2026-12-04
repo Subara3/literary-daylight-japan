@@ -17,8 +17,7 @@ s:A00226 a sora:Scene ;
   sora:quote "午後六時ともなれば、人を馬鹿にしたように一天は青く晴れわたり頭上には桃色の夕焼雲が美しく輝きはじめた。"@ja ;
   sora:sky sora:sky-sun_low ;
   sora:time "18:00:00"^^xsd:time ;
-  sora:placeText "比野町（架空）" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "夏" ;
   sora:note "物語は七月中旬に始まる" .

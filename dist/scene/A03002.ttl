@@ -18,7 +18,7 @@ s:A03002 a sora:Scene ;
   sora:sky sora:sky-getting_dark ;
   sora:time "15:00:00"^^xsd:time ;
   sora:timeWord "以降" ;
-  sora:placeText "東京" ;
+  sora:placeText "東京・天現寺" ;
   sora:placeBasis "前後の文" ;
   sora:seasonWord "冬" ;
   sora:note "三時すぎに出て都電を待つうちに黄昏れはじめる" ;

@@ -213,6 +213,20 @@
    "date_fixed": "1749-04-25",
    "lunar_date": "寛延2年3月9日",
    "calendar_note": "旧暦の寛延二年三月八日の宴の翌朝。今の暦に直した"
+  },
+  "P00348": {
+   "place": null,
+   "place_basis": "不明"
+  },
+  "P00111": {
+   "place": "西谷田村（渡良瀬川沿い）"
+  },
+  "P00288": {
+   "date": null
+  },
+  "P00302": {
+   "date": null,
+   "season": "紅葉"
   }
  }
 }

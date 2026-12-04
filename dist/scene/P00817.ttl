@@ -1,0 +1,35 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00817 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001313/card47779.html> ;
+  sora:kind "月と空" ;
+  sora:quote "京橋の金沢――あすこは、新秋九月の宵がよかった。まだ、暮れきって間もない高座が、哀しいくらい明るくって"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:dateInText "09" ;
+  sora:date "--09"^^xsd:gMonth ;
+  sora:placeText "東京・京橋" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:12:00"^^xsd:time ;
+  sora:monthSunriseMax "05:34:00"^^xsd:time ;
+  sora:monthSunsetMin "17:29:00"^^xsd:time ;
+  sora:monthSunsetMax "18:11:00"^^xsd:time ;
+  sora:seasonWord "新秋九月" ;
+  sora:note "旧東京の寄席の思い出。習慣" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/001313/card47779.html> a schema:Book ; schema:name "寄席行灯"@ja ; schema:author p:a001313 ; sora:translated false ; sora:baseText "寄席囃子　正岡容寄席随筆集（河出文庫、河出書房新社）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
+p:a001313 a schema:Person ; schema:name "正岡容"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1313.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11545433>, <http://id.ndl.go.jp/auth/ndlna/00040415>, <http://viaf.org/viaf/73777658> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

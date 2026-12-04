@@ -19,7 +19,8 @@ s:A00111 a sora:Scene ;
   sora:time "18:00:00"^^xsd:time ;
   sora:timeWord "以前" ;
   sora:dateInText "03-23" ;
-  sora:date "--03-23"^^xsd:gMonthDay ;
+  sora:date "1919-03-23"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
   sora:placeText "槍沢（北アルプス）" ;
   sora:placeBasis "前後の文" ;
   sora:sunrise "05:52:00"^^xsd:time ;
@@ -29,7 +30,8 @@ s:A00111 a sora:Scene ;
   geo:lat "36.32"^^xsd:decimal ;
   geo:long "137.67"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q2592686> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q2592686> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1919-03-23> .
 <https://www.aozora.gr.jp/cards/000864/card2650.html> a schema:Book ; schema:name "春の上河内へ"@ja ; schema:author p:a000864 ; sora:translated false ; sora:baseText "山と雪の日記（中公文庫、中央公論社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "田口彩子"@ja .
 p:a000864 a schema:Person ; schema:name "板倉勝宣"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person864.html> ; schema:sameAs <http://www.wikidata.org/entity/Q45830610> .
 sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

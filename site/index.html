@@ -146,7 +146,7 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
   labs.forEach(([name,lat,lon,side,dy])=>{const x=m.X(lon),y=m.Y(lat);ctx.beginPath();ctx.arc(x,y,3.5,0,7);ctx.strokeStyle='#0d112b';ctx.lineWidth=3.5;ctx.stroke();ctx.strokeStyle='#fff';ctx.lineWidth=1.5;ctx.stroke();ctx.textAlign=side>0?'left':'right';ctx.strokeStyle='rgba(13,17,43,.85)';ctx.lineWidth=3.5;ctx.strokeText(name,x+side*8,y+dy);ctx.fillStyle='#fff';ctx.fillText(name,x+side*8,y+dy)})};
  // 状態
  const n0=new Date();let D=[n0.getFullYear(),n0.getMonth()+1,n0.getDate()],t=1020,start=780,end=1230,playing=!reduce,dirty=true,cur=null,shownAt=-1e9,OFF=[],EL=[],lastMin=-1;const recent=[];
- const mOf=x=>{const m=/^(?:\d{4}-)?(\d\d)(?:-\d\d)?$/.exec(x.date||'');if(m){const k=+m[1];return [k==1?12:k-1,k,k%12+1]}const s=x.season||'';return /冬/.test(s)?[12,1,2]:/秋/.test(s)?[9,10,11]:/夏/.test(s)?[6,7,8]:/春/.test(s)?[3,4,5]:null};
+ const mOf=x=>{const m=/^(?:\d{4}-)?(\d\d)(?:-\d\d)?$/.exec(x.date||'');if(m){const k=+m[1];return [k==1?12:k-1,k,k%12+1]}const s=x.season||'',km=/(十[一二]?|[一二三四五六七八九]|1[0-2]|[1-9])月/.exec(s);if(km){const k=+km[1]||(km[1].length>1?10+' 一二'.indexOf(km[1][1]):' 一二三四五六七八九十'.indexOf(km[1]));return [k==1?12:k-1,k,k%12+1]}return /冬|雪|師走|正月|元旦|元日|大晦日|年の暮|歳暮|氷/.test(s)?[12,1,2]:/秋|紅葉|もみじ/.test(s)?[9,10,11]:/夏|梅雨|蝉|土用|盆/.test(s)?[6,7,8]:/春|桜|花見/.test(s)?[3,4,5]:null};
  const POOL=S.filter(x=>x.time&&x.lat!=null&&JP.has(x.lat+','+x.lon)&&x.quote.length<=90&&!x.weak&&!ng(x)&&!/-2$/.test(x.id)).map(x=>({x,t:mn(x.time),ms:mOf(x)})).filter(o=>o.ms&&o.t!=null);
  const show=x=>{const q=$('#hq');q.innerHTML=`<p>${E(x.quote)}</p><footer>${E(x.author)}『${E(x.title)}』　${E(x.place||'')}　${dt(x.date)}　${x.time}　<a href="scene/${x.id}">この場面のページ</a></footer>`;q.classList.remove('in');void q.offsetWidth;q.classList.add('in')};
  const pick=force=>{const now=performance.now();if(!force&&now-shownAt<5000)return;let c=EL.filter(o=>Math.abs(o.t-t)<=12&&!recent.includes(o.x.id));
@@ -167,12 +167,13 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  const zoneOf=Object.fromEntries(Y.places.map(p=>[p[1]+','+p[2],p[3]])),AT={};S.forEach(x=>{if(x.lat==null||/-2$/.test(x.id))return;(AT[x.lat+','+x.lon]=AT[x.lat+','+x.lon]||[]).push(x)});
  const mt=$('#mtip');let hov=null,pinned=null,overQ=false;
  const near=(m,x,y)=>{let b=null,bd=196;m.pts.forEach(p=>{const v=(p.x-x)**2+(p.y-y)**2;if(v<bd){bd=v;b=p}});return b};
- const skyAt=(lat,lon)=>{const ut=t-540,[dc,eq]=sun(D[0],D[1],D[2],ut),[dc2,eq2]=sun(D[0],D[1],D[2],ut+1),a=altAt(dc,eq,ut,lat,lon);return [a,word(a,altAt(dc2,eq2,ut+1,lat,lon)>a)]};
+ const skyAt=(lat,lon)=>{const ut=t-540,[dc,eq]=sun(D[0],D[1],D[2],ut),[dc2,eq2]=sun(D[0],D[1],D[2],ut+1),a=altAt(dc,eq,ut,lat,lon),up=altAt(dc2,eq2,ut+1,lat,lon)>a;return [a,word(a,up),up]};
  const localMin=q=>{const z=zoneOf[q.lat+','+q.lon];return z?((t-540+tzoff(z,D[0],D[1],D[2],q.lon)*60)%1440+1440)%1440:null};
- const meta=x=>`${E(x.author)}『${E(x.title)}』　${dt(x.date)}${x.time?' '+x.time:''}`;
- const tipHtml=h=>{const [a,w]=skyAt(h.lat,h.lon),sky=`<div class="ms">太陽の高さ ${a.toFixed(1)}度${w?'　'+w:''}</div>`;if(!h.p)return sky;
+ const meta=x=>`${E(x.author)}『${E(x.title)}』　${x.date?dt(x.date):E(x.season||'')}${x.time?' '+x.time:''}`;
+ const tipHtml=h=>{const [a,w,up]=skyAt(h.lat,h.lon),sky=`<div class="ms">太陽の高さ ${a.toFixed(1)}度${w?'　'+w:''}</div>`;if(!h.p)return sky;
   const q=h.p.q,L=AT[q.lat+','+q.lon],lm=localMin(q),T=L.filter(x=>x.time),d=x=>{const v=Math.abs(mn(x.time)-lm);return Math.min(v,1440-v)};
-  const x=T.length&&lm!=null?[...T].sort((u,v)=>d(u)-d(v))[0]:[...L].sort((u,v)=>u.quote.length-v.quote.length)[0],qt=x.quote.length>120?x.quote.slice(0,118)+'…':x.quote;
+  const md=x=>{const ms=mOf(x);if(!ms)return 150;let c=ms[1];if(q.lat<0&&!/\d\d/.test(x.date||''))c=(c+5)%12+1;const v=Math.abs(c-D[1]);return [0,30,120,270,480,750,1080][Math.min(v,12-v)]},pen=x=>{const z=Y.alt[x.sky];return !z?60:a>=z[0]&&a<=z[1]&&!(AM.includes(x.sky)&&!up)&&!(PM.includes(x.sky)&&up)?0:150},sc=x=>d(x)+md(x)+pen(x);
+  const x=T.length&&lm!=null?[...T].sort((u,v)=>sc(u)-sc(v))[0]:[...L].sort((u,v)=>md(u)+pen(u)-md(v)-pen(v)||u.quote.length-v.quote.length)[0],qt=x.quote.length>120?x.quote.slice(0,118)+'…':x.quote;
   return `<div class="mp">${E(q.name)}<span>${L.length}場面${lm!=null?'　いま '+hm(Math.round(lm)):''}</span></div>${sky}<p>${E(qt)}</p><div class="mm2">${meta(x)}</div><div class="mh">押すとこの場所の場面が並びます</div>`};
  const pinHtml=q=>{const L=[...AT[q.lat+','+q.lon]].sort((u,v)=>(u.time?mn(u.time):2000)-(v.time?mn(v.time):2000));return `<div class="mp">${E(q.name)}<span>${L.length}場面</span><button type="button" class="mx" aria-label="閉じる">×</button></div><div class="ml">${L.map(x=>`<div><p>${E(x.quote)}</p><div class="mm2">${meta(x)}　<a href="scene/${x.id}">この場面のページ</a></div></div>`).join('')}</div><div class="mh"><a href="#read" class="mall">下の一覧に出す</a></div>`};
  const put=(cx,cy)=>{const w=mt.offsetWidth,h=mt.offsetHeight;const vw=document.documentElement.clientWidth;mt.style.left=Math.max(8,cx+16+w>vw-8?cx-16-w:cx+16)+scrollX+'px';mt.style.top=Math.max(8,Math.min(innerHeight-h-8,cy+16))+scrollY+'px'};

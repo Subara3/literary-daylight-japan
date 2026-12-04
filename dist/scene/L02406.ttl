@@ -16,8 +16,7 @@ s:L02406 a sora:Scene ;
   sora:kind "季節と空" ;
   sora:quote "夏の夜は短い。老拱等が面白そうに歌を唱い終ると、まもなく東が白み初め、そうしてまたしばらくたつと白かね色の曙の光が窓の隙間から射し込んだ。"@ja ;
   sora:sky sora:sky-getting_light ;
-  sora:placeText "魯鎮" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:seasonWord "夏" ;
   sora:note "翻訳。魯鎮は紹興をもとにした架空の町" .
 <https://www.aozora.gr.jp/cards/001124/card42935.html> a schema:Book ; schema:name "明日"@ja ; schema:author p:a001124 ; sora:translated true ; schema:translator "井上紅梅"@ja ; sora:baseText "魯迅全集（改造社）"@ja ; sora:inputBy "京都大学電子テクスト研究会入力班"@ja ; sora:proofBy "京都大学電子テクスト研究会校正班"@ja .

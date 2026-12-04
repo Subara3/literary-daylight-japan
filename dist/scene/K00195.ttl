@@ -21,6 +21,7 @@ s:K00195 a sora:Scene ;
   sora:placeText "東京" ;
   sora:placeBasis "前後の文" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "夏の初" ;
   sora:note "寄宿舎" ;
   geo:lat "35.68"^^xsd:decimal ;
   geo:long "139.76"^^xsd:decimal ;

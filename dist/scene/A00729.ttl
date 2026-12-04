@@ -18,14 +18,21 @@ s:A00729 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "19:30:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
+  sora:dateInText "08-13" ;
+  sora:date "1926-08-13"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
   sora:placeText "剱岳の下、長次郎谷から本流を下った河原" ;
   sora:placeBasis "前後の文" ;
-  sora:verdict "日付なし・絞れない" ;
+  sora:sunrise "05:05:00"^^xsd:time ;
+  sora:sunset "18:45:00"^^xsd:time ;
+  sora:sunAltitude "-9.2"^^xsd:decimal ;
+  sora:verdict "日付あり・合う" ;
   sora:seasonWord "雪渓" ;
   sora:note "翌日が「十四日（土曜日）」で、この日は十三日。月は抜粋では不明" ;
   geo:lat "36.63"^^xsd:decimal ;
   geo:long "137.63"^^xsd:decimal ;
-  sora:radiusKm "5"^^xsd:decimal .
+  sora:radiusKm "5"^^xsd:decimal ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1926-08-13> .
 <https://www.aozora.gr.jp/cards/000245/card1330.html> a schema:Book ; schema:name "単独行"@ja ; schema:author p:a000245 ; sora:translated false ; sora:baseText "単独行（二見書房）"@ja ; sora:inputBy "田　一木"@ja ; sora:proofBy "ゼファー生"@ja .
 p:a000245 a schema:Person ; schema:name "加藤文太郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person245.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11399241>, <http://id.ndl.go.jp/auth/ndlna/00027599>, <http://viaf.org/viaf/254947582> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

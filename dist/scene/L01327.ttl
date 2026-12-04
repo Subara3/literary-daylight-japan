@@ -17,8 +17,7 @@ s:L01327 a sora:Scene ;
   sora:quote "しかし朝は早く、まだやっと明るくなったばかりの七時に眼をさました。"@ja ;
   sora:sky sora:sky-getting_light ;
   sora:time "07:00:00"^^xsd:time ;
-  sora:placeText "スコトプリゴニエフスク（ロシア）" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:note "翻訳。架空の町。同じ作品のL01326（前日の夕方七時ごろ薄暮）と対になる" .
 <https://www.aozora.gr.jp/cards/000363/card42286.html> a schema:Book ; schema:name "カラマゾフの兄弟 01 上"@ja ; schema:author p:a000363 ; sora:translated true ; schema:translator "中山省三郎"@ja ; sora:baseText "カラマゾフの兄弟　上巻（角川文庫、角川書店）"@ja ; sora:inputBy "高柳典子"@ja ; sora:proofBy "土屋隆"@ja .

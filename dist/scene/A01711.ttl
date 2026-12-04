@@ -20,10 +20,15 @@ s:A01711 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:dateInText "06" ;
   sora:date "--06"^^xsd:gMonth ;
-  sora:placeBasis "不明" ;
-  sora:verdict "場所なし" ;
+  sora:placeText "弓町（東京・本郷）" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:seasonWord "六月" ;
-  sora:note "同じ朝の五時頃は、朝日は射さないが夜が明け切っていた" .
+  sora:note "同じ朝の五時頃は、朝日は射さないが夜が明け切っていた" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
 <https://www.aozora.gr.jp/cards/000906/card42397.html> a schema:Book ; schema:name "田原氏の犯罪"@ja ; schema:author p:a000906 ; sora:translated false ; sora:baseText "豊島与志雄著作集　第一巻（小説Ⅰ）（未来社）"@ja ; sora:inputBy "tatsuki"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000906 a schema:Person ; schema:name "豊島与志雄"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person906.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11633503>, <http://id.ndl.go.jp/auth/ndlna/00085894>, <http://viaf.org/viaf/281174208> .
 sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

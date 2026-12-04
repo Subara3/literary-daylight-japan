@@ -1,0 +1,34 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00088 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000160/card1255.html> ;
+  sora:kind "日付と空" ;
+  sora:quote "焼けたところはよくわからぬが、千駄ケ谷もやられた由。夜ほのぼのと明ける。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:dateInText "05-24" ;
+  sora:date "1945-05-24"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
+  sora:placeText "東京" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "04:31:00"^^xsd:time ;
+  sora:sunset "18:45:00"^^xsd:time ;
+  sora:note "敗戦日記。五月二十四日の見出しの下、空襲の夜が明ける場面。年は日記の年（昭和20年）" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1945-05-24> .
+<https://www.aozora.gr.jp/cards/000160/card1255.html> a schema:Book ; schema:name "海野十三敗戦日記"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集　別巻2　日記・書簡・雑纂（三一書房）"@ja ; sora:inputBy "青空文庫"@ja ; sora:proofBy "伊藤時也"@ja .
+p:a000160 a schema:Person ; schema:name "海野十三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person160.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4346825>, <http://id.ndl.go.jp/auth/ndlna/00088753>, <http://viaf.org/viaf/291415368> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

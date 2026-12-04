@@ -19,7 +19,8 @@ s:A01292 a sora:Scene ;
   sora:time "16:00:00"^^xsd:time ;
   sora:timeWord "前" ;
   sora:placeBasis "不明" ;
-  sora:verdict "場所なし" .
+  sora:verdict "場所なし" ;
+  sora:seasonWord "春" .
 <https://www.aozora.gr.jp/cards/000035/card281.html> a schema:Book ; schema:name "花燭"@ja ; schema:author p:a000035 ; sora:translated false ; sora:baseText "太宰治全集2（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000035 a schema:Person ; schema:name "太宰治"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person35.html> ; schema:sameAs <http://www.wikidata.org/entity/Q317685>, <http://id.ndl.go.jp/auth/ndlna/00004693>, <http://viaf.org/viaf/4940744> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -1,0 +1,29 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00787 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000094/card2525.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "四時すこし前にさっきの穴へ着き、残りの獲物を三人にできるだけ等分に分け、穴は埋めないままにして、ふたたび小屋へと向ったが、二度目に我々の黄金の荷を小屋におろしたのは、ちょうど曙の最初の光が東の方の樹々の頂から輝きだしたころであった。"@ja ;
+  sora:sky sora:sky-dawn_begin ;
+  sora:time "04:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "サリヴァン島" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:note "翻訳。四時前に穴、分けて運び戻った時に曙" ;
+  geo:lat "32.76"^^xsd:decimal ;
+  geo:long "-79.84"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000094/card2525.html> a schema:Book ; schema:name "黄金虫"@ja ; schema:author p:a000094 ; sora:translated true ; schema:translator "佐々木直次郎"@ja ; sora:baseText "黒猫・黄金虫（新潮文庫、新潮社）"@ja ; sora:inputBy "福田直子"@ja ; sora:proofBy "鈴木厚司"@ja .
+p:a000094 a schema:Person ; schema:name "ポーエドガー・アラン"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person94.html> ; schema:sameAs <http://www.wikidata.org/entity/Q16867>, <http://id.ndl.go.jp/auth/ndlna/00452995>, <http://viaf.org/viaf/60351476> .
+sora:sky-dawn_begin a sora:Sky, skos:Concept ; rdfs:label "明け始め"@ja ; skos:prefLabel "明け始め"@ja ; skos:definition "天文薄明の始まりから市民薄明の始まりまで（-18度から-6度）"@ja ; sora:altitudeMin "-20"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

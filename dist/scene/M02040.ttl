@@ -21,7 +21,7 @@ s:M02040 a sora:Scene ;
   sora:placeText "利根川の渡し場" ;
   sora:placeBasis "前後の文" ;
   sora:verdict "場所なし" ;
-  sora:seasonWord "暑そう、梨子、ラムネ" ;
+  sora:seasonWord "初秋" ;
   sora:note "続いて大高島の渡しでは「もう日がよほど低かった」" .
 <https://www.aozora.gr.jp/cards/000214/card1668.html> a schema:Book ; schema:name "田舎教師"@ja ; schema:author p:a000214 ; sora:translated false ; sora:baseText "田舎教師　他一編（旺文社文庫、旺文社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "松永正敏"@ja .
 p:a000214 a schema:Person ; schema:name "田山花袋"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person214.html> ; schema:sameAs <http://www.wikidata.org/entity/Q332975>, <http://id.ndl.go.jp/auth/ndlna/00083295>, <http://viaf.org/viaf/66492915> .

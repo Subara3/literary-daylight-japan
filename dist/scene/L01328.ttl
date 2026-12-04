@@ -18,6 +18,8 @@ s:L01328 a sora:Scene ;
   sora:sky sora:sky-dusk ;
   sora:time "23:00:00"^^xsd:time ;
   sora:timeWord "前" ;
+  sora:dateInText "07" ;
+  sora:date "--07"^^xsd:gMonth ;
   sora:placeText "ペテルブルグ" ;
   sora:placeBasis "明記" ;
   sora:verdict "標準時不明" ;

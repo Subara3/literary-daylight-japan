@@ -19,12 +19,13 @@ s:A02582 a sora:Scene ;
   sora:time "16:15:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:dateInText "03-29" ;
-  sora:date "--03-29"^^xsd:gMonthDay ;
+  sora:date "1940-03-29"^^xsd:date ;
+  sora:yearBasis "本文の近くに同じ年の語がある" ;
   sora:placeText "赤石岳" ;
   sora:placeBasis "明記" ;
-  sora:sunrise "05:41:00"^^xsd:time ;
-  sora:sunset "18:06:00"^^xsd:time ;
-  sora:sunAltitude "21.5"^^xsd:decimal ;
+  sora:sunrise "05:40:00"^^xsd:time ;
+  sora:sunset "18:07:00"^^xsd:time ;
+  sora:sunAltitude "21.7"^^xsd:decimal ;
   sora:verdict "日付あり・合わない" ;
   sora:mismatchReason "言葉の幅" ;
   sora:mismatchNote "高い山で、日がまだ高いうちの「夕陽」" ;
@@ -33,7 +34,8 @@ s:A02582 a sora:Scene ;
   geo:lat "35.46"^^xsd:decimal ;
   geo:long "138.16"^^xsd:decimal ;
   sora:radiusKm "5"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q3695513> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q3695513> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1940-03-29> .
 <https://www.aozora.gr.jp/cards/000307/card56895.html> a schema:Book ; schema:name "春の遠山入り （易老岳から悪沢岳への縦走）"@ja ; schema:author p:a000307 ; sora:translated false ; sora:baseText "新編　風雪のビヴァーク（山と溪谷社）"@ja ; sora:inputBy "岡山勝美"@ja ; sora:proofBy "雪森"@ja .
 p:a000307 a schema:Person ; schema:name "松濤明"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person307.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11531929>, <http://id.ndl.go.jp/auth/ndlna/00042174>, <http://viaf.org/viaf/251381801> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

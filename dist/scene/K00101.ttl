@@ -18,6 +18,9 @@ s:K00101 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "05:00:00"^^xsd:time ;
   sora:timeWord "前" ;
+  sora:dateInText "10" ;
+  sora:date "--10"^^xsd:gMonth ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "明月の翌朝" ;
   sora:note "架空の療養所" .

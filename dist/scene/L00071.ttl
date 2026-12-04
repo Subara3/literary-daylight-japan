@@ -18,8 +18,7 @@ s:L00071 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:dateInText "10" ;
   sora:date "--10"^^xsd:gMonth ;
-  sora:placeText "岩手の山間の村" ;
-  sora:placeBasis "作品の舞台" ;
+  sora:placeBasis "不明" ;
   sora:shortDay true ;
   sora:seasonWord "秋も既う末" .
 <https://www.aozora.gr.jp/cards/000153/card4697.html> a schema:Book ; schema:name "赤痢"@ja ; schema:author p:a000153 ; sora:translated false ; sora:baseText "石川啄木作品集　第三巻（昭和出版社）"@ja ; sora:inputBy "Nana ohbe"@ja ; sora:proofBy "林幸雄"@ja .

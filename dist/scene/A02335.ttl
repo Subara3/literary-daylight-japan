@@ -17,7 +17,7 @@ s:A02335 a sora:Scene ;
   sora:quote "白々と明けかゝる五時に、四十八枚といふもの、何うやら書き上げた。"@ja ;
   sora:sky sora:sky-getting_light ;
   sora:time "05:00:00"^^xsd:time ;
-  sora:dateInText "1937-07-20" ;
+  sora:dateInText "1937-07-19" ;
   sora:date "1937-07-20"^^xsd:date ;
   sora:yearBasis "本文" ;
   sora:placeText "名古屋" ;

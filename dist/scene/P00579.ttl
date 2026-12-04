@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00579 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000023/card1698.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "仙台へついたのは、朝の六時ごろで、銀子も雪景色が珍しいので、夜のしらしら明けから目がさめ、洗面場へ出て口を掃除したり、顔を洗ったりした。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:time "06:00:00"^^xsd:time ;
+  sora:timeWord "以前" ;
+  sora:placeText "仙台" ;
+  sora:placeBasis "明記" ;
+  sora:winter true ;
+  sora:shortDay true ;
+  sora:seasonWord "春早々・雪景色・氷柱" ;
+  sora:note "上野を十日ごろに立った夜行列車。白み始めは六時ごろの仙台着より前。月は明記なし" ;
+  geo:lat "38.27"^^xsd:decimal ;
+  geo:long "140.87"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q46747> .
+<https://www.aozora.gr.jp/cards/000023/card1698.html> a schema:Book ; schema:name "縮図"@ja ; schema:author p:a000023 ; sora:translated false ; sora:baseText "現代日本文学館8　徳田秋声（文藝春秋）"@ja ; sora:inputBy "久保あきら"@ja ; sora:proofBy "松永正敏"@ja .
+p:a000023 a schema:Person ; schema:name "徳田秋声"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person23.html> ; schema:sameAs <http://www.wikidata.org/entity/Q2439027>, <http://id.ndl.go.jp/auth/ndlna/00084651>, <http://viaf.org/viaf/34612386> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

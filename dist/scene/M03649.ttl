@@ -20,6 +20,7 @@ s:M03649 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
+  sora:seasonWord "収穫が済んだあと" ;
   sora:note "少し前に「西日がテラテラし出した裏口」" .
 <https://www.aozora.gr.jp/cards/000096/card919.html> a schema:Book ; schema:name "いなか、の、じけん"@ja ; schema:author p:a000096 ; sora:translated false ; sora:baseText "夢野久作全集4（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "柴田卓治"@ja ; sora:proofBy "江村秀之"@ja .
 p:a000096 a schema:Person ; schema:name "夢野久作"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person96.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1005559>, <http://id.ndl.go.jp/auth/ndlna/00098393>, <http://viaf.org/viaf/51857130> .

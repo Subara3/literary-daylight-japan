@@ -20,6 +20,7 @@ s:A01577 a sora:Scene ;
   sora:timeWord "以前" ;
   sora:placeText "竹生島" ;
   sora:placeBasis "前後の文" ;
+  sora:seasonWord "梅雨半ば" ;
   sora:note "夜明けを待って起き、五時頃には桟橋" ;
   geo:lat "35.42"^^xsd:decimal ;
   geo:long "136.14"^^xsd:decimal ;

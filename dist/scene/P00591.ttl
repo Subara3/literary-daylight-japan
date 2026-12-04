@@ -1,0 +1,28 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00591 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000280/card1706.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "春の日脚の西に傾きて、遠くは日光、足尾、越後境の山々、近くは、小野子、子持、赤城の峰々、入り日を浴びて花やかに夕ばえすれば"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeText "伊香保" ;
+  sora:placeBasis "明記" ;
+  sora:seasonWord "春" ;
+  sora:note "千明の三階から見る夕景。このあと日落ちて黄昏" ;
+  geo:lat "36.5"^^xsd:decimal ;
+  geo:long "138.92"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/000280/card1706.html> a schema:Book ; schema:name "小説　不如帰"@ja ; schema:author p:a000280 ; sora:translated false ; sora:baseText "小説　不如帰（岩波文庫、岩波書店）"@ja ; sora:inputBy "鈴木伸吾"@ja ; sora:proofBy "林幸雄"@ja .
+p:a000280 a schema:Person ; schema:name "徳冨蘆花"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person280.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1396764>, <http://id.ndl.go.jp/auth/ndlna/00084823>, <http://viaf.org/viaf/29767717> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

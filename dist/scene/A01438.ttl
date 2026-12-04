@@ -20,18 +20,17 @@ s:A01438 a sora:Scene ;
   sora:timeWord "頃" ;
   sora:dateInText "10-01" ;
   sora:date "--10-01"^^xsd:gMonthDay ;
-  sora:placeText "神戸・六甲" ;
-  sora:placeBasis "不明" ;
-  sora:sunrise "05:53:00"^^xsd:time ;
-  sora:sunset "17:46:00"^^xsd:time ;
+  sora:placeText "六甲" ;
+  sora:placeBasis "作品の舞台" ;
+  sora:sunrise "05:52:00"^^xsd:time ;
+  sora:sunset "17:45:00"^^xsd:time ;
   sora:sunAltitude "-3.9"^^xsd:decimal ;
   sora:verdict "日付あり・合う" ;
   sora:seasonWord "秋" ;
   sora:note "A01434は旧字版の同じ場面" ;
-  geo:lat "34.69"^^xsd:decimal ;
-  geo:long "135.19"^^xsd:decimal ;
-  sora:radiusKm "10"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q48320> .
+  geo:lat "34.73"^^xsd:decimal ;
+  geo:long "135.24"^^xsd:decimal ;
+  sora:radiusKm "6"^^xsd:decimal .
 <https://www.aozora.gr.jp/cards/001383/card59827.html> a schema:Book ; schema:name "猫と庄造と二人のおんな"@ja ; schema:author p:a001383 ; sora:translated false ; sora:baseText "猫と庄造と二人のおんな（新潮文庫、新潮社）"@ja ; sora:inputBy "悠悠自炊"@ja ; sora:proofBy "砂場清隆"@ja .
 p:a001383 a schema:Person ; schema:name "谷崎潤一郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1383.html> ; schema:sameAs <http://www.wikidata.org/entity/Q316213>, <http://id.ndl.go.jp/auth/ndlna/00082731>, <http://viaf.org/viaf/95021658> .
 sora:sky-getting_dark a sora:Sky, skos:Concept ; rdfs:label "暮れかかる"@ja ; skos:prefLabel "暮れかかる"@ja ; skos:definition "日の入り前の6度から航海薄明の終わりまで（6度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "8"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

@@ -21,6 +21,7 @@ s:A00422 a sora:Scene ;
   sora:placeText "東京・芳町" ;
   sora:placeBasis "明記" ;
   sora:verdict "日付なし・絞れない" ;
+  sora:seasonWord "正月" ;
   geo:lat "35.68"^^xsd:decimal ;
   geo:long "139.76"^^xsd:decimal ;
   sora:radiusKm "12"^^xsd:decimal ;

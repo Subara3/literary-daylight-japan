@@ -1,12 +1,15 @@
-"""判定結果（out_1〜28）をまとめる。引用は青空文庫の全文と直接照合し、重複は1件にする"""
+"""判定結果（out_1〜34）をまとめる。引用は青空文庫の全文と直接照合し、重複は1件にする"""
 import gzip, json, pathlib, re, collections
 R = pathlib.Path(__file__).resolve().parent.parent
 P = json.loads((R/'data/pool_all.json').read_text(encoding='utf-8'))
 rows = []
-for i in range(1, 29):
+for i in range(1, 35):
     for l in (R/f'data/batches/out_{i}.jsonl').read_text(encoding='utf-8').splitlines():
         if l.strip(): rows.append(dict(json.loads(l), batch=i))
-FIX = json.loads((R/'data/fix.json').read_text(encoding='utf-8')); rows = [dict(r, **FIX['set'].get(r['id'], {})) for r in rows if r['id'] not in FIX['drop']]
+FIX = json.loads((R/'data/fix.json').read_text(encoding='utf-8'))
+# 前後を広く読み直した結果（scripts/review_apply.py）。手で直した fix.json のほうを優先する
+REV = json.loads((R/'data/review.json').read_text(encoding='utf-8')) if (R/'data/review.json').exists() else dict(set={}, drop={})
+rows = [{**r, **REV['set'].get(r['id'], {}), **FIX['set'].get(r['id'], {})} for r in rows if r['id'] not in FIX['drop'] and r['id'] not in REV['drop']]
 for r in rows:
     for k in ('date_fixed', 'time2'): r.setdefault(k, None)
     r.setdefault('winter', False)

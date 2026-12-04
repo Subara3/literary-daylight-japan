@@ -23,6 +23,7 @@ s:M03017 a sora:Scene ;
   sora:placeBasis "作品の舞台" ;
   sora:sunrise "06:34:00"^^xsd:time ;
   sora:sunset "16:36:00"^^xsd:time ;
+  sora:shortDay true ;
   sora:seasonWord "枯れ切った林" ;
   sora:note "八ヶ岳の上から出る日。「曙の光も地上にはまだなかなか届きそうになかった」と続く。年は前の見出しの一九三五年から" ;
   geo:lat "35.95"^^xsd:decimal ;

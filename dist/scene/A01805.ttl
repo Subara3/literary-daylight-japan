@@ -18,6 +18,8 @@ s:A01805 a sora:Scene ;
   sora:sky sora:sky-dark ;
   sora:time "04:00:00"^^xsd:time ;
   sora:timeWord "頃" ;
+  sora:dateInText "05" ;
+  sora:date "--05"^^xsd:gMonth ;
   sora:placeText "マリエ（サモア）" ;
   sora:placeBasis "前後の文" ;
   sora:verdict "標準時不明" ;

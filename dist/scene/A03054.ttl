@@ -21,6 +21,7 @@ s:A03054 a sora:Scene ;
   sora:placeText "浜松" ;
   sora:placeBasis "明記" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "十二月二十二日" ;
   sora:note "三方ヶ原の戦いの夕方" ;
   geo:lat "34.71"^^xsd:decimal ;
   geo:long "137.73"^^xsd:decimal ;

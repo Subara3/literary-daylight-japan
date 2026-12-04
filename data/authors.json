@@ -1161,13 +1161,6 @@
   "ndl": "00073130",
   "viaf": "60503331"
  },
- "a001157": {
-  "name": "神西清",
-  "aozora": "https://www.aozora.gr.jp/index_pages/person1157.html",
-  "wikidata": "Q1689627",
-  "ndl": "00098617",
-  "viaf": "26093514"
- },
  "a000608": {
   "name": "杉村楚人冠",
   "aozora": "https://www.aozora.gr.jp/index_pages/person608.html",
@@ -1504,13 +1497,6 @@
   "ndl": "00454557",
   "viaf": "6211158915874750000008"
  },
- "a001770": {
-  "name": "ロンドンジャック",
-  "aozora": "https://www.aozora.gr.jp/index_pages/person1770.html",
-  "wikidata": "Q45765",
-  "ndl": "00447982",
-  "viaf": "1878155566455313380007"
- },
  "a000020": {
   "name": "渡辺温",
   "aozora": "https://www.aozora.gr.jp/index_pages/person20.html",
@@ -1622,6 +1608,76 @@
   "wikidata": "Q11543821",
   "ndl": "00417634",
   "viaf": "96832793"
+ },
+ "a000355": {
+  "name": "上村松園",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person355.html",
+  "wikidata": "Q275018",
+  "ndl": "00088123",
+  "viaf": "96576508"
+ },
+ "a001375": {
+  "name": "鵜殿正雄",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1375.html",
+  "wikidata": null,
+  "ndl": null,
+  "viaf": null
+ },
+ "a000247": {
+  "name": "加能作次郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person247.html",
+  "wikidata": "Q11398818",
+  "ndl": "00157136",
+  "viaf": "23615238"
+ },
+ "a001157": {
+  "name": "神西清",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1157.html",
+  "wikidata": "Q1689627",
+  "ndl": "00098617",
+  "viaf": "26093514"
+ },
+ "a001371": {
+  "name": "高頭仁兵衛",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1371.html",
+  "wikidata": "Q117074024",
+  "ndl": "00079224",
+  "viaf": "35919098"
+ },
+ "a000009": {
+  "name": "ドイルアーサー・コナン",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person9.html",
+  "wikidata": "Q35610",
+  "ndl": "00438206",
+  "viaf": "65283845"
+ },
+ "a001054": {
+  "name": "浜田青陵",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1054.html",
+  "wikidata": "Q366007",
+  "ndl": "00006591",
+  "viaf": "307173291"
+ },
+ "a001037": {
+  "name": "原勝郎",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1037.html",
+  "wikidata": "Q3194249",
+  "ndl": "00007186",
+  "viaf": "226727893"
+ },
+ "a001951": {
+  "name": "ブラックウッドアルジャーノン",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person1951.html",
+  "wikidata": "Q507991",
+  "ndl": "00433430",
+  "viaf": "51685890"
+ },
+ "a000094": {
+  "name": "ポーエドガー・アラン",
+  "aozora": "https://www.aozora.gr.jp/index_pages/person94.html",
+  "wikidata": "Q16867",
+  "ndl": "00452995",
+  "viaf": "60351476"
  },
  "a001693": {
   "name": "山之口貘",

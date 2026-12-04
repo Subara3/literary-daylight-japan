@@ -19,18 +19,20 @@ s:A00174 a sora:Scene ;
   sora:time "18:00:00"^^xsd:time ;
   sora:timeWord "ちょうど" ;
   sora:dateInText "10-14" ;
-  sora:date "--10-14"^^xsd:gMonthDay ;
+  sora:date "1911-10-14"^^xsd:date ;
+  sora:yearBasis "曜日が合う" ;
   sora:placeText "モンテビデオ" ;
   sora:placeBasis "前後の文" ;
-  sora:sunrise "05:35:00"^^xsd:time ;
-  sora:sunset "18:27:00"^^xsd:time ;
-  sora:sunAltitude "4.6"^^xsd:decimal ;
+  sora:sunrise "05:20:00"^^xsd:time ;
+  sora:sunset "18:13:00"^^xsd:time ;
+  sora:sunAltitude "1.6"^^xsd:decimal ;
   sora:verdict "日付あり・合う" ;
   sora:note "漢詩に斜陽とある。1911年の旅" ;
   geo:lat "-34.9"^^xsd:decimal ;
   geo:long "-56.16"^^xsd:decimal ;
   sora:radiusKm "10"^^xsd:decimal ;
-  schema:contentLocation <http://www.wikidata.org/entity/Q1335> .
+  schema:contentLocation <http://www.wikidata.org/entity/Q1335> ;
+  dcterms:temporal <http://datetime.hutime.org/calendar/101.1/date/1911-10-14> .
 <https://www.aozora.gr.jp/cards/001021/card50119.html> a schema:Book ; schema:name "南半球五万哩"@ja ; schema:author p:a001021 ; sora:translated false ; sora:baseText "井上円了・世界旅行記（柏書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "仙酔ゑびす"@ja .
 p:a001021 a schema:Person ; schema:name "井上円了"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1021.html> ; schema:sameAs <http://www.wikidata.org/entity/Q1414939>, <http://id.ndl.go.jp/auth/ndlna/00019450>, <http://viaf.org/viaf/8190908> .
 sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

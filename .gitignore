@@ -11,3 +11,4 @@ data/ndl_ctx_part*.txt
 data/ndl_rest_ids*.txt
 yomi/
 .yomiyasu/
+data/review/

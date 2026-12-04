@@ -17,8 +17,7 @@ s:A00234 a sora:Scene ;
   sora:quote "夜明けの二時間前である午前三時に、ぼくたちは起き出た。片われ月が空にかかっている。"@ja ;
   sora:sky sora:sky-dark ;
   sora:time "03:00:00"^^xsd:time ;
-  sora:placeText "ギネタ（熱帯の架空の港）" ;
-  sora:placeBasis "前後の文" ;
+  sora:placeBasis "不明" ;
   sora:verdict "場所なし" ;
   sora:seasonWord "夏休み" ;
   sora:note "夜明けは五時の計算。月は夜中に出たとある" .

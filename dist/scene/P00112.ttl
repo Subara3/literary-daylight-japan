@@ -1,0 +1,33 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00112 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001476/card51155.html> ;
+  sora:kind "月と空" ;
+  sora:quote "うとうととして目を醒ますと、しらじらと空が明るんでいた。"@ja ;
+  sora:sky sora:sky-getting_light ;
+  sora:dateInText "09" ;
+  sora:date "--09"^^xsd:gMonth ;
+  sora:placeText "淵江村（東京府、竹塚）" ;
+  sora:placeBasis "明記" ;
+  sora:monthSunriseMin "05:12:00"^^xsd:time ;
+  sora:monthSunriseMax "05:34:00"^^xsd:time ;
+  sora:monthSunsetMin "17:28:00"^^xsd:time ;
+  sora:monthSunsetMax "18:11:00"^^xsd:time ;
+  sora:note "見出しは九月二十五日。翌日午後の電報のあと午前一時に出発し、淵江村で鶏鳴、竹塚の宿で休んだのち。日付は二十六日か二十七日で決まらない" ;
+  geo:lat "35.79"^^xsd:decimal ;
+  geo:long "139.79"^^xsd:decimal ;
+  sora:radiusKm "4"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001476/card51155.html> a schema:Book ; schema:name "渡良瀬川"@ja ; schema:author p:a001476 ; sora:translated false ; sora:baseText "渡良瀬川（新泉社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "富田晶子"@ja .
+p:a001476 a schema:Person ; schema:name "大鹿卓"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1476.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11442016>, <http://id.ndl.go.jp/auth/ndlna/00062515>, <http://viaf.org/viaf/261025645> .
+sora:sky-getting_light a sora:Sky, skos:Concept ; rdfs:label "白む"@ja ; skos:prefLabel "白む"@ja ; skos:definition "航海薄明の始まりから日の出まで（-12度から0度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

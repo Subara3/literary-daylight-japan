@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00163 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/001753/card59033.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "自分の寝台でぐっすり眠ったのは一時頃であったろうか、――やっと五、六分も経ったと思う頃、轟然たる爆音で眼がさめた。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "13:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeText "マニラ" ;
+  sora:placeBasis "明記" ;
+  sora:verdict "日付なし・絞れない" ;
+  sora:note "昼寝の直後、強い陽ざしの庭。開戦直後の収容所で、後に十二月十一日の記事が続く。時計を見ると二時十分の記述もある" ;
+  geo:lat "14.6"^^xsd:decimal ;
+  geo:long "120.98"^^xsd:decimal ;
+  sora:radiusKm "10"^^xsd:decimal .
+<https://www.aozora.gr.jp/cards/001753/card59033.html> a schema:Book ; schema:name "十三夜 ――マニラ籠城日記"@ja ; schema:author p:a001753 ; sora:translated false ; sora:baseText "尾崎士郎短篇集（岩波文庫、岩波書店）"@ja ; sora:inputBy "入江幹夫"@ja ; sora:proofBy "フクポー"@ja .
+p:a001753 a schema:Person ; schema:name "尾崎士郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person1753.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11465191>, <http://id.ndl.go.jp/auth/ndlna/00064113>, <http://viaf.org/viaf/41990100> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

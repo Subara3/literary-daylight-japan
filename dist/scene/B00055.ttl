@@ -16,10 +16,13 @@ s:B00055 a sora:Scene ;
   sora:kind "季節と空" ;
   sora:quote "夏も過ぎようとする頃で、白夜が次第に夕方と暁方との方へ追いやられ、真夜中の前後四時間ほどは有難い真黒な夜の幕に包まれ、人々に快い休息を与えていた。"@ja ;
   sora:sky sora:sky-dark ;
-  sora:placeText "アイスランド・オルタ町（架空）" ;
+  sora:placeText "アイスランド" ;
   sora:placeBasis "前後の文" ;
   sora:seasonWord "夏も過ぎようとする頃" ;
-  sora:note "暗い時間の長さ（約四時間）が書かれている。場面は午前二時近く" .
+  sora:note "暗い時間の長さ（約四時間）が書かれている。場面は午前二時近く" ;
+  geo:lat "64.9"^^xsd:decimal ;
+  geo:long "-19.0"^^xsd:decimal ;
+  sora:radiusKm "250"^^xsd:decimal .
 <https://www.aozora.gr.jp/cards/000160/card875.html> a schema:Book ; schema:name "地球発狂事件"@ja ; schema:author p:a000160 ; sora:translated false ; sora:baseText "海野十三全集・第11巻・四次元漂流（三一書房）"@ja ; sora:inputBy "もりみつじゅんじ"@ja ; sora:proofBy "武内晴惠"@ja .
 p:a000160 a schema:Person ; schema:name "海野十三"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person160.html> ; schema:sameAs <http://www.wikidata.org/entity/Q4346825>, <http://id.ndl.go.jp/auth/ndlna/00088753>, <http://viaf.org/viaf/291415368> .
 sora:sky-dark a sora:Sky, skos:Concept ; rdfs:label "暗い"@ja ; skos:prefLabel "暗い"@ja ; skos:definition "市民薄明より暗い空（太陽が地平線の下6度より低い）"@ja ; sora:altitudeMin "-90"^^xsd:decimal ; sora:altitudeMax "-4"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

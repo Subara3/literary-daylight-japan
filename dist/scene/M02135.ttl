@@ -21,6 +21,7 @@ s:M02135 a sora:Scene ;
   sora:placeText "東京" ;
   sora:placeBasis "作品の舞台" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "冬" ;
   sora:note "少し後に「時計がちょうど七時を打った」。季節は近くでは確かめられない" ;
   geo:lat "35.68"^^xsd:decimal ;
   geo:long "139.76"^^xsd:decimal ;

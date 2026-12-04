@@ -20,10 +20,15 @@ s:M01404 a sora:Scene ;
   sora:timeWord "過ぎ" ;
   sora:dateInText "10" ;
   sora:date "--10"^^xsd:gMonth ;
-  sora:placeBasis "不明" ;
-  sora:verdict "場所なし" ;
+  sora:placeText "西宮" ;
+  sora:placeBasis "前後の文" ;
+  sora:verdict "月のみ・合う日がある" ;
   sora:seasonWord "十月中頃" ;
-  sora:note "午後二時過ぎの日を西日と呼ぶ" .
+  sora:note "午後二時過ぎの日を西日と呼ぶ" ;
+  geo:lat "34.74"^^xsd:decimal ;
+  geo:long "135.34"^^xsd:decimal ;
+  sora:radiusKm "5"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q243853> .
 <https://www.aozora.gr.jp/cards/000150/card3309.html> a schema:Book ; schema:name "艸木虫魚"@ja ; schema:author p:a000150 ; sora:translated false ; sora:baseText "艸木虫魚（岩波文庫、岩波書店）"@ja ; sora:inputBy "本山智子"@ja ; sora:proofBy "小林繁雄"@ja .
 p:a000150 a schema:Person ; schema:name "薄田泣菫"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person150.html> ; schema:sameAs <http://www.wikidata.org/entity/Q995219>, <http://id.ndl.go.jp/auth/ndlna/00075078>, <http://viaf.org/viaf/18557447> .
 sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

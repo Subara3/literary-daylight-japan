@@ -1,0 +1,24 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00412 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000150/card52090.html> ;
+  sora:kind "季節と空" ;
+  sora:quote "南向きの明り障子に庭さきの立木が、立木の枝に飛んで来た小鳥さへもが、そつとその横顔を映し出すのも、太陽がぐつと南へ廻つて来たこのごろからのことで"@ja ;
+  sora:sky sora:sky-sun_low ;
+  sora:placeBasis "不明" ;
+  sora:seasonWord "初冬" ;
+  sora:note "初冬に太陽が南に寄り、障子に木の影が映る" .
+<https://www.aozora.gr.jp/cards/000150/card52090.html> a schema:Book ; schema:name "独楽園"@ja ; schema:author p:a000150 ; sora:translated false ; sora:baseText "独楽園（ウェッジ文庫、ウェッジ）"@ja ; sora:inputBy "kompass"@ja ; sora:proofBy "美濃笠吾"@ja .
+p:a000150 a schema:Person ; schema:name "薄田泣菫"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person150.html> ; schema:sameAs <http://www.wikidata.org/entity/Q995219>, <http://id.ndl.go.jp/auth/ndlna/00075078>, <http://viaf.org/viaf/18557447> .
+sora:sky-sun_low a sora:Sky, skos:Concept ; rdfs:label "日が低い"@ja ; skos:prefLabel "日が低い"@ja ; skos:definition "地平線から15度まで"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "17"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

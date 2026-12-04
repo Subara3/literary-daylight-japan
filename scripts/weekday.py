@@ -1,6 +1,6 @@
 """年を補った日付（date_fixed に年、date に年なし）と、引用の前後の見出しの曜日が合うかを見る→data/weekday.json"""
 import json, gzip, re, datetime as D, pathlib, collections
-R = pathlib.Path(__file__).resolve().parent.parent; S = [r for r in json.loads((R/'data/result.json').read_text(encoding='utf-8')) if not r['id'].endswith('-2')]
+R = pathlib.Path(__file__).resolve().parent.parent; S = [r for r in json.loads((R/'data/result.json').read_text(encoding='utf-8')) if not r['id'].endswith('-2') and r['id'][0] != 'D']  # 国会図書館の本（D…）は書誌から年を入れているので対象外
 X = [r for r in S if re.fullmatch(r'\d{4}-\d\d-\d\d', r['date_fixed'] or '') and not re.match(r'\d{4}', r['date'] or '')]
 C = collections.defaultdict(list); [C[r['card']].append(r) for r in X]; W = '月火水木金土日'
 kn = {c: i for i, c in enumerate('〇一二三四五六七八九')}

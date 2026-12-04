@@ -1,0 +1,30 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00983 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000325/card43433.html> ;
+  sora:kind "前後関係" ;
+  sora:quote "そして、黒住の住む西荻窪の駅に、はき出された時は、もう空の茜が薄黝く褪せた頃だった。"@ja ;
+  sora:sky sora:sky-dusk ;
+  sora:time "17:00:00"^^xsd:time ;
+  sora:timeWord "以降" ;
+  sora:placeText "東京 西荻窪" ;
+  sora:placeBasis "明記" ;
+  sora:note "時刻は直前の段落「五時を合図に退社る」→東京駅→省線で西荻窪着" ;
+  geo:lat "35.68"^^xsd:decimal ;
+  geo:long "139.76"^^xsd:decimal ;
+  sora:radiusKm "12"^^xsd:decimal ;
+  schema:contentLocation <http://www.wikidata.org/entity/Q1490> .
+<https://www.aozora.gr.jp/cards/000325/card43433.html> a schema:Book ; schema:name "蝕眠譜"@ja ; schema:author p:a000325 ; sora:translated false ; sora:baseText "怪奇探偵小説名作選7　蘭郁二郎集　魔像（ちくま文庫、筑摩書房）"@ja ; sora:inputBy "門田裕志"@ja ; sora:proofBy "川山隆"@ja .
+p:a000325 a schema:Person ; schema:name "蘭郁二郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person325.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11625260>, <http://id.ndl.go.jp/auth/ndlna/00064375>, <http://viaf.org/viaf/18789297> .
+sora:sky-dusk a sora:Sky, skos:Concept ; rdfs:label "夕暮れ"@ja ; skos:prefLabel "夕暮れ"@ja ; skos:definition "日の入りから航海薄明の終わりまで（0度から-12度）"@ja ; sora:altitudeMin "-14"^^xsd:decimal ; sora:altitudeMax "2"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

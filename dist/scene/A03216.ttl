@@ -20,6 +20,7 @@ s:A03216 a sora:Scene ;
   sora:placeText "横浜（戸部）" ;
   sora:placeBasis "明記" ;
   sora:verdict "日付なし・絞れる" ;
+  sora:seasonWord "コスモス" ;
   sora:note "N00145と同じ場面" ;
   geo:lat "35.45"^^xsd:decimal ;
   geo:long "139.64"^^xsd:decimal ;

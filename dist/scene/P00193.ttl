@@ -1,0 +1,27 @@
+@prefix sora: <https://subara3.github.io/literary-daylight-japan/ns#> .
+@prefix s: <https://subara3.github.io/literary-daylight-japan/scene/> .
+@prefix p: <https://subara3.github.io/literary-daylight-japan/person/> .
+@prefix schema: <http://schema.org/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix geo: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+s:P00193 a sora:Scene ;
+  schema:isPartOf <https://subara3.github.io/literary-daylight-japan/> ;
+  dcterms:isPartOf <https://www.aozora.gr.jp/cards/000247/card3032.html> ;
+  sora:kind "時刻と空" ;
+  sora:quote "午後三時頃の夏の熱い太陽が、一団の灰色雲の間からこの入江を一層暑苦しく照らしていました。"@ja ;
+  sora:sky sora:sky-sun_up ;
+  sora:time "15:00:00"^^xsd:time ;
+  sora:timeWord "頃" ;
+  sora:placeBasis "不明" ;
+  sora:verdict "場所なし" ;
+  sora:seasonWord "夏" ;
+  sora:note "入江の浜。この後、夕暮方に空が曇り大暴風になる" .
+<https://www.aozora.gr.jp/cards/000247/card3032.html> a schema:Book ; schema:name "少年と海"@ja ; schema:author p:a000247 ; sora:translated false ; sora:baseText "赤い鳥傑作集（新潮文庫、新潮社）"@ja ; sora:inputBy "林幸雄"@ja ; sora:proofBy "鈴木厚司"@ja .
+p:a000247 a schema:Person ; schema:name "加能作次郎"@ja ; schema:url <https://www.aozora.gr.jp/index_pages/person247.html> ; schema:sameAs <http://www.wikidata.org/entity/Q11398818>, <http://id.ndl.go.jp/auth/ndlna/00157136>, <http://viaf.org/viaf/23615238> .
+sora:sky-sun_up a sora:Sky, skos:Concept ; rdfs:label "日が出ている"@ja ; skos:prefLabel "日が出ている"@ja ; skos:definition "日の出より上"@ja ; sora:altitudeMin "-2.8"^^xsd:decimal ; sora:altitudeMax "90"^^xsd:decimal ; rdfs:isDefinedBy <https://subara3.github.io/literary-daylight-japan/ns> .

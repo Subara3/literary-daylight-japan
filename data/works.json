@@ -1,4 +1,13 @@
 {
+ "https://www.aozora.gr.jp/cards/000879/card17.html": {
+  "person": "000879",
+  "source": "現代日本文學大系　43　芥川龍之介集",
+  "publisher": "筑摩書房",
+  "input": "j.utiyama",
+  "proof": "小浜真由美",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000879/card174.html": {
   "person": "000879",
   "source": "芥川龍之介全集5",
@@ -17,12 +26,21 @@
   "copyright": "なし",
   "translator": null
  },
- "https://www.aozora.gr.jp/cards/000879/card43015.html": {
+ "https://www.aozora.gr.jp/cards/000879/card147.html": {
+  "person": "000879",
+  "source": "昭和文学全集　第1巻",
+  "publisher": "小学館",
+  "input": "j.utiyama",
+  "proof": "かとうかおり",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000879/card43016.html": {
   "person": "000879",
   "source": "蜘蛛の糸・杜子春",
   "publisher": "新潮文庫、新潮社",
   "input": "蒋龍",
-  "proof": "noriko saito",
+  "proof": "鈴木厚司",
   "copyright": "なし",
   "translator": null
  },
@@ -50,6 +68,15 @@
   "publisher": "ちくま文庫、筑摩書房",
   "input": "j.utiyama",
   "proof": "もりみつじゅんじ",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000879/card43.html": {
+  "person": "000879",
+  "source": "現代日本文学大系　43　芥川龍之介集",
+  "publisher": "筑摩書房",
+  "input": "j.utiyama",
+  "proof": "柳沢成雄",
   "copyright": "なし",
   "translator": null
  },
@@ -278,6 +305,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000050/card1178.html": {
+  "person": "000050",
+  "source": "泉鏡花集成4",
+  "publisher": "ちくま文庫、筑摩書房",
+  "input": "土屋隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000050/card4589.html": {
   "person": "000050",
   "source": "鏡花全集　巻二十七",
@@ -293,6 +329,15 @@
   "publisher": "ちくま文庫、筑摩書房",
   "input": "門田裕志",
   "proof": "土屋隆",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000050/card50778.html": {
+  "person": "000050",
+  "source": "鏡花全集　巻二十七",
+  "publisher": "岩波書店",
+  "input": "門田裕志",
+  "proof": "川山隆",
   "copyright": "なし",
   "translator": null
  },
@@ -327,6 +372,15 @@
   "person": "000050",
   "source": "鏡花全集　卷六",
   "publisher": "岩波書店",
+  "input": "土屋隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000050/card1176.html": {
+  "person": "000050",
+  "source": "泉鏡花集成4",
+  "publisher": "ちくま文庫、筑摩書房",
   "input": "土屋隆",
   "proof": "門田裕志",
   "copyright": "なし",
@@ -485,6 +539,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000137/card51870.html": {
+  "person": "000137",
+  "source": "泡鳴五部作　上巻",
+  "publisher": "新潮文庫、新潮社",
+  "input": "富田晶子",
+  "proof": "雪森",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000137/card51867.html": {
   "person": "000137",
   "source": "泡鳴五部作　下巻",
@@ -512,6 +575,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000355/card47298.html": {
+  "person": "000355",
+  "source": "青眉抄・青眉抄拾遺",
+  "publisher": "講談社",
+  "input": "川山隆",
+  "proof": "鈴木厚司",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001430/card50346.html": {
   "person": "001430",
   "source": "透明人間",
@@ -526,6 +598,15 @@
  "https://www.aozora.gr.jp/cards/000165/card49573.html": {
   "person": "000165",
   "source": "新編　思い出す人々",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "川山隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001375/card49582.html": {
+  "person": "001375",
+  "source": "山の旅　明治・大正篇",
   "publisher": "岩波文庫、岩波書店",
   "input": "川山隆",
   "proof": "門田裕志",
@@ -547,6 +628,24 @@
   "publisher": "講談社文芸文庫、講談社",
   "input": "kompass",
   "proof": "酒井裕二",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000160/card1255.html": {
+  "person": "000160",
+  "source": "海野十三全集　別巻2　日記・書簡・雑纂",
+  "publisher": "三一書房",
+  "input": "青空文庫",
+  "proof": "伊藤時也",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000160/card3368.html": {
+  "person": "000160",
+  "source": "海野十三全集　第8巻　火星兵団",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "kazuishi",
   "copyright": "なし",
   "translator": null
  },
@@ -580,6 +679,24 @@
  "https://www.aozora.gr.jp/cards/000160/card3530.html": {
   "person": "000160",
   "source": "海野十三全集　第4巻　十八時の音楽浴",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "土屋隆",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000160/card1240.html": {
+  "person": "000160",
+  "source": "海野十三全集　第1巻　遺言状放送",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "kazuishi",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000160/card3371.html": {
+  "person": "000160",
+  "source": "海野十三全集　第6巻　太平洋魔城",
   "publisher": "三一書房",
   "input": "tatsuki",
   "proof": "土屋隆",
@@ -628,6 +745,15 @@
   "publisher": "三一書房",
   "input": "tatsuki",
   "proof": "土屋隆",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000160/card2719.html": {
+  "person": "000160",
+  "source": "海野十三全集　第12巻　超人間Ｘ号",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "原田頌子",
   "copyright": "なし",
   "translator": null
  },
@@ -682,6 +808,15 @@
   "publisher": "光文社文庫、光文社",
   "input": "門田裕志",
   "proof": "岡村和彦",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001779/card56674.html": {
+  "person": "001779",
+  "source": "怪奇四十面相／宇宙怪人",
+  "publisher": "江戸川乱歩推理文庫、講談社",
+  "input": "sogo",
+  "proof": "大久保ゆう",
   "copyright": "なし",
   "translator": null
  },
@@ -1405,6 +1540,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001753/card59033.html": {
+  "person": "001753",
+  "source": "尾崎士郎短篇集",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "入江幹夫",
+  "proof": "フクポー",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001753/card58620.html": {
   "person": "001753",
   "source": "早稲田大学",
@@ -1504,15 +1648,6 @@
   "copyright": "なし",
   "translator": null
  },
- "https://www.aozora.gr.jp/cards/000933/card24380.html": {
-  "person": "000933",
-  "source": "折口信夫全集　第廿四巻",
-  "publisher": "中央公論社",
-  "input": "門田裕志",
-  "proof": "多羅尾伴内",
-  "copyright": "なし",
-  "translator": null
- },
  "https://www.aozora.gr.jp/cards/000933/card12624.html": {
   "person": "000933",
   "source": "折口信夫全集　第廿四巻",
@@ -1537,6 +1672,15 @@
   "publisher": "小学館",
   "input": "門田裕志",
   "proof": "仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000933/card5009.html": {
+  "person": "000933",
+  "source": "日本の名随筆10　山",
+  "publisher": "作品社",
+  "input": "門田裕志",
+  "proof": "多羅尾伴内",
   "copyright": "なし",
   "translator": null
  },
@@ -1630,6 +1774,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000247/card3032.html": {
+  "person": "000247",
+  "source": "赤い鳥傑作集",
+  "publisher": "新潮文庫、新潮社",
+  "input": "林幸雄",
+  "proof": "鈴木厚司",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001235/card49866.html": {
   "person": "001235",
   "source": "世界文学大系58　カフカ",
@@ -1683,24 +1836,6 @@
   "publisher": "講談社学術文庫、講談社",
   "input": "川山隆",
   "proof": "仙酔ゑびす",
-  "copyright": "なし",
-  "translator": null
- },
- "https://www.aozora.gr.jp/cards/000083/card486.html": {
-  "person": "000083",
-  "source": "菊池寛　短篇と戯曲",
-  "publisher": "文芸春秋",
-  "input": "真先芳秋",
-  "proof": "大野晋",
-  "copyright": "なし",
-  "translator": null
- },
- "https://www.aozora.gr.jp/cards/000083/card59384.html": {
-  "person": "000083",
-  "source": "日本児童文学名作集（下）",
-  "publisher": "岩波文庫、岩波書店",
-  "input": "えにしだ",
-  "proof": "noriko saito",
   "copyright": "なし",
   "translator": null
  },
@@ -1863,6 +1998,15 @@
   "publisher": "岩波書店",
   "input": "岡村和彦",
   "proof": "フクポー",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000106/card56563.html": {
+  "person": "000106",
+  "source": "日本八景　八大家執筆",
+  "publisher": "平凡社ライブラリー、平凡社",
+  "input": "sogo",
+  "proof": "岡村和彦",
   "copyright": "なし",
   "translator": null
  },
@@ -2100,6 +2244,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000038/card42199.html": {
+  "person": "000038",
+  "source": "武蔵野",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "土屋隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000038/card328.html": {
   "person": "000038",
   "source": "号外・少年の悲哀　他六篇",
@@ -2124,6 +2277,15 @@
   "publisher": "筑摩書房",
   "input": "林田清明",
   "proof": "大西敦子",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000038/card335.html": {
+  "person": "000038",
+  "source": "日本文学全集12　国木田独歩石川啄木集",
+  "publisher": "集英社",
+  "input": "j.utiyama",
+  "proof": "八巻美恵",
   "copyright": "なし",
   "translator": null
  },
@@ -2178,6 +2340,15 @@
   "publisher": "新潮文庫",
   "input": "冬木立",
   "proof": "小林繁雄",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001151/card46888.html": {
+  "person": "001151",
+  "source": "日本の名随筆　別巻96　大正",
+  "publisher": "作品社",
+  "input": "浦山敦子",
+  "proof": "noriko saito",
   "copyright": "なし",
   "translator": null
  },
@@ -2250,6 +2421,15 @@
   "publisher": "岩波文庫、岩波書店",
   "input": "小林繁雄",
   "proof": "米田進",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000260/card1432.html": {
+  "person": "000260",
+  "source": "日本探偵小説全集1　黒岩涙香　小酒井不木　甲賀三郎集",
+  "publisher": "創元推理文庫、東京創元社",
+  "input": "網迫、土屋隆",
+  "proof": "小林繁雄",
   "copyright": "なし",
   "translator": null
  },
@@ -2371,6 +2551,15 @@
   "translator": null
  },
  "https://www.aozora.gr.jp/cards/001373/card57031.html": {
+  "person": "001373",
+  "source": "山の憶い出　下 　",
+  "publisher": "平凡社ライブラリー、平凡社",
+  "input": "栗原晶子",
+  "proof": "雪森",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001373/card57032.html": {
   "person": "001373",
   "source": "山の憶い出　下 　",
   "publisher": "平凡社ライブラリー、平凡社",
@@ -2510,6 +2699,15 @@
   "source": "斎藤茂吉選集　第八巻",
   "publisher": "岩波書店",
   "input": "kamille",
+  "proof": "小林繁雄、門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001059/card42157.html": {
+  "person": "001059",
+  "source": "現代日本文學大系　38　齋藤茂吉集",
+  "publisher": "筑摩書房",
+  "input": "しだひろし",
   "proof": "小林繁雄、門田裕志",
   "copyright": "なし",
   "translator": null
@@ -2793,6 +2991,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001248/card46799.html": {
+  "person": "001248",
+  "source": "垢石釣り随筆",
+  "publisher": "つり人ノベルズ、つり人社",
+  "input": "門田裕志",
+  "proof": "仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001248/card46815.html": {
   "person": "001248",
   "source": "完本　たぬき汁",
@@ -2903,6 +3110,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000158/card4623.html": {
+  "person": "000158",
+  "source": "嵐・ある女の生涯",
+  "publisher": "新潮文庫、新潮社",
+  "input": "岳野義男",
+  "proof": "林幸雄",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000158/card1510.html": {
   "person": "000158",
   "source": "家（下）",
@@ -2918,6 +3134,15 @@
   "publisher": "新潮文庫、新潮社",
   "input": "紅邪鬼",
   "proof": "Ｔｏｍｏｋｏ．Ｉ",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000158/card50306.html": {
+  "person": "000158",
+  "source": "桜の実の熟する時",
+  "publisher": "新潮文庫、新潮社",
+  "input": "林幸雄",
+  "proof": "officeshema",
   "copyright": "なし",
   "translator": null
  },
@@ -3038,7 +3263,7 @@
   "copyright": "なし",
   "translator": null
  },
- "https://www.aozora.gr.jp/cards/001157/card49843.html": {
+ "https://www.aozora.gr.jp/cards/001157/card49848.html": {
   "person": "001157",
   "source": "雪の宿り　神西清小説セレクション",
   "publisher": "港の人",
@@ -3092,6 +3317,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000150/card52090.html": {
+  "person": "000150",
+  "source": "独楽園",
+  "publisher": "ウェッジ文庫、ウェッジ",
+  "input": "kompass",
+  "proof": "美濃笠吾",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000150/card50558.html": {
   "person": "000150",
   "source": "白羊宮",
@@ -3138,6 +3372,15 @@
   "translator": [
    "神吉三郎"
   ]
+ },
+ "https://www.aozora.gr.jp/cards/001371/card49578.html": {
+  "person": "001371",
+  "source": "山の旅　明治・大正篇",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "川山隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
  },
  "https://www.aozora.gr.jp/cards/001310/card55509.html": {
   "person": "001310",
@@ -3535,6 +3778,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000146/card48231.html": {
+  "person": "000146",
+  "source": "山頭火全集　第五巻",
+  "publisher": "春陽堂書店",
+  "input": "小林繁雄",
+  "proof": "仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000146/card48232.html": {
   "person": "000146",
   "source": "山頭火全集　第五巻",
@@ -3814,6 +4066,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000275/card1677.html": {
+  "person": "000275",
+  "source": "日本の文学　8　田山花袋　岩野泡鳴　近松秋江",
+  "publisher": "中央公論社",
+  "input": "久保あきら",
+  "proof": "松永正敏",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000275/card1676.html": {
   "person": "000275",
   "source": "日本の文学　8　田山花袋　岩野泡鳴　近松秋江",
@@ -3969,6 +4230,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000042/card2331.html": {
+  "person": "000042",
+  "source": "寺田寅彦随筆集　第一巻",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "田辺浩昭",
+  "proof": "田中敬三",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001198/card45338.html": {
   "person": "001198",
   "source": "隨筆　藪柑子",
@@ -3977,6 +4247,17 @@
   "proof": "Juki、門田裕志",
   "copyright": "なし",
   "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000009/card43524.html": {
+  "person": "000009",
+  "source": "世界探偵小説全集　第三卷　シヤーロツク・ホームズの記憶",
+  "publisher": "平凡社",
+  "input": "京都大学電子テクスト研究会入力班",
+  "proof": "京都大学電子テクスト研究会校正班",
+  "copyright": "なし",
+  "translator": [
+   "三上於菟吉"
+  ]
  },
  "https://www.aozora.gr.jp/cards/001053/card4963.html": {
   "person": "001053",
@@ -4011,6 +4292,15 @@
   "publisher": "文藝春秋",
   "input": "久保あきら",
   "proof": "湯地光弘",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000023/card1698.html": {
+  "person": "000023",
+  "source": "現代日本文学館8　徳田秋声",
+  "publisher": "文藝春秋",
+  "input": "久保あきら",
+  "proof": "松永正敏",
   "copyright": "なし",
   "translator": null
  },
@@ -4137,6 +4427,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000906/card42437.html": {
+  "person": "000906",
+  "source": "豊島与志雄著作集　第二巻（小説Ⅱ）",
+  "publisher": "未来社",
+  "input": "tatsuki",
+  "proof": "小林繁雄、門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000906/card42715.html": {
   "person": "000906",
   "source": "豊島与志雄著作集　第四巻（小説Ⅳ）",
@@ -4176,6 +4475,15 @@
  "https://www.aozora.gr.jp/cards/000906/card42466.html": {
   "person": "000906",
   "source": "豊島与志雄著作集　第三巻（小説Ⅲ）",
+  "publisher": "未来社",
+  "input": "tatsuki",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000906/card42458.html": {
+  "person": "000906",
+  "source": "豊島与志雄著作集　第三巻（小説Ⅲ",
   "publisher": "未来社",
   "input": "tatsuki",
   "proof": "門田裕志",
@@ -4271,6 +4579,15 @@
   "publisher": "岩波文庫、岩波書店",
   "input": "kompass",
   "proof": "酒井裕二",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001341/card51970.html": {
+  "person": "001341",
+  "source": "ふるさと文学館　第一三巻　【千葉】",
+  "publisher": "ぎょうせい",
+  "input": "Ｈ．ＹＡＭ",
+  "proof": "米田",
   "copyright": "なし",
   "translator": null
  },
@@ -4640,6 +4957,15 @@
   "publisher": "春陽堂書店",
   "input": "林幸雄",
   "proof": "伊藤時也",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000118/card4523.html": {
+  "person": "000118",
+  "source": "長塚節全集　第二巻",
+  "publisher": "春陽堂書店",
+  "input": "林幸雄",
+  "proof": "今井忠夫",
   "copyright": "なし",
   "translator": null
  },
@@ -5057,6 +5383,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000963/card45634.html": {
+  "person": "000963",
+  "source": "西洋見學",
+  "publisher": "日本評論社",
+  "input": "門田裕志",
+  "proof": "染川隆俊",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001670/card56700.html": {
   "person": "001670",
   "source": "野村胡堂探偵小説全集",
@@ -5072,6 +5407,15 @@
   "publisher": "作品社",
   "input": "門田裕志",
   "proof": "阿部哲也",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001670/card55089.html": {
+  "person": "001670",
+  "source": "胡堂百話",
+  "publisher": "中公文庫、中央公論社",
+  "input": "kompass",
+  "proof": "仙酔ゑびす",
   "copyright": "なし",
   "translator": null
  },
@@ -5109,6 +5453,15 @@
   "source": "日本探偵小説全集5　浜尾四郎集",
   "publisher": "創元推理文庫、東京創元社",
   "input": "川山隆",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001054/card42150.html": {
+  "person": "001054",
+  "source": "青陵随筆",
+  "publisher": "座右寶刊行會",
+  "input": "鈴木厚司",
   "proof": "門田裕志",
   "copyright": "なし",
   "translator": null
@@ -5203,6 +5556,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001037/card42215.html": {
+  "person": "001037",
+  "source": "日本中世史の研究",
+  "publisher": "同文館",
+  "input": "はまなかひとし",
+  "proof": "小林繁雄",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000293/card1848.html": {
   "person": "000293",
   "source": "夏の花・心願の国",
@@ -5218,6 +5580,15 @@
   "publisher": "ほるぷ出版",
   "input": "ジェラスガイ",
   "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000293/card60448.html": {
+  "person": "000293",
+  "source": "原民喜戦後全小説",
+  "publisher": "講談社文芸文庫、講談社",
+  "input": "竹井真",
+  "proof": "砂場清隆",
   "copyright": "なし",
   "translator": null
  },
@@ -5311,7 +5682,25 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001224/card47497.html": {
+  "person": "001224",
+  "source": "久生十蘭全集　Ⅵ",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "伊藤時也",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001224/card47498.html": {
+  "person": "001224",
+  "source": "久生十蘭全集　Ⅵ",
+  "publisher": "三一書房",
+  "input": "tatsuki",
+  "proof": "伊藤時也",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001224/card47500.html": {
   "person": "001224",
   "source": "久生十蘭全集　Ⅵ",
   "publisher": "三一書房",
@@ -5487,6 +5876,17 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001951/card59047.html": {
+  "person": "001951",
+  "source": "別冊宝石一〇八号＝世界怪談傑作集〈第一四巻第五号〉",
+  "publisher": "宝石社",
+  "input": "sogo",
+  "proof": "The Creative CAT",
+  "copyright": "なし",
+  "translator": [
+   "森郁夫"
+  ]
+ },
  "https://www.aozora.gr.jp/cards/001558/card52689.html": {
   "person": "001558",
   "source": "古川ロッパ昭和日記〈戦前篇〉　新装版",
@@ -5511,6 +5911,15 @@
   "publisher": "晶文社",
   "input": "門田裕志",
   "proof": "野口英司、仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001558/card52692.html": {
+  "person": "001558",
+  "source": "古川ロッパ昭和日記〈戦前篇〉　新装版",
+  "publisher": "晶文社",
+  "input": "門田裕志",
+  "proof": "仙酔ゑびす",
   "copyright": "なし",
   "translator": null
  },
@@ -5570,6 +5979,17 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000094/card2525.html": {
+  "person": "000094",
+  "source": "黒猫・黄金虫",
+  "publisher": "新潮文庫、新潮社",
+  "input": "福田直子",
+  "proof": "鈴木厚司",
+  "copyright": "なし",
+  "translator": [
+   "佐々木直次郎"
+  ]
+ },
  "https://www.aozora.gr.jp/cards/001030/card47953.html": {
   "person": "001030",
   "source": "堀辰雄作品集第四卷",
@@ -5605,6 +6025,15 @@
   "proof": "石井一成",
   "copyright": "なし",
   "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001030/card47929.html": {
+  "person": "001030",
+  "source": "堀辰雄作品集第五卷",
+  "publisher": "筑摩書房",
+  "input": "tatsuki",
+  "proof": "岡村和彦",
+  "copyright": "なし",
+  "translator": []
  },
  "https://www.aozora.gr.jp/cards/001030/card47930.html": {
   "person": "001030",
@@ -5687,6 +6116,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000183/card52918.html": {
+  "person": "000183",
+  "source": "牧野信一全集第一巻",
+  "publisher": "筑摩書房",
+  "input": "宮元淳一",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000183/card52755.html": {
   "person": "000183",
   "source": "牧野信一全集第三巻",
@@ -5699,6 +6137,15 @@
  "https://www.aozora.gr.jp/cards/000183/card45358.html": {
   "person": "000183",
   "source": "牧野信一全集第五巻",
+  "publisher": "筑摩書房",
+  "input": "宮元淳一",
+  "proof": "門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000183/card52847.html": {
+  "person": "000183",
+  "source": "牧野信一全集第六巻",
   "publisher": "筑摩書房",
   "input": "宮元淳一",
   "proof": "門田裕志",
@@ -5761,6 +6208,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001313/card47601.html": {
+  "person": "001313",
+  "source": "小説　圓朝",
+  "publisher": "河出文庫、河出書房新社",
+  "input": "門田裕志",
+  "proof": "仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001313/card47773.html": {
   "person": "001313",
   "source": "寄席囃子　正岡容寄席随筆集",
@@ -5776,6 +6232,15 @@
   "publisher": "河出文庫、河出書房新社",
   "input": "門田裕志",
   "proof": "酒井和郎",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001313/card47779.html": {
+  "person": "001313",
+  "source": "寄席囃子　正岡容寄席随筆集",
+  "publisher": "河出文庫、河出書房新社",
+  "input": "門田裕志",
+  "proof": "仙酔ゑびす",
   "copyright": "なし",
   "translator": null
  },
@@ -5803,6 +6268,15 @@
   "publisher": "作品社",
   "input": "門田裕志",
   "proof": "仙酔ゑびす",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001581/card55193.html": {
+  "person": "001581",
+  "source": "正宗白鳥全集第十二卷",
+  "publisher": "福武書店",
+  "input": "特定非営利活動法人はるかぜ",
+  "proof": "山村信一郎",
   "copyright": "なし",
   "translator": null
  },
@@ -6368,7 +6842,25 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000311/card46254.html": {
+  "person": "000311",
+  "source": "宮本百合子全集　第二十四巻",
+  "publisher": "新日本出版社",
+  "input": "柴田卓治",
+  "proof": "富田晶子",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/000311/card46256.html": {
+  "person": "000311",
+  "source": "宮本百合子全集　第二十五巻",
+  "publisher": "新日本出版社",
+  "input": "柴田卓治",
+  "proof": "富田晶子",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000311/card46257.html": {
   "person": "000311",
   "source": "宮本百合子全集　第二十五巻",
   "publisher": "新日本出版社",
@@ -6396,6 +6888,15 @@
   "translator": null
  },
  "https://www.aozora.gr.jp/cards/000311/card2013.html": {
+  "person": "000311",
+  "source": "宮本百合子全集　第六巻",
+  "publisher": "新日本出版社",
+  "input": "柴田卓治",
+  "proof": "松永正敏",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000311/card2011.html": {
   "person": "000311",
   "source": "宮本百合子全集　第六巻",
   "publisher": "新日本出版社",
@@ -6461,6 +6962,15 @@
  "https://www.aozora.gr.jp/cards/000311/card3882.html": {
   "person": "000311",
   "source": "宮本百合子全集　第十七巻",
+  "publisher": "新日本出版社",
+  "input": "柴田卓治",
+  "proof": "磐余彦",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000311/card4168.html": {
+  "person": "000311",
+  "source": "宮本百合子全集　第十八巻",
   "publisher": "新日本出版社",
   "input": "柴田卓治",
   "proof": "磐余彦",
@@ -6575,6 +7085,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/001579/card53012.html": {
+  "person": "001579",
+  "source": "或る少女の死まで　他二篇",
+  "publisher": "岩波文庫、岩波書店",
+  "input": "辻朔実",
+  "proof": "小林繁雄、門田裕志",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001579/card55615.html": {
   "person": "001579",
   "source": "はるあはれ",
@@ -6628,6 +7147,15 @@
   "publisher": "新潮文庫、新潮社",
   "input": "真先芳秋",
   "proof": "Juki",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000129/card680.html": {
+  "person": "000129",
+  "source": "山椒大夫・高瀬舟",
+  "publisher": "新潮文庫、新潮社",
+  "input": "砂場清隆",
+  "proof": "松永正敏",
   "copyright": "なし",
   "translator": null
  },
@@ -6799,6 +7327,15 @@
   "publisher": "講談社文庫、講談社",
   "input": "かな　とよみ",
   "proof": "Butami",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/001869/card57651.html": {
+  "person": "001869",
+  "source": "山本周五郎全集第十八巻　須磨寺附近・城中の霜",
+  "publisher": "新潮社",
+  "input": "特定非営利活動法人はるかぜ",
+  "proof": "noriko saito",
   "copyright": "なし",
   "translator": null
  },
@@ -6980,6 +7517,15 @@
   "publisher": "講談社文芸文庫、講談社",
   "input": "酒井裕二",
   "proof": "岡村和彦",
+  "copyright": "なし",
+  "translator": null
+ },
+ "https://www.aozora.gr.jp/cards/000168/card2155.html": {
+  "person": "000168",
+  "source": "機械・春は馬車に乗って",
+  "publisher": "新潮文庫、新潮社",
+  "input": "MAMI",
+  "proof": "松永正敏",
   "copyright": "なし",
   "translator": null
  },
@@ -7262,6 +7808,15 @@
   "copyright": "なし",
   "translator": null
  },
+ "https://www.aozora.gr.jp/cards/000325/card43433.html": {
+  "person": "000325",
+  "source": "怪奇探偵小説名作選7　蘭郁二郎集　魔像",
+  "publisher": "ちくま文庫、筑摩書房",
+  "input": "門田裕志",
+  "proof": "川山隆",
+  "copyright": "なし",
+  "translator": null
+ },
  "https://www.aozora.gr.jp/cards/001196/card45276.html": {
   "person": "001196",
   "source": "於母影　冬の王　森鴎外全集12",
@@ -7360,17 +7915,6 @@
   "copyright": "なし",
   "translator": [
    "豊島与志雄"
-  ]
- },
- "https://www.aozora.gr.jp/cards/001770/card57996.html": {
-  "person": "001770",
-  "source": "荒野の呼び声",
-  "publisher": "角川文庫、角川書店",
-  "input": "sogo",
-  "proof": "砂場清隆",
-  "copyright": "なし",
-  "translator": [
-   "山本政喜"
   ]
  },
  "https://www.aozora.gr.jp/cards/000162/card4393.html": {
