@@ -53,9 +53,9 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <main>
 <div class="tiles" id="tiles"></div>
 <h2 id="found">わかったこと</h2>
-<h3 class="fd" style="margin-top:20px;border-top:0;padding-top:0"><span>1</span>同じ時計の17時に根室は夜で、那覇はまだ昼です</h3>
+<h3 class="fd" style="margin-top:20px;border-top:0;padding-top:0"><span>1</span>同じ17時に根室は夜で、那覇はまだ明るい事が分かります</h3>
 <p id="f1"></p>
-<p class="lead">下の図は冬至の一日です。濃いところが夜、中くらいが薄明（日の入りから空が暗くなるまで）、薄いところが昼です。縦の線が17時で、どれもその土地の時計の時刻です。</p>
+<p class="lead">下の図は冬至の一日です。濃いところが夜、中くらいが薄明（日の入りから空が暗くなるまで）、薄いところが昼となります。<br>縦の線が17時。</p>
 <div class="key"><span><i style="background:var(--day)"></i>昼</span><span><i style="background:var(--tw)"></i>薄明</span><span><i style="background:var(--night)"></i>夜</span></div>
 <div id="solstice"></div>
 <h3>本に書かれた北の夕方</h3>
@@ -64,16 +64,16 @@ h2{font-size:24px}.fd{font-size:20px;line-height:1.5;margin:52px 0 10px;padding-
 <p>上の段が日の出、下の段が日の入りです（2026年）。昼の時間は省いています。点線は17時です。</p>
 <div class="legend" id="lg1"></div>
 <div class="scroll" id="year1"></div>
-<h3 class="fd"><span>2</span>作家の言葉は太陽の高さとおおむね合います</h3>
+<h3 class="fd"><span>2</span>作家の叙述は、実体とおおむね一致するようです</h3>
 <p id="f2"></p>
-<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さの位置に置いた図で、0度が地平線、左が太陽の沈んでいる側です。灰色の帯はその言葉に合うとした高さの幅です。幅は薄明の区切り（-6度、-12度、-18度）に合わせ、前後に2度の余裕を足しました（<a href="ns#sky-dark">語彙</a>）。点を押すと場面が出ます。</p>
+<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さの位置に置いた図です。<br>0度が地平線、左が太陽の沈んでいる側です。灰色の帯はその言葉に合うとした高さの幅です。幅は薄明の区切り（-6度、-12度、-18度）に合わせ、前後に2度の余裕を足しました（<a href="ns#sky-dark">語彙</a>）。点を押すと場面が出ます。</p>
 <div class="scroll" id="alt"></div><div id="picked"></div>
-<h3 class="fd"><span>3</span>計算と合わなかった場面を1つずつ読みました</h3>
+<h3 class="fd"><span>3</span>計算と合わなかった場面</h3>
 <p id="mmtext"></p>
 <div id="mm"></div><div id="mmlist"></div>
-<h3 class="fd"><span>4</span>パリやロンドンの夏は21時を過ぎても日が残ります</h3>
+<h3 class="fd"><span>4</span>パリやロンドンの夏は21時を過ぎても太陽があるようです</h3>
 <p id="f4"></p>
-<p>下の図は、モスクワ・ロンドン・パリ・ニューヨークと東京の一年の日の出と日の入りを、それぞれの土地の時計の時刻で示しています。春と秋の段差は夏時間に切り替わるところです。データにはパリ29、モスクワ20、ロンドン13の場面があります。</p>
+<p>春と秋の段差は夏時間に切り替わるところです。データにはパリ31、モスクワ21、ロンドン13の場面があります。</p>
 <div class="legend" id="lg2"></div>
 <div class="scroll" id="year2"></div>
 <h2 id="look">日付と時刻から空を調べる</h2>
@@ -232,9 +232,9 @@ Promise.all(['view.json','daylight.json','map.json'].map(u=>fetch(u).then(r=>r.j
  {const D=S.filter(x=>/^日付あり/.test(x.verdict||'')),N=S.filter(ng),C={};N.forEach(x=>C[x.mismatch||'わからない']=(C[x.mismatch||'わからない']||0)+1);const K=Object.keys(C).sort((a,b)=>(a=='わからない')-(b=='わからない')||C[b]-C[a]),mx=Math.max(...Object.values(C));
  const nS=new Set(S.map(x=>x.id.replace(/-2$/,''))).size,nW=new Set(S.map(x=>x.author+'\t'+x.title)).size,nA=new Set(S.map(x=>x.author_id)).size,nOk=D.filter(ok).length;
  $('#tiles').innerHTML=[[nS.toLocaleString(),'場面'],[nW,'作品'],[nA,'作家'],[`${nOk}/${D.length}`,'日付・時刻・場所がそろう場面のうち、おおむね推定される範囲であったもの']].map(v=>`<div><b>${v[0]}</b><span>${v[1]}</span></div>`).join('');
- $('#f2').textContent=`日付・時刻・場所がそろう${D.length}場面のうち、${nOk}場面（${Math.round(nOk/D.length*100)}%）で、書かれた言葉と計算した太陽の高さが合いました。`;
- {const Z=Y['冬至'],jf=m=>`${m/60|0}時${m%60}分`,df=Z['那覇'][2]-Z['根室'][2];$('#f1').textContent=`冬至の日の入りは根室が${jf(Z['根室'][2])}、那覇が${jf(Z['那覇'][2])}で、${df/60|0}時間${df%60}分ちがいます。日本中が同じ時刻を使っているので、東と西で空の明るさがずれます。`;const mx=k=>jf(Math.max(...Y[k].map(v=>v[2])));$('#f4').textContent=`一年でいちばん遅い日の入りは、パリが${mx('パリ')}、ロンドンが${mx('ロンドン')}、モスクワが${mx('モスクワ')}、ニューヨークが${mx('ニューヨーク')}、東京が${mx('東京')}です。`}
- $('#mmtext').textContent=`月だけわかる場面や日付のない場面も入れると、計算と合わなかったのは${N.length}場面です。場面を理由ごとに分けました。理由を押すと、その理由の場面が下に出ます。もう一度押すと閉じます。`;
+ $('#f2').textContent=`日付・時刻・場所がそろう${D.length}場面のうち、${nOk}場面（${Math.round(nOk/D.length*100)}%）で、叙述から推定される日の出・日の入りの時刻と、計算した太陽の高さが一緒です。`;
+ {const Z=Y['冬至'],jf=m=>`${m/60|0}時${m%60}分`,df=Z['那覇'][2]-Z['根室'][2];$('#f1').textContent=`冬至の日の入りは根室が${jf(Z['根室'][2])}、那覇が${jf(Z['那覇'][2])}で、${df/60|0}時間${df%60}分の差があります。`;const mx=k=>jf(Math.max(...Y[k].map(v=>v[2])));$('#f4').textContent=`一年でいちばん遅い日の入りは、パリが${mx('パリ')}、ロンドンが${mx('ロンドン')}、モスクワが${mx('モスクワ')}、ニューヨークが${mx('ニューヨーク')}、東京が${mx('東京')}です。`}
+ $('#mmtext').innerHTML=`月だけわかる場面や日付のない場面も入れると、計算と合わなかったのは${N.length}場面です。<br>場面を理由ごとに分けてみました。`;
  $('#mm').innerHTML=`<div class="mm">${K.map(k=>`<button data-k="${k}">${k}</button><span><i style="width:calc((100% - 40px)*${(C[k]/mx).toFixed(3)})"></i>${C[k]}</span>`).join('')}</div>`;
  K.forEach(k=>$('#vd').add(new Option('合わない：'+k,k)));let op=null;$('#mm').onclick=e=>{const k=e.target.dataset?.k;if(!k)return;op=op==k?null:k;$('#mmlist').innerHTML=op?`<h3>${E(k)}　${C[k]}場面</h3>`+N.filter(x=>(x.mismatch||'わからない')==k).map(card).join(''):''};
  $('#links').textContent=`いまは${nS}場面、${nW}作品、${nA}作家です。`}
