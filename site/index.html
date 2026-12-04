@@ -2,13 +2,13 @@
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>あの日の空はどう沈むか</title>
 <style>
-:root{color-scheme:light dark;--bg:#fff;--soft:#f4f4f5;--line:#dcdcdf;--ink:#191919;--sub:#666;--a:#257de0;--b:#f47230;--c1:#257de0;--c2:#f47230;--c3:#00b894;--c4:#f2a600;--c5:#ee7fac}
-@media(prefers-color-scheme:dark){:root{--bg:#191919;--soft:#242426;--line:#3b3b3f;--ink:#efefef;--sub:#a4a4a4;--a:#338ced;--b:#e76624;--c1:#338ced;--c2:#e76624;--c3:#00a888;--c4:#d28e05;--c5:#e24d8b}}
+:root{color-scheme:light dark;--bg:#fff;--soft:#f4f4f5;--line:#dcdcdf;--ink:#191919;--sub:#666;--a:#257de0;--b:#f47230;--c1:#257de0;--c2:#f47230;--c3:#00b894;--c4:#f2a600;--c5:#ee7fac;--night:#3d3d42;--tw:#a3a3aa;--day:#ececef}
+@media(prefers-color-scheme:dark){:root{--bg:#191919;--soft:#242426;--line:#3b3b3f;--ink:#efefef;--sub:#a4a4a4;--a:#338ced;--b:#e76624;--c1:#338ced;--c2:#e76624;--c3:#00a888;--c4:#d28e05;--c5:#e24d8b;--night:#2c2c31;--tw:#6b6b72;--day:#d4d4d8}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,"Hiragino Sans","Yu Gothic UI",sans-serif}
 main{max-width:880px;margin:0 auto;padding:40px 20px 80px}h1{font-size:28px;line-height:1.4;margin:0 0 28px}h2{font-size:20px;margin:56px 0 12px}p{margin:0 0 12px}
 .voice{font-size:22px;margin:0 0 24px}.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}.trio blockquote,.card{border-top:1px solid var(--line);margin:0;padding:14px 0}
 .src{color:var(--sub);font-size:14px}.src a{color:inherit}svg{width:100%;height:auto;display:block}svg text{fill:var(--sub);font-size:12px}
-.scroll{overflow-x:auto}.scroll svg{min-width:620px}
+.scroll{overflow-x:auto}.strip{max-width:560px;margin:6px 0 2px}.strip text{font-size:11px}.lead{color:var(--sub);font-size:15px}.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--sub);margin:4px 0 8px}.key i{display:inline-block;width:14px;height:10px;vertical-align:-1px;margin-right:5px;border:1px solid var(--line)}.scroll svg{min-width:620px}
 .grid{stroke:var(--line)}.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--sub)}.legend i{display:inline-block;width:18px;height:3px;vertical-align:middle;margin-right:6px}
 .f{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.f input[type=search],.f select{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:inherit;max-width:100%}.f input[type=search]{flex:1 1 200px}.f label{font-size:15px;align-self:center}
 button{font:inherit;padding:8px 18px;border:1px solid var(--line);border-radius:4px;background:var(--soft);color:inherit;cursor:pointer}
@@ -17,9 +17,14 @@ pre{background:var(--soft);padding:14px;overflow-x:auto;font-size:13px;line-heig
 </style></head><body><main>
 <h1>あの日の空はどう沈むか</h1>
 <p class="voice">「5時でもう外が暗いよ」</p>
+<h2 style="margin-top:8px">冬至の一日</h2>
+<p class="lead">濃いところが夜、中くらいが薄明（日の入りから空が暗くなるまで）、薄いところが昼です。縦の線が17時です。どれもその土地の時計の時刻です。</p>
+<div class="key"><span><i style="background:var(--day)"></i>昼</span><span><i style="background:var(--tw)"></i>薄明</span><span><i style="background:var(--night)"></i>夜</span></div>
+<div id="solstice"></div>
+<h2>本に書かれた北の夕方</h2>
 <div class="trio" id="trio"></div>
 <h2>根室・札幌・東京・福岡・那覇の日の出・日の入り</h2>
-<p>上の線が日の出、下の線が日の入りです（2026年）。日本中が同じ時刻を使っているので、東の根室と西の那覇では、冬の日の入りが2時間ちがいます。点線は17時です。</p>
+<p>上の段が日の出、下の段が日の入りです（2026年）。昼の時間は省いています。日本中が同じ時刻を使っているので、東の根室と西の那覇では、冬の日の入りが2時間ちがいます。点線は17時です。</p>
 <div class="legend" id="lg1"></div>
 <div class="scroll" id="year1"></div>
 <h2>世界の日の出・日の入り</h2>
@@ -27,11 +32,11 @@ pre{background:var(--soft);padding:14px;overflow-x:auto;font-size:13px;line-heig
 <div class="legend" id="lg2"></div>
 <div class="scroll" id="year2"></div>
 <h2>空の言葉と太陽の高さ</h2>
-<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さに置いた図です。0度が地平線で、左が沈んでいる側です。点を押すと場面が出ます。</p>
+<p>日付・時刻・場所がわかる場面を、そのときの太陽の高さに置いた図です。0度が地平線で、左が沈んでいる側です。灰色の帯は、その言葉に合うとした高さの幅です（仮の値）。点を押すと場面が出ます。</p>
 <div class="scroll" id="alt"></div><div id="picked"></div>
 <h2>場面を読む</h2>
 <div class="f"><input type="search" id="q" placeholder="作家、作品、場所、本文" aria-label="検索"><select id="sky" aria-label="空の言葉"><option value="">空の言葉すべて</option></select><select id="kind" aria-label="種類"><option value="">種類すべて</option></select><label><input type="checkbox" id="north"> 北海道・樺太・千島</label><label><input type="checkbox" id="winter"> 冬</label></div>
-<p class="src" id="n"></p><div id="list"></div><button id="more">続きを出す</button>
+<p class="src">日付と場所がわかる場面には、その日の昼・薄明・夜の帯を付けました。帯の付いた場面から並べています。</p><p class="src" id="n"></p><div id="list"></div><button id="more">続きを出す</button>
 <h2>データ</h2>
 <p><a href="scenes.csv">CSV</a>　<a href="scenes.ttl">Turtle</a>　<a href="scenes.jsonld">JSON-LD</a></p>
 <p>ライセンスは<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>です。</p>
@@ -51,34 +56,45 @@ const $=s=>document.querySelector(s),E=s=>String(s??'').replace(/[&<>"]/g,c=>({'
 const SKY={dark:'暗い',dawn_begin:'明け始め',getting_light:'白む',light:'明るい',sunrise:'日の出',sun_up:'日が出ている',sun_low:'日が低い',sunset:'日の入り',dusk:'夕暮れ',getting_dark:'暮れかかる'};
 const hm=m=>`${m/60|0}:${String(m%60).padStart(2,'0')}`;
 const dt=s=>{const m=/^(?:(\d{4})-)?(\d\d)(?:-(\d\d))?$/.exec(s||'');return m?(m[1]?m[1]+'年':'')+ +m[2]+'月'+(m[3]?+m[3]+'日':''):/^\d{4}$/.test(s||'')?s+'年':''};
+const strip=(d,t,lab)=>{if(!d||d[1]==null)return '';const W=600,H=lab?46:34,y0=lab?16:6,h=16,X=m=>m/1440*W;let g=`<rect x="0" y="${y0}" width="${W}" height="${h}" fill="var(--night)"/>`;
+ if(d[0]!=null)g+=`<rect x="${X(d[0])}" y="${y0}" width="${X(d[3])-X(d[0])}" height="${h}" fill="var(--tw)"/>`;g+=`<rect x="${X(d[1])}" y="${y0}" width="${X(d[2])-X(d[1])}" height="${h}" fill="var(--day)"/>`;
+ [0,6,12,18,24].forEach(k=>g+=`<text x="${Math.min(W-2,Math.max(2,X(k*60)))}" y="${y0+h+12}" text-anchor="${k?k==24?'end':'middle':'start'}">${k}時</text>`);
+ if(t!=null)g+=`<line x1="${X(t)}" x2="${X(t)}" y1="${y0-4}" y2="${y0+h+3}" stroke="var(--bg)" stroke-width="5"/><line x1="${X(t)}" x2="${X(t)}" y1="${y0-4}" y2="${y0+h+3}" stroke="var(--ink)" stroke-width="2"/>`+(lab?`<text x="${X(t)}" y="${y0-6}" text-anchor="middle" style="fill:var(--ink)">${lab}</text>`:'');
+ return `<svg class="strip" viewBox="0 0 ${W} ${H}" role="img" aria-label="日の出 ${hm(d[1])}、日の入り ${hm(d[2])}">${g}</svg>`};
+const mn=s=>{const m=/^(\d\d):(\d\d)$/.exec(s||'');return m?+m[1]*60+ +m[2]:null};
 const calc=x=>x.sunset?`計算した日の出 ${x.sunrise}、日の入り ${x.sunset}`:x.month_sunset_min?`その月の日の出 ${x.month_sunrise_min}〜${x.month_sunrise_max}、日の入り ${x.month_sunset_min}〜${x.month_sunset_max}`:'';
-const card=x=>`<div class="card"><div>${E(x.quote)}</div><div class="src"><a href="${E(x.card)}">${E(x.author)}『${E(x.title)}』</a>${x.translator?' '+E(x.translator)+'訳':''}　${E(x.place||'')}　${dt(x.date)}${x.year_basis=='推定'?'（年は推定）':''}${x.time?' '+x.time:''}<br>${calc(x)}${x.sun_altitude!=null?`　太陽の高さ ${x.sun_altitude}度`:''}</div></div>`;
+const card=x=>`<div class="card"><div>${E(x.quote)}</div>${x.day?strip(x.day,mn(x.time),x.time?'本文の時刻 '+x.time:''):''}<div class="src"><a href="${E(x.card)}">${E(x.author)}『${E(x.title)}』</a>${x.translator?' '+E(x.translator)+'訳':''}　${E(x.place||'')}　${dt(x.date)}${x.year_basis=='推定'?'（年は推定）':''}${x.time?' '+x.time:''}<br>${calc(x)}${x.sun_altitude!=null?`　太陽の高さ ${x.sun_altitude}度`:''}</div></div>`;
 Promise.all(['view.json','daylight.json'].map(u=>fetch(u).then(r=>r.json()))).then(([S,Y])=>{
  const by=Object.fromEntries(S.map(x=>[x.id,x]));
  $('#trio').innerHTML=['A01847','K00085','A01316'].map(i=>by[i]).filter(Boolean).map(x=>`<blockquote>${E(x.quote)}<div class="src"><a href="${E(x.card)}">${E(x.author)}『${E(x.title)}』</a>　${E(x.place)}</div></blockquote>`).join('');
+ // 冬至
+ const sol=()=>{const Z=Y['冬至'],box=$('#solstice'),W=Math.max(300,Math.min(840,box.clientWidth)),nw=W<560,row=36,L=nw?62:80,R=nw?44:150,H=Object.keys(Z).length*row+30,X=m=>L+m/1440*(W-L-R);let g='';
+ Object.entries(Z).forEach(([k,d],i)=>{const y=i*row+8;g+=`<text x="${L-8}" y="${y+14}" text-anchor="end" style="fill:var(--ink);font-size:13px">${k}</text><rect x="${X(0)}" y="${y}" width="${X(1440)-X(0)}" height="20" fill="var(--night)"/><rect x="${X(d[0])}" y="${y}" width="${X(d[3])-X(d[0])}" height="20" fill="var(--tw)"/><rect x="${X(d[1])}" y="${y}" width="${X(d[2])-X(d[1])}" height="20" fill="var(--day)"/><text x="${W-R+6}" y="${y+14}">${nw?'':'日の入り '}${hm(d[2])}</text>`});
+ [0,6,12,24].forEach(k=>g+=`<text x="${X(k*60)}" y="${H-4}" text-anchor="middle">${k}時</text>`);g+=`<line x1="${X(1020)}" x2="${X(1020)}" y1="2" y2="${H-18}" stroke="var(--bg)" stroke-width="5"/><line x1="${X(1020)}" x2="${X(1020)}" y1="2" y2="${H-18}" stroke="var(--ink)" stroke-width="2"/><text x="${X(1020)}" y="${H-4}" text-anchor="middle" style="fill:var(--ink)">17時</text>`;
+ box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" style="max-width:${W}px" role="img" aria-label="冬至の昼と薄明と夜">${g}</svg>`};sol();addEventListener('resize',sol);
  // 一年の図
- const year=(id,P,top,bot)=>{const W=840,H=340,L=46,R=104,T=10,B=26,px=d=>L+d/364*(W-L-R),py=m=>T+(m-top*60)/((bot-top)*60)*(H-T-B),lab=[];let g='';
- for(let h=top;h<=bot;h++)if(h%2==0||h==17)g+=`<line class="grid" x1="${L}" x2="${W-R}" y1="${py(h*60)}" y2="${py(h*60)}" ${h==17?'stroke-dasharray="5 4"':''}/><text x="${L-8}" y="${py(h*60)+4}" text-anchor="end">${h}時</text>`;
+ const year=(id,P,mo,ev)=>{const W=840,H=380,L=46,R=104,T=24,B=26,G=34,ph=(H-T-B-G)/2,px=d=>L+d/364*(W-L-R),py=m=>m<720?T+(m-mo[0]*60)/((mo[1]-mo[0])*60)*ph:T+ph+G+(m-ev[0]*60)/((ev[1]-ev[0])*60)*ph,lab=[];let g=`<text x="${L}" y="${T-10}" style="fill:var(--ink)">日の出</text><text x="${L}" y="${T+ph+G-10}" style="fill:var(--ink)">日の入り</text>`;
+ [[mo,1],[ev,0]].forEach(([r])=>{for(let h=r[0];h<=r[1];h++)g+=`<line class="grid" x1="${L}" x2="${W-R}" y1="${py(h*60)}" y2="${py(h*60)}" ${h==17?'stroke-dasharray="5 4" style="stroke:var(--sub)"':''}/><text x="${L-8}" y="${py(h*60)+4}" text-anchor="end">${h}時</text>`});
  [0,31,59,90,120,151,181,212,243,273,304,334].forEach((d,i)=>g+=`<text x="${px(d+15)}" y="${H-6}" text-anchor="middle">${i+1}月</text>`);
  $('#lg'+id).innerHTML=P.map(([k,c])=>`<span><i style="background:var(${c})"></i>${k}</span>`).join('');
  P.forEach(([k,c])=>[1,2].forEach(j=>{g+=`<path fill="none" stroke="var(${c})" stroke-width="2" d="M${Y[k].map(v=>px(v[0]).toFixed(1)+' '+py(v[j]).toFixed(1)).join('L')}"/>`;const e=Y[k].at(-1);lab.push({j,y:py(e[j])+4,t:`${k} ${hm(e[j])}`})}));
- [1,2].forEach(j=>{const Q=lab.filter(o=>o.j==j).sort((p,q)=>p.y-q.y);Q.forEach((o,i)=>{if(i&&o.y<Q[i-1].y+13)o.y=Q[i-1].y+13});const over=Q.at(-1).y-(H-B);if(over>0)Q.forEach(o=>o.y-=over);Q.forEach(o=>g+=`<text x="${W-R+6}" y="${o.y.toFixed(1)}">${o.t}</text>`)});
+ [1,2].forEach(j=>{const Q=lab.filter(o=>o.j==j).sort((p,q)=>p.y-q.y);Q.forEach((o,i)=>{if(i&&o.y<Q[i-1].y+13)o.y=Q[i-1].y+13});const over=Q.at(-1).y-(j==1?T+ph+4:H-B);if(over>0)Q.forEach(o=>o.y-=over);Q.forEach(o=>g+=`<text x="${W-R+6}" y="${o.y.toFixed(1)}">${o.t}</text>`)});
  g+=`<line class="grid cx" y1="${T}" y2="${H-B}" style="display:none"/><rect class="hit" x="${L}" y="${T}" width="${W-L-R}" height="${H-T-B}" fill="transparent"/>`;
  const box=$('#year'+id);box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${P.map(p=>p[0]).join('・')}の一年の日の出と日の入り">${g}</svg>`;
  const sv=box.querySelector('svg'),cx=box.querySelector('.cx'),hit=box.querySelector('.hit'),k0=P[0][0];
  hit.onpointermove=e=>{const r=sv.getBoundingClientRect(),d=((e.clientX-r.left)/r.width*W-L)/(W-L-R)*364,i=Math.max(0,Math.min(Y[k0].length-1,Math.round(d/7))),q=new Date(2026,0,1+Y[k0][i][0]);cx.style.display='';cx.setAttribute('x1',px(Y[k0][i][0]));cx.setAttribute('x2',px(Y[k0][i][0]));tip(e,`${q.getMonth()+1}月${q.getDate()}日<br>`+P.map(([k])=>`${k} ${hm(Y[k][i][1])}〜${hm(Y[k][i][2])}`).join('<br>'))};
  hit.onpointerleave=()=>{cx.style.display='none';$('#tip').style.display='none'}};
- year(1,[['根室','--c1'],['札幌','--c2'],['東京','--c3'],['福岡','--c4'],['那覇','--c5']],3,20);
- year(2,[['モスクワ','--c1'],['ロンドン','--c2'],['パリ','--c4'],['ニューヨーク','--c5'],['東京','--c3']],3,23);
+ year(1,[['根室','--c1'],['札幌','--c2'],['東京','--c3'],['福岡','--c4'],['那覇','--c5']],[3,8],[15,20]);
+ year(2,[['モスクワ','--c1'],['ロンドン','--c2'],['パリ','--c4'],['ニューヨーク','--c5'],['東京','--c3']],[3,10],[15,23]);
  // 言葉と高さ
  {const A=S.filter(x=>x.sun_altitude!=null&&x.sky&&!x.weak),K=['dark','dawn_begin','getting_light','light','sunrise','sun_up','sun_low','sunset','dusk','getting_dark'],W=840,L=100,R=16,row=42,H=K.length*row+34,lo=-40,hi=45,px=a=>L+(Math.max(lo,Math.min(hi,a))-lo)/(hi-lo)*(W-L-R);let g='';
  for(let a=-40;a<=40;a+=10)g+=`<line class="grid" x1="${px(a)}" x2="${px(a)}" y1="6" y2="${H-26}" ${a==0?'style="stroke:var(--sub)"':''}/><text x="${px(a)}" y="${H-8}" text-anchor="middle">${a}度</text>`;
- K.forEach((k,i)=>{const y=i*row+28,P=A.filter(x=>x.sky==k).sort((a,b)=>a.sun_altitude-b.sun_altitude);g+=`<text x="${L-12}" y="${y+4}" text-anchor="end" style="fill:var(--ink);font-size:14px">${SKY[k]}</text>`;P.forEach((x,j)=>g+=`<circle class="dot" tabindex="0" role="button" aria-label="${E(x.author+' '+x.title)}" data-i="${x.id}" r="5" cx="${px(x.sun_altitude).toFixed(1)}" cy="${y+[0,-9,9,-4,5][j%5]}"/>`)});
+ K.forEach((k,i)=>{const y=i*row+28,P=A.filter(x=>x.sky==k).sort((a,b)=>a.sun_altitude-b.sun_altitude);const z=Y.alt[k];if(z){const a0=px(Math.max(lo,z[0])),a1=px(Math.min(hi,z[1]));g+=`<rect x="${a0}" y="${y-15}" width="${a1-a0}" height="30" fill="var(--soft)" stroke="var(--line)"/>`}g+=`<text x="${L-12}" y="${y+4}" text-anchor="end" style="fill:var(--ink);font-size:14px">${SKY[k]}</text>`;P.forEach((x,j)=>g+=`<circle class="dot" tabindex="0" role="button" aria-label="${E(x.author+' '+x.title)}" data-i="${x.id}" r="5" cx="${px(x.sun_altitude).toFixed(1)}" cy="${y+[0,-9,9,-4,5][j%5]}"/>`)});
  $('#alt').innerHTML=`<svg viewBox="0 0 ${W} ${H}">${g}</svg>`;const a=$('#alt');a.onpointermove=e=>{const x=by[e.target.dataset?.i];x?tip(e,`${E(x.author)}『${E(x.title)}』<br>${E(x.quote.slice(0,60))}<br>${x.sun_altitude}度`):$('#tip').style.display='none'};a.onpointerleave=()=>$('#tip').style.display='none';const pick=e=>{const x=by[e.target.dataset?.i];if(x)$('#picked').innerHTML=card(x)};a.onclick=pick;a.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(e)}}}
  function tip(e,h){const t=$('#tip');t.innerHTML=h;t.style.display='block';t.style.left=Math.min(innerWidth-t.offsetWidth-8,e.clientX+14)+'px';t.style.top=Math.min(innerHeight-t.offsetHeight-8,e.clientY+14)+'px'}
  // 一覧
  for(const k in SKY)$('#sky').add(new Option(SKY[k],k));[...new Set(S.map(x=>x.kind))].forEach(k=>$('#kind').add(new Option(k,k)));let n=20;
- const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=S.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote).toLowerCase().includes(q))&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').textContent=F.length+'件';$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
+ const SL=[...S.filter(x=>x.day),...S.filter(x=>!x.day)];const draw=()=>{const q=$('#q').value.trim().toLowerCase(),F=SL.filter(x=>(!q||(x.author+x.title+(x.place||'')+x.quote).toLowerCase().includes(q))&&(!$('#sky').value||x.sky==$('#sky').value)&&(!$('#kind').value||x.kind==$('#kind').value)&&(!$('#winter').checked||x.winter)&&(!$('#north').checked||(x.lat>41.3&&x.lon>139&&x.lon<160)));$('#n').textContent=F.length+'件';$('#list').innerHTML=F.slice(0,n).map(card).join('');$('#more').hidden=F.length<=n};
  ['q','sky','kind','north','winter'].forEach(i=>$('#'+i).addEventListener('input',()=>{n=20;draw()}));$('#more').onclick=()=>{n+=40;draw()};draw();
 });
 </script></body></html>
